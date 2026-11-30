@@ -116,6 +116,7 @@ const { data: surround } = await useAsyncData(
       <AppPicture
         :picture="project"
         type="banner"
+        priority
         :alt="t('alt.banner', { client: project.title })"
         sizes="342px xs:392px sm:735px md:975px lg:1183px xl:1343px xxl:1400px"
         class="banner-framed"

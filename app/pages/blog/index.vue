@@ -43,7 +43,7 @@ useSchemaOrg([
 
 <template>
   <main v-if="blog">
-    <ArticleCardGroup :blog />
+    <ArticleCardGroup :blog priority />
     <LazyAppRequest />
   </main>
 </template>

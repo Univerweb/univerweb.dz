@@ -4,6 +4,7 @@ import type { Collections } from '@nuxt/content'
 defineProps<{
   card: Pick<Collections['article_fr' | 'article_en' | 'article_ar'], 'path' | 'title' | 'description' | 'createdAt' | 'updatedAt' | 'alt' | 'tags' | 'author'>
   titleTag: string
+  priority?: boolean
 }>()
 
 const titleId = useId()
@@ -15,7 +16,7 @@ const titleId = useId()
     class="card"
     :aria-labelledby="titleId"
   >
-    <AppPicture :picture="card" />
+    <AppPicture :picture="card" :priority />
 
     <div class="inner">
       <ul class="label tags">

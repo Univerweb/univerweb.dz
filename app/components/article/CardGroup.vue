@@ -3,6 +3,7 @@ const props = defineProps<{
   limit?: number
   headlineTag?: string
   titleTag?: string
+  priority?: boolean
   blog: {
     headline: string
     lead: string
@@ -39,7 +40,13 @@ const { data: articles } = await useAsyncData(
     </div>
 
     <div class="card-group">
-      <ArticleCard v-for="card in articles" :key="card.path" :card :title-tag="titleTag || 'h2'" />
+      <ArticleCard
+        v-for="(card, index) in articles"
+        :key="card.path"
+        :card
+        :title-tag="titleTag || 'h2'"
+        :priority="priority && index === 0"
+      />
     </div>
 
     <LazyAppMore v-if="blog.cta" :path="blog.cta.path" :label="blog.cta.label" />
