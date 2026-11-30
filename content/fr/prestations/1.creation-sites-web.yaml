@@ -6,11 +6,11 @@ seo:
     robuste et une optimisation SEO pour une présence digitale efficace.
 title: Création de sites web
 description:
-  Votre site web est un employé qui travaille 24h/24. Nous le concevons pour
-  qu’il convertisse vos visiteurs en clients… même quand vous dormez !
+  Un site conçu pour votre métier et vos clients, que vous pourrez faire évoluer
+  pendant des années.
 
 createdAt: 2025-04-29
-updatedAt: 2026-11-08
+updatedAt: 2026-12-01
 
 icon: IconWebsiteCreation
 cta: Créer votre site web
@@ -19,25 +19,21 @@ alt:
   diverses réalisations allant du e-catalogue aux sites institutionnels.
 
 intro:
-  - Votre site web est la première impression que vous donnez en ligne et un
-    levier essentiel pour votre développement. Chez Univerweb, nous concevons et
-    développons des sites internet qui ne sont pas seulement beaux, mais surtout
-    performants, intuitifs et parfaitement adaptés à vos objectifs.
-  - Notre approche stratégique allie un UX/UI design soigné pour créer des
-    expériences utilisateurs fluides et engageantes, à un développement web
-    robuste garantissant fiabilité, rapidité et évolutivité. Nous donnons ainsi
-    vie à votre vision digitale avec un savoir-faire technique complet, capable
-    de répondre à tous vos besoins spécifiques.
+  - Votre site est souvent le premier contact d’un client avec votre entreprise.
+    Il doit être clair, rapide et facile à lire, sur un téléphone comme sur un
+    ordinateur.
+
+  - 'Nous concevons chaque site à partir de votre activité : ses pages, son
+    design et ses fonctions. Nous le développons sous Drupal si vous voulez
+    gérer vos contenus vous-même, ou sous Nuxt pour un site plus léger.'
 
 solutions:
   title: Nos solutions de création de sites web
   list:
-    - title: Site fonctionnel & sur mesure
+    - title: Site fonctionnel
       description:
-        Développez une solution web unique pour répondre à des besoins métier
-        spécifiques (gestion interne, outils interactifs, plateformes
-        complexes…). Nous concevons des applications web sur mesure pour
-        optimiser vos processus ou offrir des services innovants.
+        'Un outil web conçu pour un besoin précis de votre activité : gestion
+        interne, espace client, outil interactif ou plateforme métier.'
 
     - title: Site d’annonces
       description:

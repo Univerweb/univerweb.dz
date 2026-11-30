@@ -6,12 +6,11 @@ seo:
     personnalisé, une messagerie professionnelle et un certificat SSL intégré.
 title: Hébergement web
 description:
-  Votre hébergement est le cœur qui fait battre votre site web. Nous le rendons
-  rapide comme l’éclair… et toujours prêt à accueillir des visiteurs sans
-  trembler !
+  Votre site, votre nom de domaine et vos e-mails au même endroit, avec un seul
+  interlocuteur.
 
 createdAt: 2025-04-29
-updatedAt: 2026-11-10
+updatedAt: 2026-12-01
 
 icon: IconWebHosting
 cta: Héberger votre site
@@ -20,21 +19,13 @@ alt:
   plateforme d’hébergement, messagerie professionnelle et sécurité SSL.'
 
 intro:
-  - Un site web a besoin de fondations solides. Celles-ci incluent un
-    hébergement fiable qui le rend accessible, un nom de domaine clair pour être
-    trouvé facilement, un certificat SSL pour sécuriser les échanges et inspirer
-    confiance, et des adresses e-mail professionnelles pour une communication
-    crédible. Avoir ces éléments bien gérés est indispensable au succès de votre
-    présence digitale.
+  - Pour être en ligne, un site a besoin d’un hébergement, d’un nom de domaine
+    pour être trouvé, d’un certificat SSL pour sécuriser les échanges et
+    d’adresses e-mail à votre nom.
 
-  - 'Chez Univerweb, la création de sites web est notre métier principal. Pour
-    vous offrir une expérience simplifiée et une solution parfaitement
-    cohérente, nous proposons une offre intégrée qui couple la création de votre
-    site avec tous les services nécessaires : hébergement performant,
-    enregistrement/transfert de domaine, certificat SSL et messagerie
-    professionnelle. Cette approche garantit une synergie technique, une mise en
-    place optimisée et un point de contact unique pour l’ensemble de votre
-    projet web.'
+  - Nous réunissons ces quatre services, en complément de la création de votre
+    site ou pour un site existant. Vous n’avez qu’un interlocuteur, qui sait où
+    intervenir en cas de problème.
 
 solutions:
   title: Nos solutions d’hébergement web
@@ -106,10 +97,9 @@ faq:
   questions:
     - question: Pourquoi choisir notre offre intégrée pour votre site web ?
       answer:
-        En choisissant notre offre intégrée en complément de la création de
-        votre site, vous bénéficiez d’une synergie parfaite entre le
-        développement et l’infrastructure, d’un point de contact unique, et de
-        services optimisés pour les sites que nous concevons.
+        Parce que vous n’avez qu’un interlocuteur pour le site, l’hébergement,
+        le nom de domaine et les e-mails. Comme nous connaissons votre site,
+        nous savons où intervenir en cas de problème.
 
     - question: Hébergez-vous uniquement les sites que vous créez ?
       answer:
