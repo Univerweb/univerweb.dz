@@ -17,7 +17,7 @@ Site vitrine d'Univerweb (agence web, Alger). Nuxt 4 + Vue 3 + TypeScript, conte
 - `content/` : contenu en YAML/Markdown, un dossier par langue (`fr/`, `en/`, `ar/`) + `content/realisations/` pour les données communes aux langues
 - `content.config.ts` : collections et schémas Zod
 - `i18n/locales/*.yaml` : traductions de l'interface (`fr-FR`, `en-US`, `ar-DZ`)
-- `server/` : middlewares et utilitaires Nitro ; pour l’instant, seulement le cache des images optimisées à la génération (`server/utils/ipxCache.ts`, `server/middleware/ipxCache.ts`, hooks `prerender:generate` et `compiled` dans `nuxt.config.ts`), conservé dans `node_modules/.cache/ipx` et par GitHub Actions ; les originaux servis par ipx sont retirés de `.output/public` en fin de génération
+- `server/` : middlewares et utilitaires Nitro ; pour l’instant, seulement le cache des images optimisées à la génération (`server/utils/ipxCache.ts`, `server/middleware/ipxCache.ts`, hooks `prerender:generate` et `compiled` dans `nuxt.config.ts`), conservé dans `node_modules/.cache/ipx` et par GitHub Actions (en local, la variable `IPX_CACHE_DIR` du `.env`, chemin absolu, le partage entre tous les dossiers de travail, rangé par versions d’ipx et de sharp ; variable locale, absente du workflow) ; les originaux servis par ipx sont retirés de `.output/public` en fin de génération
 - `public/` : polices, favicons, `robots.txt`, manifest
 
 ## Conventions générales
