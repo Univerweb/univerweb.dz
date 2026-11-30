@@ -6,7 +6,7 @@ updatedAt: 2026-11-30
 ---
 
 ::lead
-Conformément aux dispositions de la législation en vigueur, voici les informations légales régissant l’utilisation du site web d’**Univerweb**.
+Conformément aux dispositions de la législation en vigueur, voici les informations légales régissant l’utilisation du site web **univerweb.dz**.
 ::
 
 ## Éditeur du site

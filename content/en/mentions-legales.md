@@ -6,7 +6,7 @@ updatedAt: 2026-11-30
 ---
 
 ::lead
-In accordance with the provisions of applicable legislation, here is the legal information governing the use of **Univerweb**’s website.
+In accordance with the provisions of applicable legislation, here is the legal information governing the use of the **univerweb.dz** website.
 ::
 
 ## Website Publisher
