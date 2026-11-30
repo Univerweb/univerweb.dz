@@ -21,13 +21,12 @@ Les seules données traitées sont :
 
 - **Journaux techniques du serveur :** adresse IP, horodatage et type de navigateur, enregistrés temporairement à des fins exclusives de sécurité et de maintenance (conservés pour une durée maximale d’un mois).
 - **Préférence d’affichage :** votre choix de thème (clair ou sombre) est mémorisé dans le stockage local de votre navigateur, sans aucun suivi.
-- **Échanges directs :** les informations que vous transmettez volontairement lors d’une prise de contact par e-mail ou par téléphone, traitées uniquement pour répondre à votre demande ou exécuter nos engagements envers vous.
 
 ## Hébergement et prestataires tiers
 
 Pour fonctionner, le site s’appuie sur les prestataires suivants, situés ou opérant hors d’Algérie :
 
-- **Contabo GmbH (Allemagne) :** location du serveur privé virtuel (VPS) sur lequel Univerweb héberge le site. Les journaux techniques du serveur (dont votre adresse IP) y sont stockés, ainsi que dans ses sauvegardes automatiques.
+- **Contabo GmbH (Allemagne) :** location du serveur privé virtuel (VPS) sur lequel Univerweb héberge le site et ses journaux techniques, sauvegardes automatiques comprises.
 - **Cloudinary :** optimisation et livraison des images. Votre navigateur les charge directement depuis ses serveurs ([politique de confidentialité](https://cloudinary.com/privacy)).
 - **Google Maps :** carte de la page Contact, chargée seulement si vous cliquez sur « Afficher la carte ». Ce clic vaut consentement exprès au transfert : Google reçoit alors votre adresse IP et peut déposer ses propres cookies ([politique de confidentialité](https://policies.google.com/privacy)).
 

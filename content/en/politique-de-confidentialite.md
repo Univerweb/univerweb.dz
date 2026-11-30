@@ -21,13 +21,12 @@ The only data processed consists of:
 
 - **Technical server logs:** IP address, timestamp, and browser type, temporarily recorded strictly for security and maintenance purposes (retained for a maximum of one month).
 - **Display preference:** your theme choice (light or dark) is saved in your browser’s local storage, without any tracking.
-- **Direct communications:** information you voluntarily provide when contacting us by email or phone, processed solely to respond to your request or fulfil our commitments to you.
 
 ## Hosting and Third-Party Providers
 
 To operate, the website relies on the following providers, located or operating outside Algeria:
 
-- **Contabo GmbH (Germany):** rental of the virtual private server (VPS) on which Univerweb hosts the website. Technical server logs (including your IP address) are stored there, as well as in its automatic backups.
+- **Contabo GmbH (Germany):** rental of the virtual private server (VPS) on which Univerweb hosts the website and its technical logs, automatic backups included.
 - **Cloudinary:** image optimization and delivery. Your browser loads them directly from its servers ([privacy policy](https://cloudinary.com/privacy)).
 - **Google Maps:** map on the Contact page, loaded only if you click “Show the Map”. This click constitutes your express consent to the transfer: Google then receives your IP address and may set its own cookies ([privacy policy](https://policies.google.com/privacy)).
 
