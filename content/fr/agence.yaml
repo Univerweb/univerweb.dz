@@ -13,40 +13,35 @@ lead:
   votre croissance.'
 
 method:
-  headline: Atteindre votre succès, ensemble
+  headline: Cinq étapes, de la première écoute au suivi.
   list:
-    - title: Écoute active
+    - title: Écoute
       description:
-        Nous plongeons dans votre univers pour comprendre en profondeur votre
-        activité, vos défis et vos ambitions. C’est ici que naît la fondation
-        solide de votre projet.
+        Nous commençons par comprendre votre activité, vos clients et ce que
+        votre site doit leur apporter. Tout le reste du projet en découle.
 
-    - title: Stratégie et conception
+    - title: Conception
       description:
-        Forts de notre analyse, nous élaborons la stratégie digitale et
-        concevons la solution (design, architecture) qui non seulement répond à
-        vos besoins, mais vous donne un avantage distinctif.
+        À partir de ce que nous avons appris, nous concevons la structure du
+        site et son design, page par page.
 
-    - title: Développement et intégration
+    - title: Développement
       description:
-        Nous donnons vie à la conception avec un code propre, performant et
-        évolutif, et intégrons de manière fluide les différentes briques (site,
-        hébergement, outils marketing).
+        Nous développons le site avec un code propre et durable, sous Drupal ou
+        Nuxt selon ce que le projet demande.
 
-    - title: Tests et déploiement
+    - title: Tests et mise en ligne
       description:
-        Nous testons rigoureusement chaque aspect pour garantir une qualité
-        irréprochable et une expérience utilisateur optimale avant le lancement
-        sécurisé de votre solution.
+        Nous vérifions chaque page sur ordinateur, tablette et téléphone, puis
+        mettons le site en ligne sur le serveur que nous administrons.
 
-    - title: Suivi et optimisation
+    - title: Suivi
       description:
-        Après la mise en ligne, nous restons à vos côtés. Nous assurons la
-        maintenance, les mises à jour et vous conseillons pour faire évoluer
-        votre présence digitale et maximiser vos résultats.
+        Une fois le site en ligne, nous l’hébergeons, le maintenons à jour et
+        restons votre interlocuteur pour le faire évoluer.
 
 choose:
-  headline: Ce qui fait notre différence
+  headline: Ce qui fait notre différence.
   list:
     - icon: IconSuccess
       title: Votre succès est notre priorité
