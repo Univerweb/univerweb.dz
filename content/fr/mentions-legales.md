@@ -2,11 +2,11 @@
 title: Mentions légales
 description: Mentions légales et informations réglementaires du site d’Univerweb, agence web et développement sur mesure à Alger, Algérie.
 createdAt: 2026-11-08
-updatedAt: 2026-11-08
+updatedAt: 2026-11-30
 ---
 
 ::lead
-Conformément aux dispositions de la législation en vigueur, voici les informations légales régissant l’utilisation du site web d’**Univerweb**.
+Conformément aux dispositions de la législation en vigueur, voici les informations légales régissant l’utilisation du site web **univerweb.dz**.
 ::
 
 ## Éditeur du site
@@ -26,7 +26,7 @@ Le site [univerweb.dz](https://univerweb.dz) est édité par :
 
 ## Hébergement et infrastructure
 
-L’infrastructure et les services en production d’Univerweb sont hébergés sur des serveurs sécurisés gérés par la société **Contabo GmbH** (Aschheim, Allemagne).
+Le site est hébergé par Univerweb sur un serveur privé virtuel (VPS) loué à la société **Contabo GmbH** (Aschheim, Allemagne).
 
 ## Propriété intellectuelle
 
