@@ -1,6 +1,7 @@
 import { existsSync } from 'node:fs'
-import { mkdir, writeFile } from 'node:fs/promises'
-import { ipxCacheDir, ipxCachePath } from './server/utils/ipxCache'
+import { mkdir, rm, writeFile } from 'node:fs/promises'
+import { join } from 'node:path'
+import { ipxCacheDir, ipxCachePath, ipxSource } from './server/utils/ipxCache'
 
 export default defineNuxtConfig({
   modules: [
@@ -46,25 +47,34 @@ export default defineNuxtConfig({
 
   compatibilityDate: '2025-08-08',
 
-  nitro: {
-    hooks: {
-      async 'prerender:generate'(route) {
+  vite: {
+    optimizeDeps: {
+      include: [
+        'vue3-google-map',
+      ],
+    },
+  },
+
+  hooks: {
+    'nitro:init'(nitro) {
+      const ipxSources = new Set<string>()
+
+      nitro.hooks.hook('prerender:generate', async (route) => {
         if (route.error || !route.data) return
+
+        const source = ipxSource(route.route)
+        if (source) ipxSources.add(source)
 
         const path = await ipxCachePath(route.route)
         if (!path || existsSync(path)) return
 
         await mkdir(ipxCacheDir, { recursive: true })
         await writeFile(path, Buffer.from(route.data))
-      },
-    },
-  },
+      })
 
-  vite: {
-    optimizeDeps: {
-      include: [
-        'vue3-google-map',
-      ],
+      nitro.hooks.hook('compiled', async () => {
+        await Promise.all([...ipxSources].map(source => rm(join(nitro.options.output.publicDir, source), { force: true })))
+      })
     },
   },
 

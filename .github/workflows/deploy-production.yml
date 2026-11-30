@@ -63,27 +63,25 @@ jobs:
             exit 1
           fi
 
-      - name: 🧹 Préparation du dossier de transit
-        uses: appleboy/ssh-action@v1
-        with:
-          host: ${{ secrets.PROD_HOST }}
-          username: ${{ secrets.PROD_USER }}
-          key: ${{ secrets.PROD_SSH_KEY }}
-          port: 22
-          script: |
-            rm -rf /var/www/vhosts/univerweb.dz/deploy-staging
-            mkdir -p /var/www/vhosts/univerweb.dz/deploy-staging
+      - name: 🔐 Configuration de la connexion SSH
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy
+          chmod 600 ~/.ssh/deploy
+          ssh-keyscan -H "$SSH_HOST" >> ~/.ssh/known_hosts
+        env:
+          SSH_KEY: ${{ secrets.PROD_SSH_KEY }}
+          SSH_HOST: ${{ secrets.PROD_HOST }}
 
-      - name: 📤 Envoi des fichiers dans le dossier de transit
-        uses: appleboy/scp-action@v1
-        with:
-          host: ${{ secrets.PROD_HOST }}
-          username: ${{ secrets.PROD_USER }}
-          key: ${{ secrets.PROD_SSH_KEY }}
-          port: 22
-          source: .output/public/
-          target: /var/www/vhosts/univerweb.dz/deploy-staging
-          strip_components: 2
+      - name: 📤 Envoi des fichiers modifiés dans le dossier de transit
+        run: |
+          rsync -rlz --checksum --delete --mkpath --stats \
+            -e "ssh -i $HOME/.ssh/deploy" \
+            .output/public/ "$SSH_USER@$SSH_HOST:$STAGING/"
+        env:
+          SSH_HOST: ${{ secrets.PROD_HOST }}
+          SSH_USER: ${{ secrets.PROD_USER }}
+          STAGING: /var/www/vhosts/univerweb.dz/deploy-staging
 
       - name: 🔄 Mise en ligne sans coupure
         uses: appleboy/ssh-action@v1
@@ -108,7 +106,6 @@ jobs:
               rm -rf "$WEBROOT"/*
               cp -a "$STAGING/." "$WEBROOT/"
             fi
-            rm -rf "$STAGING"
 
       - name: ✅ Déploiement terminé avec succès
         run: echo "🚀 Le site a été déployé avec succès sur univerweb.dz"

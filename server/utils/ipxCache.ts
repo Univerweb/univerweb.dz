@@ -6,14 +6,19 @@ const ipxPrefix = /^\/_ipx\/([^/]+)/
 
 export const ipxCacheDir = join(process.cwd(), 'node_modules/.cache/ipx')
 
-export async function ipxCachePath(route: string): Promise<string | undefined> {
+export function ipxSource(route: string): string | undefined {
   const path = decodeURI(route)
-  if (!ipxPrefix.test(path)) return
+  return ipxPrefix.test(path) ? path.replace(ipxPrefix, '') : undefined
+}
 
-  const source = await readFile(join(process.cwd(), 'public', path.replace(ipxPrefix, ''))).catch(() => undefined)
+export async function ipxCachePath(route: string): Promise<string | undefined> {
+  const source = ipxSource(route)
   if (!source) return
 
-  return join(ipxCacheDir, createHash('sha256').update(path).update(source).digest('hex'))
+  const file = await readFile(join(process.cwd(), 'public', source)).catch(() => undefined)
+  if (!file) return
+
+  return join(ipxCacheDir, createHash('sha256').update(decodeURI(route)).update(file).digest('hex'))
 }
 
 export function ipxContentType(route: string): string {
