@@ -119,6 +119,7 @@ useSchemaOrg([
       <AppPicture
         :picture="article"
         type="banner"
+        priority
         class="banner"
       />
 

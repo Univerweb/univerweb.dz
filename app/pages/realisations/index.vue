@@ -43,7 +43,7 @@ useSchemaOrg([
 
 <template>
   <main v-if="realisations">
-    <RealisationCardGroup :realisations />
+    <RealisationCardGroup :realisations priority />
     <LazyAppRequest />
   </main>
 </template>

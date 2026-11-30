@@ -7,6 +7,7 @@ defineProps<{
     common: Pick<Collections['project'], 'category' | 'tags'>
   }
   titleTag: string
+  priority?: boolean
 }>()
 
 const { t } = useI18n()
@@ -19,7 +20,7 @@ const titleId = useId()
     class="card"
     :aria-labelledby="titleId"
   >
-    <AppPicture :picture="card.translated" alt="" />
+    <AppPicture :picture="card.translated" alt="" :priority />
 
     <div class="inner">
       <span class="label">

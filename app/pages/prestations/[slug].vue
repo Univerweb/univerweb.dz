@@ -112,6 +112,7 @@ const leave = (el: Element) => {
       <AppPicture
         :picture="service"
         type="banner"
+        priority
         class="banner"
       />
 
