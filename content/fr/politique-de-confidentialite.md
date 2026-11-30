@@ -22,7 +22,7 @@ Les seules données traitées sont :
 - **Journaux techniques du serveur :** adresse IP, horodatage et type de navigateur, enregistrés temporairement à des fins exclusives de sécurité et de maintenance (conservés pour une durée maximale d’un mois).
 - **Préférence d’affichage :** votre choix de thème (clair ou sombre) est mémorisé dans le stockage local de votre navigateur, sans aucun suivi.
 
-## Hébergement et prestataires tiers
+## Prestataires tiers
 
 Pour fonctionner, le site s’appuie sur les prestataires suivants, situés ou opérant hors d’Algérie :
 

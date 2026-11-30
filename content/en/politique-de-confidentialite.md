@@ -22,7 +22,7 @@ The only data processed consists of:
 - **Technical server logs:** IP address, timestamp, and browser type, temporarily recorded strictly for security and maintenance purposes (retained for a maximum of one month).
 - **Display preference:** your theme choice (light or dark) is saved in your browser’s local storage, without any tracking.
 
-## Hosting and Third-Party Providers
+## Third-Party Providers
 
 To operate, the website relies on the following providers, located or operating outside Algeria:
 
