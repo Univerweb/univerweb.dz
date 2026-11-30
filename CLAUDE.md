@@ -17,7 +17,7 @@ Site vitrine d'Univerweb (agence web, Alger). Nuxt 4 + Vue 3 + TypeScript, conte
 - `content/` : contenu en YAML/Markdown, un dossier par langue (`fr/`, `en/`, `ar/`) + `content/realisations/` pour les données communes aux langues
 - `content.config.ts` : collections et schémas Zod
 - `i18n/locales/*.yaml` : traductions de l'interface (`fr-FR`, `en-US`, `ar-DZ`)
-- `server/` : endpoints API et middlewares Nitro (vide pour l'instant ; le site est statique)
+- `server/` : middlewares et utilitaires Nitro ; pour l’instant, seulement le cache des images optimisées à la génération (`server/utils/ipxCache.ts`, `server/middleware/ipxCache.ts`, hooks `prerender:generate` et `compiled` dans `nuxt.config.ts`), conservé dans `node_modules/.cache/ipx` et par GitHub Actions ; les originaux servis par ipx sont retirés de `.output/public` en fin de génération
 - `public/` : polices, favicons, `robots.txt`, manifest
 
 ## Conventions générales
@@ -51,7 +51,7 @@ Site vitrine d'Univerweb (agence web, Alger). Nuxt 4 + Vue 3 + TypeScript, conte
 - Éléments chargés sous la ligne de flottaison en `Lazy` : `<LazyAppRequest />`, `<LazyAppFooter />`, `<LazyAppNav />`.
 - Icônes : composant SVG qui enveloppe `<AppIcon :width :height>` et ne contient que des `<path>`. `components/icon/` pour les icônes UI (`<IconBack>`), `components/global/` pour celles résolues dynamiquement par nom depuis le contenu ou l'i18n (`<component :is="rt(icon)" />`).
 - `components/content/` : surcharges MDC/Prose pour le rendu Markdown.
-- Images : passer par `<AppPicture>` (NuxtPicture, provider Cloudinary, `avif,webp`, `loading="lazy"`) avec un `sizes` basé sur les écrans de `nuxt.config.ts`.
+- Images : passer par `<AppPicture>` (NuxtPicture, ipx, `avif,webp`, `loading="lazy"`) avec un `sizes` basé sur les écrans de `nuxt.config.ts`. Originaux en WebP dans `public/images/<section>/<slug>_<type>.webp` (`thumbnail`, `banner`, `preview`) : PNG convertis sans perte (`cwebp -lossless -z 6`), JPG en qualité 90 (`cwebp -q 90 -sharp_yuv`). Les variantes sont calculées à la génération.
 
 ## TypeScript
 

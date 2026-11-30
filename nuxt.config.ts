@@ -1,3 +1,8 @@
+import { existsSync } from 'node:fs'
+import { mkdir, rm, writeFile } from 'node:fs/promises'
+import { join } from 'node:path'
+import { ipxCacheDir, ipxCachePath, ipxSource } from './server/utils/ipxCache'
+
 export default defineNuxtConfig({
   modules: [
     '@nuxtjs/i18n',
@@ -50,6 +55,29 @@ export default defineNuxtConfig({
     },
   },
 
+  hooks: {
+    'nitro:init'(nitro) {
+      const ipxSources = new Set<string>()
+
+      nitro.hooks.hook('prerender:generate', async (route) => {
+        if (route.error || !route.data) return
+
+        const source = ipxSource(route.route)
+        if (source) ipxSources.add(source)
+
+        const path = await ipxCachePath(route.route)
+        if (!path || existsSync(path)) return
+
+        await mkdir(ipxCacheDir, { recursive: true })
+        await writeFile(path, Buffer.from(route.data))
+      })
+
+      nitro.hooks.hook('compiled', async () => {
+        await Promise.all([...ipxSources].map(source => rm(join(nitro.options.output.publicDir, source), { force: true })))
+      })
+    },
+  },
+
   eslint: { config: { stylistic: true } },
 
   i18n: {
@@ -65,10 +93,6 @@ export default defineNuxtConfig({
   },
 
   image: {
-    provider: 'cloudinary',
-    cloudinary: {
-      baseURL: process.env.CDN_URL,
-    },
     screens: {
       xs: 374,
       sm: 424,
