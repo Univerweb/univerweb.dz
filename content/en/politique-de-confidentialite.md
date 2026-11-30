@@ -27,7 +27,6 @@ The only data processed consists of:
 To operate, the website relies on the following providers, located or operating outside Algeria:
 
 - **Contabo GmbH (Germany):** rental of the virtual private server (VPS) on which Univerweb hosts the website and its technical logs, automatic backups included.
-- **Cloudinary:** image optimization and delivery. Your browser loads them directly from its servers ([privacy policy](https://cloudinary.com/privacy)).
 - **Google Maps:** map on the Contact page, loaded only if you click “Show the Map”. This click constitutes your express consent to the transfer: Google then receives your IP address and may set its own cookies ([privacy policy](https://policies.google.com/privacy)).
 
 We make sure to entrust these providers only with what is necessary for the operation and security of the website.

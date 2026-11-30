@@ -27,7 +27,6 @@ Les seules données traitées sont :
 Pour fonctionner, le site s’appuie sur les prestataires suivants, situés ou opérant hors d’Algérie :
 
 - **Contabo GmbH (Allemagne) :** location du serveur privé virtuel (VPS) sur lequel Univerweb héberge le site et ses journaux techniques, sauvegardes automatiques comprises.
-- **Cloudinary :** optimisation et livraison des images. Votre navigateur les charge directement depuis ses serveurs ([politique de confidentialité](https://cloudinary.com/privacy)).
 - **Google Maps :** carte de la page Contact, chargée seulement si vous cliquez sur « Afficher la carte ». Ce clic vaut consentement exprès au transfert : Google reçoit alors votre adresse IP et peut déposer ses propres cookies ([politique de confidentialité](https://policies.google.com/privacy)).
 
 Nous veillons à ne confier à ces prestataires que ce qui est nécessaire au fonctionnement et à la sécurité du site.
