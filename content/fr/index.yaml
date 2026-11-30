@@ -25,7 +25,7 @@ sectionRealisation:
     témoigne de notre volonté d’allier performance technique, design UX soigné
     et impact concret pour nos clients.
   cta:
-    label: Propulsez vos idées
+    label: Voir nos réalisations
     path: realisations
 
 sectionPrestations:
@@ -42,5 +42,5 @@ sectionBlog:
     du web, optimiser votre référencement naturel et garder une longueur
     d’avance sur votre marché.
   cta:
-    label: Boostez votre savoir digital
+    label: Lire les articles
     path: blog
