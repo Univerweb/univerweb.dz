@@ -51,7 +51,7 @@ Site vitrine d'Univerweb (agence web, Alger). Nuxt 4 + Vue 3 + TypeScript, conte
 - Éléments chargés sous la ligne de flottaison en `Lazy` : `<LazyAppRequest />`, `<LazyAppFooter />`, `<LazyAppNav />`.
 - Icônes : composant SVG qui enveloppe `<AppIcon :width :height>` et ne contient que des `<path>`. `components/icon/` pour les icônes UI (`<IconBack>`), `components/global/` pour celles résolues dynamiquement par nom depuis le contenu ou l'i18n (`<component :is="rt(icon)" />`).
 - `components/content/` : surcharges MDC/Prose pour le rendu Markdown.
-- Images : passer par `<AppPicture>` (NuxtPicture, ipx, `avif,webp`, `loading="lazy"`) avec un `sizes` basé sur les écrans de `nuxt.config.ts`. Originaux en WebP dans `public/images/<section>/<slug>_<type>.webp` (`thumbnail`, `banner`, `preview`) : PNG convertis sans perte (`cwebp -lossless -z 6`), JPG en qualité 90 (`cwebp -q 90 -sharp_yuv`). Les variantes sont calculées à la génération.
+- Images : passer par `<AppPicture>` (NuxtPicture, ipx, `avif,webp`, `loading="lazy"`) avec un `sizes` basé sur les écrans de `nuxt.config.ts`. Prop `priority` réservée à l’image principale de la page (bannière d’une page de détail, première carte d’une liste via `priority` sur le `CardGroup`) : chargement immédiat, `fetchpriority="high"` et préchargement dans le `<head>` ; jamais sur l’accueil ni sous la ligne de flottaison. Les polices de la langue affichée sont préchargées dans `app.vue` (Outfit ; Alexandria arabe et latin en `ar`). Originaux en WebP dans `public/images/<section>/<slug>_<type>.webp` (`thumbnail`, `banner`, `preview`) : PNG convertis sans perte (`cwebp -lossless -z 6`), JPG en qualité 90 (`cwebp -q 90 -sharp_yuv`). Les variantes sont calculées à la génération.
 
 ## TypeScript
 
