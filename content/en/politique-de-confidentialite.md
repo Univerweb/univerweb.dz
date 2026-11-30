@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: Privacy policy and personal data protection on the Univerweb website, web agency and custom development based in Algiers, Algeria.
 createdAt: 2026-11-08
-updatedAt: 2026-11-19
+updatedAt: 2026-11-30
 ---
 
 ::lead
@@ -23,12 +23,11 @@ The only data processed consists of:
 - **Display preference:** your theme choice (light or dark) is saved in your browser’s local storage, without any tracking.
 - **Direct communications:** information you voluntarily provide when contacting us by email or phone, processed solely to respond to your request or fulfil our commitments to you.
 
-## Hosting, Backups, and Third-Party Providers
+## Hosting and Third-Party Providers
 
 To operate, the website relies on the following providers, located or operating outside Algeria:
 
-- **Contabo GmbH (Germany):** hosting of the website, email, and technical server logs (including your IP address).
-- **Amazon Web Services (Amazon S3):** storage of daily backups of our servers (website, databases, and email), encrypted at rest and kept for about a week. Technical logs are excluded.
+- **Contabo GmbH (Germany):** rental of the virtual private server (VPS) on which Univerweb hosts the website. Technical server logs (including your IP address) are stored there, as well as in its automatic backups.
 - **Cloudinary:** image optimization and delivery. Your browser loads them directly from its servers ([privacy policy](https://cloudinary.com/privacy)).
 - **Google Maps:** map on the Contact page, loaded only if you click “Show the Map”. This click constitutes your express consent to the transfer: Google then receives your IP address and may set its own cookies ([privacy policy](https://policies.google.com/privacy)).
 
