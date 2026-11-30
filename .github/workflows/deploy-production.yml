@@ -27,6 +27,21 @@ jobs:
       - name: 📥 Installation des dépendances
         run: pnpm install
 
+      - name: 🔑 Clé du cache des images
+        id: ipx
+        run: |
+          deps=$(ls -d node_modules/.pnpm/{ipx,sharp}@* | sha256sum)
+          images=$(find public/images -type f | sort | xargs sha256sum | sha256sum)
+          echo "deps=${deps:0:16}" >> "$GITHUB_OUTPUT"
+          echo "images=${images:0:16}" >> "$GITHUB_OUTPUT"
+
+      - name: 🗃️ Cache des images optimisées
+        uses: actions/cache@v6
+        with:
+          path: node_modules/.cache/ipx
+          key: ipx-${{ steps.ipx.outputs.deps }}-${{ steps.ipx.outputs.images }}
+          restore-keys: ipx-${{ steps.ipx.outputs.deps }}-
+
       - name: 🧱 Génération du site statique
         run: pnpm run generate
         env:

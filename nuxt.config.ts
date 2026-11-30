@@ -1,3 +1,7 @@
+import { existsSync } from 'node:fs'
+import { mkdir, writeFile } from 'node:fs/promises'
+import { ipxCacheDir, ipxCachePath } from './server/utils/ipxCache'
+
 export default defineNuxtConfig({
   modules: [
     '@nuxtjs/i18n',
@@ -41,6 +45,20 @@ export default defineNuxtConfig({
   },
 
   compatibilityDate: '2025-08-08',
+
+  nitro: {
+    hooks: {
+      async 'prerender:generate'(route) {
+        if (route.error || !route.data) return
+
+        const path = await ipxCachePath(route.route)
+        if (!path || existsSync(path)) return
+
+        await mkdir(ipxCacheDir, { recursive: true })
+        await writeFile(path, Buffer.from(route.data))
+      },
+    },
+  },
 
   vite: {
     optimizeDeps: {
