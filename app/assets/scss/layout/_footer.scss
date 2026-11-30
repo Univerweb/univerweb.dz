@@ -34,11 +34,14 @@ footer {
   display: grid;
   grid-template-columns: repeat(4, auto);
   justify-content: space-between;
-  margin-top: var(--spacing-12);
-  max-width: 12.5rem;
+  width: 12.5rem;
 
   @media (min-width: $bp-md) {
-    max-width: 17.5rem;
+    width: 17.5rem;
+  }
+
+  @media (min-width: $bp-lg) {
+    width: 15rem;
   }
 
   a {

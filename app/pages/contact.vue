@@ -8,7 +8,7 @@ const mode = useColorMode({ disableTransition: false })
 const { data: contact } = await useAsyncData(
   () => `contact-${locale.value}`,
   () => queryCollection(`contact_${locale.value}`)
-    .select('title', 'description', 'lead', 'map')
+    .select('title', 'description', 'headline', 'lead', 'map')
     .first(),
   { watch: [locale] },
 )
@@ -48,7 +48,7 @@ function zoom() {
   <main v-if="contact">
     <section class="container columns-1" aria-labelledby="intro-title">
       <h1 id="intro-title">
-        {{ contact.title }}
+        {{ contact.headline }}
       </h1>
       <p class="lead">
         {{ contact.lead }}

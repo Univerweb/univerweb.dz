@@ -85,8 +85,10 @@ const Agence = z.object({
   }),
 })
 
-const Contact = z.object({
-  lead: z.string(),
+const Contact = Page.extend({
+  footer: z.object({
+    lead: z.string(),
+  }),
   address: z.object({
     streetAddress: z.string(),
     postalCode: z.string(),
