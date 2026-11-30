@@ -42,21 +42,21 @@ useSchemaOrg([
   }),
 ])
 
+const fonts = computed(() => locale.value === 'ar' ? ['AlexandriaArabic', 'AlexandriaLatin'] : ['Outfit'])
+
 useHead({
   htmlAttrs: {
     lang: () => head.value.htmlAttrs!.lang,
     dir: () => head.value.htmlAttrs!.dir as 'ltr' | 'rtl',
     class: { scrolled: () => y.value > 0 },
   },
-  link: [
-    {
-      rel: 'preload',
-      as: 'font',
-      type: 'font/woff2',
-      crossorigin: 'anonymous',
-      href: () => locale.value === 'ar' ? '/fonts/AlexandriaArabic.woff2' : '/fonts/Outfit.woff2',
-    },
-  ],
+  link: () => fonts.value.map(font => ({
+    rel: 'preload',
+    as: 'font',
+    type: 'font/woff2',
+    crossorigin: 'anonymous',
+    href: `/fonts/${font}.woff2`,
+  })),
 })
 
 const onBeforeEnter = async () => {
