@@ -43,8 +43,14 @@ export function useSeo(options: Options) {
     .filter(localeCode => localeCode !== ogLocale.value),
   )
 
-  const ogImage: ComputedRef<string | undefined> = computed(() => options.ogImageAlt
-    ? img(localePath(`${path}_banner`, 'fr'), { format: 'jpg', width: options.ogImageWidth || defaultOgImageWidth, height: options.ogImageHeight || defaultOgImageHeight })
+  const bannerOgImage = options.ogImageAlt
+    ? img(`/images${localePath(path, 'fr')}_banner.webp`, { format: 'jpg', width: options.ogImageWidth || defaultOgImageWidth, height: options.ogImageHeight || defaultOgImageHeight })
+    : undefined
+
+  if (bannerOgImage) prerenderRoutes(bannerOgImage)
+
+  const ogImage: ComputedRef<string> = computed(() => bannerOgImage
+    ? baseUrl(bannerOgImage)
     : defaultOgImage.value,
   )
 

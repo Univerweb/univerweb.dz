@@ -65,10 +65,6 @@ export default defineNuxtConfig({
   },
 
   image: {
-    provider: 'cloudinary',
-    cloudinary: {
-      baseURL: process.env.CDN_URL,
-    },
     screens: {
       xs: 374,
       sm: 424,

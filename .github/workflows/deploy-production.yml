@@ -31,7 +31,6 @@ jobs:
         run: pnpm run generate
         env:
           BASE_URL: ${{ secrets.PROD_BASE_URL }}
-          CDN_URL: ${{ secrets.PROD_CDN_URL }}
           BASE_EMAIL: ${{ secrets.PROD_BASE_EMAIL }}
           MANAGER_EMAIL: ${{ secrets.PROD_MANAGER_EMAIL }}
           SUPPORT_EMAIL: ${{ secrets.PROD_SUPPORT_EMAIL }}
