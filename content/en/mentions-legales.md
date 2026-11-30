@@ -2,11 +2,11 @@
 title: Legal Notice
 description: Legal notice and regulatory information for the Univerweb website, web agency and custom development in Algiers, Algeria.
 createdAt: 2026-11-08
-updatedAt: 2026-11-08
+updatedAt: 2026-11-30
 ---
 
 ::lead
-In accordance with the provisions of applicable legislation, here is the legal information governing the use of **Univerweb**’s website.
+In accordance with the provisions of applicable legislation, here is the legal information governing the use of the **univerweb.dz** website.
 ::
 
 ## Website Publisher
@@ -26,7 +26,7 @@ The [univerweb.dz](https://univerweb.dz) website is published by:
 
 ## Hosting and Infrastructure
 
-The website and infrastructures of Univerweb are hosted on secure servers managed by **Contabo GmbH** (Aschheim, Germany).
+The website is hosted by Univerweb on a virtual private server (VPS) rented from **Contabo GmbH** (Aschheim, Germany).
 
 ## Intellectual Property
 
