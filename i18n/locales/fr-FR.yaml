@@ -41,8 +41,8 @@ actions:
     main: Aller au contenu principal
     footer: Aller au pied de page
   requestMeeting:
-    headline: Convaincu ? Prenons un café ensemble.
-    text: Contactez-nous
+    headline: Un projet en tête ?
+    text: Parlons-en
   visit: Visiter le site web
   copy: Copié !
   directions: Obtenir l’itinéraire
