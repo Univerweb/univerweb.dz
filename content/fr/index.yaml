@@ -19,7 +19,7 @@ hero:
     path: /agence
 
 sectionRealisation:
-  headline: Des projets qui transforment des idées en succès digitaux.
+  headline: Nous soignons chaque site jusqu’au dernier détail.
   lead:
     Découvrez nos réalisations sur mesure, conçues avec exigence. Chaque projet
     témoigne de notre volonté d’allier performance technique, design UX soigné
@@ -29,7 +29,7 @@ sectionRealisation:
     path: realisations
 
 sectionPrestations:
-  headline: Des solutions clés en main et sur mesure.
+  headline: Ce dont vous avez besoin, quand vous en avez besoin.
   lead:
     Nous concevons des sites sur mesure, assurons un hébergement haute
     performance, forgeons votre identité visuelle et optimisons votre
