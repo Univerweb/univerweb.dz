@@ -1,10 +1,18 @@
 import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
 import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
 
 const ipxPrefix = /^\/_ipx\/([^/]+)/
 
-export const ipxCacheDir = join(process.cwd(), 'node_modules/.cache/ipx')
+function ipxVersions(): string {
+  const lockfile = readFileSync(join(process.cwd(), 'pnpm-lock.yaml'), 'utf8')
+  return [...new Set(lockfile.match(/^ {2}(?:ipx|sharp)@[^:(\s]+/gm))].map(v => v.trim()).sort().join('_')
+}
+
+export const ipxCacheDir = process.env.IPX_CACHE_DIR
+  ? join(process.env.IPX_CACHE_DIR, ipxVersions())
+  : join(process.cwd(), 'node_modules/.cache/ipx')
 
 export function ipxSource(route: string): string | undefined {
   const path = decodeURI(route)
