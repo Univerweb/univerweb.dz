@@ -7,9 +7,9 @@ description:
 hero:
   headline: Votre site web, pensé pour vous seul.
   lead:
-    Depuis plus de {years} ans, nous concevons des sites bâtis autour de vos
-    besoins, loin des modèles tout faits ; des sites qui reflètent votre
-    identité et accompagnent votre croissance.
+    'Depuis plus de {years} ans, nous concevons des sites bâtis autour de vos
+    besoins, loin du préfabriqué ; des sites faits pour durer et fidèles à votre
+    identité.'
   cta:
     label: Parlons de votre projet
     path: /contact
