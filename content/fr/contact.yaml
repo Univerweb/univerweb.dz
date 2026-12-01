@@ -1,8 +1,8 @@
 title: Contactez notre agence
 description:
-  Parlons de votre projet ! Univerweb vous accompagne dans la création de votre
-  site web et bien plus encore. Échangeons sur votre vision digitale et
-  concrétisons-la ensemble.
+  'Un nouveau site, une refonte ou une question sur votre site ? Écrivez à
+  Univerweb, agence web à Alger depuis 2011 : le premier échange ne vous engage
+  à rien.'
 
 headline: Parlons de votre projet.
 lead:
@@ -14,7 +14,6 @@ footer:
   lead:
     'Écrivez-nous pour un nouveau projet comme pour une simple question : le
     premier échange ne vous engage à rien.'
-
 address:
   streetAddress: 62 Coop. El Mebnia, Birkhadem
   postalCode: 16 029

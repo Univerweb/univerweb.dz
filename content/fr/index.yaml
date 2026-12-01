@@ -7,10 +7,9 @@ description:
 hero:
   headline: Votre site web, pensé pour vous seul.
   lead:
-    Votre succès digital repose sur une présence en ligne performante. Univerweb
-    est votre partenaire idéal, intégrant création de sites sur mesure, identité
-    de marque forte, hébergement fiable et marketing digital axé résultats.
-    Bâtissons ensemble votre croissance.
+    Depuis plus de {years} ans, nous concevons des sites bâtis autour de vos
+    besoins, loin des modèles tout faits ; des sites qui reflètent votre
+    identité et accompagnent votre croissance.
   cta:
     label: Parlons de votre projet
     path: /contact
