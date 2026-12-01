@@ -2,6 +2,8 @@
   "name": "Univerweb",
   "short_name": "Univerweb",
   "description": "Création de sites web, hébergement, identité de marque et marketing digital.",
+  "lang": "fr-FR",
+  "dir": "ltr",
   "id": "/",
   "start_url": "/",
   "theme_color": "#fff",
@@ -40,13 +42,15 @@
       "src": "/images/screenshot-wide.png",
       "sizes": "2560x1440",
       "type": "image/png",
-      "form_factor": "wide"
+      "form_factor": "wide",
+      "label": "Page d’accueil d’Univerweb"
     },
     {
       "src": "/images/screenshot-narrow.png",
-      "sizes": "1280x2272",
+      "sizes": "1170x2532",
       "type": "image/png",
-      "form_factor": "narrow"
+      "form_factor": "narrow",
+      "label": "Page d’accueil d’Univerweb"
     }
   ]
 }
