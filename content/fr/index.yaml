@@ -29,9 +29,8 @@ sectionRealisation:
 sectionPrestations:
   headline: 'Votre logo, votre site, son hébergement : un seul prestataire.'
   lead:
-    Nous concevons des sites sur mesure, assurons un hébergement haute
-    performance, forgeons votre identité visuelle et optimisons votre
-    référencement pour pérenniser votre activité.
+    'Pas de graphiste d’un côté, de développeur de l’autre et d’hébergeur
+    ailleurs : nous assurons tout, et tout s’accorde.'
 
 sectionBlog:
   headline: Le web, expliqué simplement.
