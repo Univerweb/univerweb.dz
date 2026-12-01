@@ -5,7 +5,7 @@ description:
   efficace. Boostez votre présence en ligne dès aujourd’hui.
 
 hero:
-  headline: Votre succès digital, notre mission.
+  headline: Votre site web, pensé pour vous seul.
   lead:
     Votre succès digital repose sur une présence en ligne performante. Univerweb
     est votre partenaire idéal, intégrant création de sites sur mesure, identité
@@ -36,11 +36,10 @@ sectionPrestations:
     référencement pour pérenniser votre activité.
 
 sectionBlog:
-  headline: Le savoir digital à portée de clic.
+  headline: Le web, expliqué simplement.
   lead:
-    Plongez dans nos articles d’experts pour maîtriser les meilleures pratiques
-    du web, optimiser votre référencement naturel et garder une longueur
-    d’avance sur votre marché.
+    Des articles pour comprendre Internet, l’IA et les outils numériques, sans
+    jargon.
   cta:
     label: Lire les articles
     path: blog
