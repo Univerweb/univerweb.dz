@@ -2,22 +2,22 @@
 const { t, locale } = useI18n()
 const config = useRuntimeConfig()
 
-const { data: footer } = await useAsyncData(
+const { data: contact } = await useAsyncData(
   () => `footer-${locale.value}`,
   () => queryCollection(`contact_${locale.value}`)
-    .select('lead', 'address', 'platforms')
+    .select('footer', 'address', 'platforms')
     .first(),
   { watch: [locale] },
 )
 </script>
 
 <template>
-  <footer v-if="footer" id="footer">
+  <footer v-if="contact" id="footer">
     <div>
       <address class="address" :title="t('footer.address')">
         <strong>{{ t('site.name') }}</strong><br>
-        {{ footer.address.streetAddress }}<br>
-        <span dir="ltr">{{ footer.address.postalCode }}</span> {{ footer.address.addressLocality }}<br>
+        {{ contact.address.streetAddress }}<br>
+        <span dir="ltr">{{ contact.address.postalCode }}</span> {{ contact.address.addressLocality }}<br>
         <a
           href="https://www.google.com/maps/dir/?api=1&destination=36.720937,3.047607"
           target="_blank"
@@ -36,23 +36,23 @@ const { data: footer } = await useAsyncData(
       </p>
     </div>
 
-    <p class="lead">
-      {{ footer.lead }}
-    </p>
-
     <div>
+      <p class="lead">
+        {{ contact.footer.lead }}
+      </p>
+
       <a :href="`mailto:${config.public.baseEmail}`" :aria-label="t('ariaLabels.email')" class="link outfit" dir="ltr">
         {{ config.public.baseEmail }}
       </a>
-
-      <ul class="socials">
-        <li v-for="(platform, index) in footer.platforms" :key="index">
-          <a :href="platform.url" :aria-label="`${t('ariaLabels.joinUs')} ${platform.name}`">
-            <component :is="platform.icon" />
-          </a>
-        </li>
-      </ul>
     </div>
+
+    <ul class="socials">
+      <li v-for="(platform, index) in contact.platforms" :key="index">
+        <a :href="platform.url" :aria-label="`${t('ariaLabels.joinUs')} ${platform.name}`">
+          <component :is="platform.icon" />
+        </a>
+      </li>
+    </ul>
 
     <div class="copy">
       <p>

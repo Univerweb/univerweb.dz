@@ -25,10 +25,15 @@
   }
 
   footer & {
-    @include typo(var(--font-size-20));
+    max-width: 34rem;
 
-    margin: 0;
-    max-width: 25rem;
+    @media (min-width: $bp-md) {
+      @include typo(var(--font-size-20));
+    }
+
+    @media (min-width: $bp-lg) {
+      max-width: 18rem;
+    }
   }
 }
 

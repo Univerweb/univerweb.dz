@@ -6,15 +6,17 @@ footer {
 
   padding: var(--spacing-48) var(--gutter);
   display: grid;
-  justify-content: center;
   gap: var(--spacing-48);
   transform: translateY(var(--header-height));
 
-  @media (min-width: $bp-lg) {
+  @media (min-width: $bp-md) {
     padding-block: var(--spacing-144);
     gap: var(--spacing-96);
+    grid-template-columns: repeat(2, auto);
+  }
+
+  @media (min-width: $bp-lg) {
     grid-template-columns: repeat(3, auto);
-    grid-template-rows: repeat(2, auto);
     justify-content: space-between;
   }
 
@@ -34,12 +36,7 @@ footer {
   display: grid;
   grid-template-columns: repeat(4, auto);
   justify-content: space-between;
-  margin-top: var(--spacing-12);
-  max-width: 12.5rem;
-
-  @media (min-width: $bp-md) {
-    max-width: 17.5rem;
-  }
+  width: 12.5rem;
 
   a {
     display: grid;
@@ -57,8 +54,8 @@ footer {
   display: grid;
   gap: var(--spacing-8);
 
-  @media (min-width: $bp-lg) {
-    grid-column: span 3 / span 3;
+  @media (min-width: $bp-md) {
+    grid-column: 1 / -1;
   }
 
   p {

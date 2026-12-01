@@ -4,10 +4,17 @@ description:
   site web et bien plus encore. Échangeons sur votre vision digitale et
   concrétisons-la ensemble.
 
+headline: Contactez notre agence
 lead:
   La création de sites web est au cœur de notre expertise. Et bien plus encore !
   Parlez-nous de votre vision, nous serions ravis de vous accompagner pour la
   concrétiser.
+
+footer:
+  lead:
+    La création de sites web est au cœur de notre expertise. Et bien plus
+    encore ! Parlez-nous de votre vision, nous serions ravis de vous accompagner
+    pour la concrétiser.
 
 address:
   streetAddress: 62 Coop. El Mebnia, Birkhadem
