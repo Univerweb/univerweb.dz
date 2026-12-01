@@ -49,8 +49,13 @@
           border-radius: var(--radius-pill);
           transform: translate(-50%, -50%);
 
-          &.expanded {
-            transform: translate(-50%, -50%) rotate(-90deg);
+          &:last-child {
+            transform: translate(-50%, -50%) rotate(90deg);
+          }
+
+          &.expanded,
+          &.expanded + span {
+            transform: translate(-50%, -50%) rotate(180deg);
           }
         }
       }
@@ -58,6 +63,8 @@
 
     .columns-1 {
       @include transition(height);
+
+      align-content: start;
 
       p {
         margin-bottom: var(--spacing-12);
