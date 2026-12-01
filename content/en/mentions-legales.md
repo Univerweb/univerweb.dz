@@ -22,7 +22,7 @@ The [univerweb.dz](https://univerweb.dz) website is published by:
 - Tax Identification Number (NIF): 0011 16 0987186 77
 - Tax Article (AI): 16 12 1632406
 - Contact: contact@univerweb.dz
-- Activity: Digital agency, custom website design, hosting, and maintenance.
+- Activity: Web agency, custom website design, hosting, and maintenance.
 
 ## Hosting and Infrastructure
 
