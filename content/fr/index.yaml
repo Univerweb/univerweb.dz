@@ -20,9 +20,8 @@ hero:
 sectionRealisation:
   headline: Nous soignons chaque site jusqu’au dernier détail.
   lead:
-    Découvrez nos réalisations sur mesure, conçues avec exigence. Chaque projet
-    témoigne de notre volonté d’allier performance technique, design UX soigné
-    et impact concret pour nos clients.
+    'Mise en page, lisibilité sur téléphone, rapidité de chargement : rien n’est
+    laissé au hasard. Parcourez nos réalisations et jugez par vous-même.'
   cta:
     label: Voir nos réalisations
     path: realisations
