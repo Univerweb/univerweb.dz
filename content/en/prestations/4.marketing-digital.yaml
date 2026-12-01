@@ -1,35 +1,27 @@
 seo:
   title: 'Digital Marketing: SEO, SEA & Social Media'
   description:
-    Boost your visibility with Univerweb and transform your traffic into
-    opportunities through effective SEO, targeted online advertising, and
-    engaging social media marketing to maximize conversions.
+    Univerweb improves your ranking on Google, manages your advertising
+    campaigns, and runs your social media, from 60,000 DA excl. VAT per month.
 title: Digital Marketing
 description:
-  Your advertising campaigns are an engine. We oil them, boost them to premium…
-  and make them roar on the highway rather than purr in the city!
+  Be found on Google and present on social media, with results you can measure.
 
 createdAt: 2025-04-29
-updatedAt: 2026-11-10
+updatedAt: 2026-12-01
 
 icon: IconDigitalMarketing
-cta: Boost Your Growth
+cta: Get More Visibility
 alt:
   'Icon illustration of digital marketing solutions: Search Engine Optimization
   (SEO) and Online Advertising (SEA/SEM).'
 
 intro:
-  - In the digital age, an online presence is no longer enough; it must be
-    visible, relevant, and capable of engaging your audience to convert them
-    into customers. Digital marketing is the set of levers and techniques that
-    allow you to effectively achieve your business objectives in the digital
-    environment.
-
-  - At Univerweb, we create custom digital marketing strategies, perfectly
-    aligned with your activity and objectives. Focused on data analysis and
-    return on investment (ROI), we implement the most suitable campaigns to
-    increase your visibility, generate qualified traffic, and concretely develop
-    your online revenue.
+  - 'A website only brings in customers if people can find it. Digital marketing
+    covers the ways to make it visible: ranking on Google, online advertising,
+    and social media.'
+  - We choose with you the channels that suit your business and your budget,
+    then track the results to adjust whatever needs adjusting.
 
 solutions:
   title: Our Digital Marketing Solutions
@@ -54,14 +46,11 @@ solutions:
 features:
   title: Key Elements of Our Strategies
   tags:
-    - Personalized strategies
-    - Data-driven approach
-    - Focus on ROI
-    - Targeted campaigns
-    - Multi-channel approach
-    - Transparent reporting
-    - Team expertise
-    - Strategic and competitive intelligence
+    - Goals set with you
+    - Multiple channels
+    - Measured results
+    - Regular reports
+    - Competitive monitoring
 
 process:
   title: Our Digital Marketing Process

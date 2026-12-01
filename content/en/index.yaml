@@ -1,16 +1,13 @@
-title: Website Creation, Hosting & Digital Marketing in Algeria
+title: 'Web Agency in Algiers: Website Creation'
 description:
-  Univerweb supports your digital success with custom websites, reliable
-  hosting, a strong visual identity, and effective marketing. Boost your online
-  presence today.
+  'A web agency in Algiers since 2011, Univerweb creates your website, hosts it,
+  and designs your brand identity: one provider for everything.'
 
 hero:
-  headline: Your Digital Success, Our Mission.
+  headline: Your Website, Designed for You Alone.
   lead:
-    Your digital success relies on a high-performing online presence. Univerweb
-    is your ideal partner, integrating custom website creation, strong brand
-    identity, reliable hosting, and results-driven digital marketing. Let’s
-    build your growth together.
+    'For more than {years} years, we have designed websites built around your
+    needs, never off the shelf: websites made to last and true to your identity.'
   cta:
     label: Let’s Talk about Your Project
     path: /contact
@@ -19,26 +16,25 @@ hero:
     path: /agence
 
 sectionRealisation:
-  headline: Projects That Transform Ideas into Digital Success.
+  headline: We Take Care of Every Site, Down to the Last Detail.
   lead:
-    Explore our custom-built projects, crafted with precision. Each realization
-    highlights our commitment to combining technical performance, refined UX
-    design, and tangible impact for our clients.
+    'Layout, readability on phones, loading speed: nothing is left to chance.
+    Browse our work and judge for yourself.'
   cta:
-    label: Propel Your Ideas
+    label: See Our Work
     path: realisations
 
 sectionPrestations:
-  headline: Turnkey & Custom Solutions.
+  headline: 'Your Logo, Your Website, Its Hosting: One Provider.'
   lead:
-    We build custom websites, provide high-performance hosting, craft your
-    visual identity, and optimize your SEO to sustainably power your business.
+    'No designer on one side, developer on the other, and host somewhere else:
+    we handle it all, and it all fits together.'
 
 sectionBlog:
-  headline: Digital Knowledge Is Just a Click Away.
+  headline: The Web, Explained Simply.
   lead:
-    Dive into our expert articles to master web best practices, optimize your
-    organic search ranking, and stay ahead in your market.
+    Articles to help you understand the internet, AI, and digital tools, without
+    jargon.
   cta:
-    label: Boost Your Digital Knowledge
+    label: Read the Articles
     path: blog

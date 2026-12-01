@@ -1,16 +1,15 @@
 seo:
-  title: 'Website Creation: Custom, Fluid UX & SEO'
+  title: Custom Website Design in Algiers
   description:
-    Create your custom website with Univerweb and capture your visitors’
-    attention with a modern design, a seamless user experience, robust
-    development, and SEO optimization for an effective digital presence.
+    'Univerweb designs websites tailored to your business, with Drupal or Nuxt:
+    fast, mobile-friendly, accessible, and well ranked.'
 title: Website Creation
 description:
-  Your website is a tireless employee working 24/7. We design it to brilliantly
-  convert your visitors into paying clients… even while you sleep!
+  A website designed for your business and your customers, one you can keep
+  evolving for years.
 
 createdAt: 2025-04-29
-updatedAt: 2026-11-08
+updatedAt: 2026-12-01
 
 icon: IconWebsiteCreation
 cta: Create Your Website
@@ -19,25 +18,19 @@ alt:
   diverse projects from e-catalogs to institutional sites.
 
 intro:
-  - Your website is the first impression you make online and an essential lever
-    for your development. At Univerweb, we design and develop websites that are
-    not just beautiful, but above all high-performing, intuitive, and perfectly
-    adapted to your objectives.
-
-  - Our strategic approach combines careful UX/UI design to create fluid and
-    engaging user experiences, with robust web development (Front-end and
-    Back-end) guaranteeing reliability, speed, and scalability. Thus, we bring
-    your digital vision to life with comprehensive technical expertise, capable
-    of meeting all your specific needs.
+  - Your website is often a customer’s first contact with your business. It must
+    be clear, fast, and easy to read, on a phone as well as on a computer.
+  - 'We design every site around your business: its pages, its design, and its
+    features. We build it with Drupal if you want to manage your content
+    yourself, or with Nuxt for a lighter site.'
 
 solutions:
   title: Our Website Creation Solutions
   list:
-    - title: Functional & Custom Website
+    - title: Functional Website
       description:
-        Develop a unique web solution to meet specific business needs (internal
-        management, interactive tools, complex platforms…). We design custom web
-        applications to optimize your processes or offer innovative services.
+        'A web tool built for a specific need in your business: internal
+        management, customer area, interactive tool, or business platform.'
 
     - title: Listings Website
       description:

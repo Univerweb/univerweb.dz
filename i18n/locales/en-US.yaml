@@ -41,8 +41,8 @@ actions:
     main: Skip to main content
     footer: Skip to footer
   requestMeeting:
-    headline: Convinced? Let’s Have a Coffee Together.
-    text: Get in Touch
+    headline: Have a Project in Mind?
+    text: Let’s Talk
   visit: Visit Website
   copy: Copied!
   directions: Get Directions
@@ -53,8 +53,8 @@ headings:
   completedServices: Completed Services
   technologiesUsed: Technologies Used
   about: About {client}
-  otherSimilar: Other Similar & Tailor-Made Projects
-  otherTurnkey: Other Turnkey & Custom Solutions
+  otherSimilar: Other Similar Projects
+  otherTurnkey: Our Other Services
   mapLocation: Where to Find Us
   otherContact: Other Ways to Contact Us
   manager: Manager
