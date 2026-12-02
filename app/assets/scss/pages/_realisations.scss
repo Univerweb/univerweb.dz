@@ -3,10 +3,13 @@
 
 .realisations {
   .technos {
+    @include transition(color);
+
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-12);
     margin-top: var(--spacing-12);
+    color: var(--text-color-heading);
 
     li {
       display: flex;
