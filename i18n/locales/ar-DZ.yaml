@@ -63,6 +63,7 @@ headings:
 
 category:
   showcaseWebsite: موقع تعريفي
+  corporateWebsite: موقع شركة
   institutionalWebsite: موقع مؤسساتي
   functionalWebsite: موقع وظيفي
   listingsWebsite: موقع إعلانات مبوبة
@@ -107,6 +108,13 @@ services:
     name: تطوير Nuxt
     icon:
       - IconNuxt
+  decoupled:
+    name: معمارية منفصلة
+    icon:
+      - IconNuxt
+      - IconDrupal
+      - IconPhp
+      - IconMariadb
   hosting:
     name: استضافة الموقع
 

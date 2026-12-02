@@ -9,7 +9,7 @@ description:
   pendant des années.
 
 createdAt: 2025-04-29
-updatedAt: 2026-12-01
+updatedAt: 2026-12-02
 
 icon: IconWebsiteCreation
 cta: Créer votre site web
@@ -24,7 +24,9 @@ intro:
 
   - 'Nous concevons chaque site à partir de votre activité : ses pages, son
     design et ses fonctions. Nous le développons sous Drupal si vous voulez
-    gérer vos contenus vous-même, ou sous Nuxt pour un site plus léger.'
+    gérer vos contenus vous-même, sous Nuxt pour un site plus léger, ou en
+    architecture découplée, qui réunit les deux : Drupal pour gérer vos
+    contenus, Nuxt pour un site très rapide.'
 
 solutions:
   title: Nos solutions de création de sites web
@@ -40,12 +42,19 @@ solutions:
         utilisateurs peuvent publier et consulter des petites annonces classées
         par catégories (immobilier, emploi, véhicules, etc.).
 
+    - title: Site corporate
+      description:
+        Présentez votre entreprise, ses métiers, sa gouvernance et ses
+        engagements. Un site à la hauteur de votre image de marque, pour
+        convaincre clients, partenaires et candidats, avec un espace actualités
+        pour faire vivre votre communication.
+
     - title: Site institutionnel
       description:
-        Développez une plateforme complète et professionnelle pour les
-        organisations, administrations ou grandes entreprises. Véhiculez vos
-        valeurs, partagez vos informations clés et renforcez votre image
-        officielle avec une présence en ligne d’envergure.
+        Développez une plateforme complète pour une organisation, une
+        administration ou une association. Partagez vos missions et vos
+        informations clés, et affirmez votre image officielle avec une présence
+        en ligne d’envergure.
 
     - title: Site d’actualité
       description:
@@ -160,6 +169,14 @@ faq:
         facilement votre contenu (textes, images, articles de blog, produits,
         etc.) sans aucune connaissance technique. Nous proposons des formations
         si nécessaire.
+
+    - question: Qu’est-ce qu’une architecture découplée ?
+      answer:
+        'Le site est séparé en deux : Drupal gère les contenus et les met à
+        disposition par une API, Nuxt affiche les pages. Vous gardez une
+        interface d’administration complète, et vos visiteurs profitent d’un
+        site plus rapide et plus sûr, dont l’interface peut évoluer sans toucher
+        aux contenus.'
 
     - question:
         Proposez-vous des services de maintenance pour le site après son
