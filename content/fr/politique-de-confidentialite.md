@@ -1,8 +1,8 @@
 ---
 title: Politique de confidentialité
-description: Politique de confidentialité et respect de la vie privée sur le site d’Univerweb, agence web et développement sur mesure à Alger, Algérie.
+description: Politique de confidentialité du site d’Univerweb, agence web à Alger : données collectées, prestataires tiers, cookies et vos droits.
 createdAt: 2026-11-08
-updatedAt: 2026-11-30
+updatedAt: 2026-12-02
 ---
 
 ::lead

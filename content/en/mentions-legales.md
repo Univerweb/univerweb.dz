@@ -1,8 +1,8 @@
 ---
 title: Legal Notice
-description: Legal notice and regulatory information for the Univerweb website, web agency and custom development in Algiers, Algeria.
+description: Legal notice for the Univerweb website, web agency in Algiers: publisher, hosting, intellectual property, and applicable law.
 createdAt: 2026-11-08
-updatedAt: 2026-11-30
+updatedAt: 2026-12-02
 ---
 
 ::lead
