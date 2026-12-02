@@ -18,7 +18,7 @@ Site vitrine d'Univerweb (agence web, Alger). Nuxt 4 + Vue 3 + TypeScript, conte
 - `content.config.ts` : collections et schémas Zod
 - `i18n/locales/*.yaml` : traductions de l'interface (`fr-FR`, `en-US`, `ar-DZ`)
 - `server/` : middlewares et utilitaires Nitro ; pour l’instant, seulement le cache des images optimisées à la génération (`server/utils/ipxCache.ts`, `server/middleware/ipxCache.ts`, hooks `prerender:generate` et `compiled` dans `nuxt.config.ts`), conservé dans `node_modules/.cache/ipx` et par GitHub Actions (en local, la variable `IPX_CACHE_DIR` du `.env`, chemin absolu, le partage entre tous les dossiers de travail, rangé par versions d’ipx et de sharp ; variable locale, absente du workflow) ; les originaux servis par ipx sont retirés de `.output/public` en fin de génération
-- `public/` : polices, favicons, `robots.txt`, manifest
+- `public/` : polices, favicons, `robots.txt`, un manifest par langue (`site.webmanifest`, `site-en.webmanifest`, `site-ar.webmanifest`, liés selon la langue dans `useSeo`) : nom, description et légendes des captures traduits dans chacun
 
 ## Conventions générales
 
@@ -32,6 +32,7 @@ Site vitrine d'Univerweb (agence web, Alger). Nuxt 4 + Vue 3 + TypeScript, conte
 - Pas de type `any` explicite.
 - Commits en français au format Conventional Commits : `type(portée): description` (ex. `fix(blog): corriger la hauteur de police dans le contenu du blog`). Types : `feat`, `fix`, etc.
 - **Versions** : `"version"` de `package.json` toujours en semver complet (`6.0.0`, `6.2.0`, `6.4.5`) ; le tag Git retire les zéros de fin (`v6`, `v6.2`, `v6.4.5`). Une release accompagne chaque mise en ligne, pas chaque PR : mineure (`6.x.0`) si une fonctionnalité ou un changement visible a été fusionné depuis la dernière, correctif sinon ; un correctif urgent peut partir seul. Pas de PR de release à part : le commit `chore(release): passer la version à …` va dans la dernière PR fusionnée avant la mise en ligne (une PR `chore/release-…` seulement si aucune PR n’est en attente), puis le tag et la release GitHub sont posés sur le commit de fusion. Titres de PR au format Conventional Commits, comme les commits.
+- **Mise à jour avec `main`** : après une fusion de `main` dans une branche, `package.json` et `pnpm-lock.yaml` ne doivent porter que les changements de la PR (`git diff origin/main -- package.json pnpm-lock.yaml`) ; un conflit de version se résout sur la seule ligne `"version"`, jamais en gardant un des deux fichiers en entier (la #21 avait ainsi écrasé des versions de dépendances et fait échouer le déploiement, corrigé par la #62).
 
 ## Vue 3
 
