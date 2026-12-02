@@ -63,6 +63,7 @@ headings:
 
 category:
   showcaseWebsite: Site vitrine
+  corporateWebsite: Site corporate
   institutionalWebsite: Site institutionnel
   functionalWebsite: Site fonctionnel
   listingsWebsite: Site d’annonces
@@ -107,6 +108,13 @@ services:
     name: Développement Nuxt
     icon:
       - IconNuxt
+  decoupled:
+    name: Architecture découplée
+    icon:
+      - IconNuxt
+      - IconDrupal
+      - IconPhp
+      - IconMariadb
   hosting:
     name: Hébergement web
 

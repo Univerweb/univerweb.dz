@@ -9,7 +9,7 @@ description:
   evolving for years.
 
 createdAt: 2025-04-29
-updatedAt: 2026-12-01
+updatedAt: 2026-12-02
 
 icon: IconWebsiteCreation
 cta: Create Your Website
@@ -22,7 +22,9 @@ intro:
     be clear, fast, and easy to read, on a phone as well as on a computer.
   - 'We design every site around your business: its pages, its design, and its
     features. We build it with Drupal if you want to manage your content
-    yourself, or with Nuxt for a lighter site.'
+    yourself, with Nuxt for a lighter site, or with a decoupled architecture
+    that combines both: Drupal to manage your content, Nuxt for a very fast
+    site.'
 
 solutions:
   title: Our Website Creation Solutions
@@ -38,12 +40,19 @@ solutions:
         and view classified ads categorized by type (real estate, jobs,
         vehicles, etc.).
 
+    - title: Corporate Website
+      description:
+        Present your company, its business lines, its governance, and its
+        commitments. A website that lives up to your brand image, to win over
+        customers, partners, and job seekers, with a news section to keep your
+        communication alive.
+
     - title: Institutional Website
       description:
-        Develop a complete and professional platform for organizations,
-        administrations, or large companies. Convey your values, share your key
-        information, and strengthen your official image with a large-scale
-        online presence.
+        Develop a complete platform for an organization, an administration, or
+        an association. Share your missions and key information, and assert your
+        official image with a large-scale online presence.
+
     - title: News Website
       description:
         Create a dynamic portal to publish and organize information, press
@@ -152,6 +161,14 @@ faq:
         access to the administration interface to easily manage and update your
         content (texts, images, blog posts, products, etc.) without any
         technical knowledge. We offer training if needed.
+
+    - question: What is a decoupled architecture?
+      answer:
+        'The site is split in two: Drupal manages the content and makes it
+        available through an API, while Nuxt displays the pages. You keep a
+        complete administration interface, and your visitors enjoy a faster,
+        more secure site whose interface can evolve without touching the
+        content.'
 
     - question: Do you offer website maintenance services after its launch?
       answer:
