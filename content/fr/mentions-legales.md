@@ -1,8 +1,8 @@
 ---
 title: Mentions légales
-description: Mentions légales et informations réglementaires du site d’Univerweb, agence web et développement sur mesure à Alger, Algérie.
+description: Mentions légales du site d’Univerweb, agence web à Alger : éditeur, hébergement, propriété intellectuelle et droit applicable.
 createdAt: 2026-11-08
-updatedAt: 2026-11-30
+updatedAt: 2026-12-02
 ---
 
 ::lead
@@ -22,7 +22,7 @@ Le site [univerweb.dz](https://univerweb.dz) est édité par :
 - Numéro d’identification fiscale (NIF) : 0011 16 0987186 77
 - Article d’imposition (AI) : 16 12 1632406
 - Contact : contact@univerweb.dz
-- Activité : Agence digitale, conception de sites web sur mesure, hébergement et maintenance.
+- Activité : Agence web, conception de sites web sur mesure, hébergement et maintenance.
 
 ## Hébergement et infrastructure
 

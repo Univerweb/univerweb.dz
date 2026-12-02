@@ -1,79 +1,66 @@
-title: Your Digital Agency in Algeria
+title: Web Agency in Algiers since 2011
 description:
-  Since 2011 in Algiers, Univerweb has been turning digital ambitions into real
-  success. Strategy, design, development, and hosting—all under one roof for a
-  powerful and tailored web presence.
+  A web agency founded in Algiers in 2011, Univerweb designs, hosts, and evolves
+  its clients’ websites, with one point of contact from start to finish.
 
-headline: Builders of Digital Success since 2011.
+headline: A Web Agency by Your Side since 2011.
 lead:
-  'Since our creation in Algiers in 2011, Univerweb has been driven by a unique
-  passion: transforming your digital ambitions into concrete success. We believe
-  in a personalized and integrated approach, where every project is an
-  opportunity to build a lasting relationship and demonstrate our expertise in
-  service of your growth.'
+  'Founded in Algiers in 2011, Univerweb designs websites, hosts them, and keeps
+  them alive for clinics, manufacturers, and institutions. One method, from the
+  first conversation to follow-up, and one standard: every site should serve the
+  people who visit it, for years to come.'
 
 method:
-  headline: Achieving Your Success, Together
+  headline: Five Steps, from the First Conversation to Follow-Up.
   list:
-    - title: Active Listening
+    - title: Listening
       description:
-        We immerse ourselves in your world to deeply understand your activity,
-        your challenges, and your ambitions. This is where the solid foundation
-        of your project is born.
+        We start by understanding your business, your customers, and what your
+        website should do for them. Everything else in the project follows from
+        that.
 
-    - title: Strategy and Design
+    - title: Design
       description:
-        Building on our analysis, we develop the digital strategy and design the
-        solution (design, architecture) that not only meets your needs but gives
-        you a distinctive advantage.
+        Based on what we have learned, we design the site’s structure and look,
+        page by page.
 
-    - title: Development and Integration
+    - title: Development
       description:
-        Our technical team brings the design to life with clean,
-        high-performing, and scalable code. We integrate the different building
-        blocks (website, hosting, marketing tools) seamlessly.
+        We build the site with clean, lasting code, using Drupal or Nuxt
+        depending on what the project requires.
 
-    - title: Testing and Deployment
+    - title: Testing and Launch
       description:
-        We rigorously test every aspect to guarantee impeccable quality and
-        optimal user experience before the secure launch of your solution.
+        We check every page on desktop, tablet, and phone, then launch the site
+        on the server we manage.
 
-    - title: Monitoring and Optimization
+    - title: Follow-Up
       description:
-        After going online, we remain by your side. We provide maintenance,
-        updates, and advise you on evolving your digital presence and maximizing
-        your results.
+        Once the site is live, we host it, keep it up to date, and remain your
+        point of contact as it evolves.
 
 choose:
-  headline: What Sets Us Apart
+  headline: What Sets Us Apart.
   list:
     - icon: IconSuccess
-      title: Your Success Is Our Priority
+      title: One Point of Contact, from Start to Finish
       description:
-        Since 2011, our passion is to transform your ambitions into measurable
-        growth. We don’t just provide deliverables; we focus on concrete results
-        and the return on investment of your digital actions.
+        'The person who listens to you is the person who designs and builds your
+        site: your request never gets passed from hand to hand.'
 
     - icon: IconExpertise
-      title: Integrated Expertise, Simplicity for You
+      title: Designed, Hosted, and Maintained by Us
       description:
-        'We bring all essential competencies together under one roof:
-        high-performing website creation, impactful brand identity, reliable
-        hosting, and results-driven digital marketing. This unique synergy
-        ensures a consistent and optimized online presence, without multiplying
-        your points of contact.'
+        'We host the sites we create and keep them up to date: if something goes
+        wrong, you only have one number to call.'
 
     - icon: IconApproach
-      title: A Truly Custom Approach
+      title: Loyal Clients since 2011
       description:
-        Forget generic solutions. Every project is unique. We immerse ourselves
-        in your world to design strategies and tools perfectly adapted to your
-        specificities, your objectives, and your budget.
+        Our first clients still trust us, as do those who have joined us since.
 
     - icon: IconExperience
-      title: Experience and Proximity at Your Service
+      title: Websites That Last
       description:
-        Strong with over {years} years of experience forged in Algiers, we know
-        the realities of the market. Our local presence allows us to be
-        responsive and offer you close support, based on a lasting relationship
-        of trust.
+        'We build our sites with proven, well-supported tools and update them
+        regularly: they stay secure and fast for years after launch.'

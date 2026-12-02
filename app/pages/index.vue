@@ -1,6 +1,7 @@
 <script setup lang="ts">
 const { locale, t } = useI18n()
 const { baseUrl } = useUrl()
+const { withYears } = useYears()
 
 const { data: home } = await useAsyncData(
   () => `home-${locale.value}`,
@@ -31,7 +32,7 @@ useSchemaOrg([
           {{ home.hero.headline }}
         </h1>
         <p class="lead">
-          {{ home.hero.lead }}
+          {{ withYears(home.hero.lead) }}
         </p>
         <div class="hero-actions">
           <NuxtLinkLocale :to="home.hero.cta.path" class="btn">

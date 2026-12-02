@@ -1,16 +1,15 @@
 seo:
-  title: 'Hosting: Domain Name, Email & SSL Certificate'
+  title: Web Hosting, .dz Domain Names, and Email
   description:
-    Opt for high-performance web hosting with Univerweb and ensure a reliable
-    and secure online presence with a personalized domain name, professional
-    email service, and an integrated SSL certificate.
+    Univerweb hosts your website with a .dz domain name, professional email
+    addresses, and an SSL certificate, from 5,000 to 58,000 DA excl. VAT per
+    year.
 title: Web Hosting
 description:
-  Your hosting is the heart that makes your website beat. We make it fast as
-  lightning… and always ready to welcome visitors without a hitch!
+  Your website, domain name, and email in one place, with one point of contact.
 
 createdAt: 2025-04-29
-updatedAt: 2026-11-10
+updatedAt: 2026-12-01
 
 icon: IconWebHosting
 cta: Host Your Website
@@ -19,19 +18,11 @@ alt:
   platform, professional email, and SSL security.'
 
 intro:
-  - A website needs solid foundations. These include reliable hosting to make it
-    accessible, a clear domain name to be easily found, an SSL certificate to
-    secure interactions and inspire trust, and professional email addresses for
-    credible communication. Properly managing these elements is essential to the
-    success of your digital presence.
-
-  - 'At Univerweb, website creation is our core business. To offer you a
-    simplified experience and a perfectly coherent solution, we provide an
-    integrated offer that couples your website creation with all necessary
-    services: high-performance hosting, domain registration/transfer, SSL
-    certificate, and professional messaging. This approach guarantees technical
-    synergy, optimized setup, and a single point of contact for your entire web
-    project.'
+  - To be online, a website needs hosting, a domain name so people can find it,
+    an SSL certificate to secure exchanges, and email addresses in your name.
+  - We bring these four services together, alongside the creation of your
+    website or for an existing site. You have just one point of contact, who
+    knows where to step in if there is a problem.
 
 solutions:
   title: Our Web Hosting Solutions
@@ -101,10 +92,9 @@ faq:
   questions:
     - question: Why choose our integrated offer for your website?
       answer:
-        By choosing our integrated offer in addition to your website creation,
-        you benefit from perfect synergy between development and infrastructure,
-        a single point of contact, and services optimized for the websites we
-        design.
+        Because you have one point of contact for the website, hosting, domain
+        name, and email. Since we know your site, we know where to step in if
+        there is a problem.
 
     - question: Do you only host websites that you create?
       answer:

@@ -1,37 +1,30 @@
 seo:
   title: 'Marketing digital : SEO, SEA et réseaux sociaux'
   description:
-    Boostez votre visibilité avec Univerweb et transformez votre trafic en
-    opportunités grâce à un référencement naturel (SEO) efficace, une publicité
-    en ligne ciblée et un marketing des réseaux sociaux engageant pour maximiser
-    vos conversions.
+    'Univerweb améliore votre référencement sur Google, gère vos campagnes
+    publicitaires et anime vos réseaux sociaux, à partir de 60 000 DA HT par
+    mois.'
 title: Marketing digital
 description:
-  Vos campagnes publicitaires sont un moteur. Nous les huilons, les boostons au
-  premium… et les faisons rugir sur autoroute plutôt que ronronner en ville !
+  Être trouvé sur Google et présent sur les réseaux sociaux, avec des résultats
+  que vous pouvez mesurer.
 
 createdAt: 2025-04-29
-updatedAt: 2026-11-10
+updatedAt: 2026-12-01
 
 icon: IconDigitalMarketing
-cta: Booster votre croissance
+cta: Gagner en visibilité
 alt:
   'Illustration par icônes des solutions de marketing digital : référencement
   naturel (SEO) et publicité en ligne (SEA/SEM).'
 
 intro:
-  - À l’ère du numérique, une présence en ligne ne suffit plus ; il faut la
-    rendre visible, pertinente et capable d’engager votre audience pour la
-    convertir en clients. Le marketing digital est l’ensemble des leviers et
-    techniques qui vous permettent d’atteindre efficacement vos objectifs
-    commerciaux dans l’environnement digital.
+  - 'Un site n’apporte des clients que si on le trouve. Le marketing digital
+    regroupe les moyens de le rendre visible : référencement sur Google,
+    publicité en ligne et réseaux sociaux.'
 
-  - Chez Univerweb, nous créons des stratégies de marketing digital sur mesure,
-    parfaitement alignées avec votre activité et vos objectifs. Axés sur
-    l’analyse des données et le retour sur investissement (ROI), nous mettons en
-    œuvre les campagnes les plus adaptées pour augmenter votre visibilité,
-    générer du trafic qualifié et développer concrètement votre chiffre
-    d’affaires en ligne.
+  - Nous choisissons avec vous les canaux adaptés à votre activité et à votre
+    budget, puis nous suivons les résultats pour ajuster ce qui doit l’être.
 
 solutions:
   title: Nos solutions de marketing digital
@@ -57,14 +50,12 @@ solutions:
 features:
   title: Les éléments clés de nos stratégies
   tags:
-    - Stratégies personnalisées
-    - Approche axée sur les données
-    - Focus sur le ROI
+    - Objectifs fixés avec vous
     - Campagnes ciblées
-    - Approche multi-canal
-    - Reporting transparent
-    - Expertise de l’équipe
-    - Veille stratégique et concurrentielle
+    - Plusieurs canaux
+    - Résultats mesurés
+    - Rapports réguliers
+    - Veille concurrentielle
 
 process:
   title: Notre processus en marketing digital

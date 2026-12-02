@@ -1,16 +1,15 @@
-title: Création de sites web, hébergement et marketing en Algérie
+title: 'Agence web à Alger : création de sites web'
 description:
-  Univerweb vous accompagne dans votre succès digital avec des sites web sur
-  mesure, un hébergement fiable, une identité visuelle forte et un marketing
-  efficace. Boostez votre présence en ligne dès aujourd’hui.
+  'Agence web à Alger depuis 2011, Univerweb assure la création de votre site
+  web, son hébergement et votre identité de marque : un seul prestataire pour
+  tout.'
 
 hero:
-  headline: Votre succès digital, notre mission.
+  headline: Votre site web, pensé pour vous seul.
   lead:
-    Votre succès digital repose sur une présence en ligne performante. Univerweb
-    est votre partenaire idéal, intégrant création de sites sur mesure, identité
-    de marque forte, hébergement fiable et marketing digital axé résultats.
-    Bâtissons ensemble votre croissance.
+    'Depuis plus de {years} ans, nous concevons des sites bâtis autour de vos
+    besoins, loin du préfabriqué ; des sites faits pour durer et fidèles à votre
+    identité.'
   cta:
     label: Parlons de votre projet
     path: /contact
@@ -19,28 +18,25 @@ hero:
     path: /agence
 
 sectionRealisation:
-  headline: Des projets qui transforment des idées en succès digitaux.
+  headline: Nous soignons chaque site jusqu’au dernier détail.
   lead:
-    Découvrez nos réalisations sur mesure, conçues avec exigence. Chaque projet
-    témoigne de notre volonté d’allier performance technique, design UX soigné
-    et impact concret pour nos clients.
+    'Mise en page, lisibilité sur téléphone, rapidité de chargement : rien n’est
+    laissé au hasard. Parcourez nos réalisations et jugez par vous-même.'
   cta:
-    label: Propulsez vos idées
+    label: Voir nos réalisations
     path: realisations
 
 sectionPrestations:
-  headline: Des solutions clés en main et sur mesure.
+  headline: 'Votre logo, votre site, son hébergement : un seul prestataire.'
   lead:
-    Nous concevons des sites sur mesure, assurons un hébergement haute
-    performance, forgeons votre identité visuelle et optimisons votre
-    référencement pour pérenniser votre activité.
+    'Pas de graphiste d’un côté, de développeur de l’autre et d’hébergeur
+    ailleurs : nous assurons tout, et tout s’accorde.'
 
 sectionBlog:
-  headline: Le savoir digital à portée de clic.
+  headline: Le web, expliqué simplement.
   lead:
-    Plongez dans nos articles d’experts pour maîtriser les meilleures pratiques
-    du web, optimiser votre référencement naturel et garder une longueur
-    d’avance sur votre marché.
+    Des articles pour comprendre Internet, l’IA et les outils numériques, sans
+    jargon.
   cta:
-    label: Boostez votre savoir digital
+    label: Lire les articles
     path: blog

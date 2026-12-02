@@ -1,0 +1,56 @@
+{
+  "name": "يونيفارواب",
+  "short_name": "يونيفارواب",
+  "description": "إنشاء مواقع الويب، واستضافة الويب، وهوية العلامة التجارية، والتسويق الرقمي.",
+  "lang": "ar-DZ",
+  "dir": "rtl",
+  "id": "/",
+  "start_url": "/ar",
+  "theme_color": "#fff",
+  "background_color": "#fff",
+  "orientation": "portrait",
+  "display_override": ["window-controls-overlay", "minimal-ui"],
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/site-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/site-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/site-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/site-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/screenshot-wide-ar.png",
+      "sizes": "2560x1440",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "الصفحة الرئيسية ليونيفارواب"
+    },
+    {
+      "src": "/images/screenshot-narrow-ar.png",
+      "sizes": "1170x2532",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "الصفحة الرئيسية ليونيفارواب"
+    }
+  ]
+}

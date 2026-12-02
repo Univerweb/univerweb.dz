@@ -1,82 +1,67 @@
-title: Votre agence digitale en Algérie
+title: Agence web à Alger depuis 2011
 description:
-  Depuis 2011 à Alger, Univerweb transforme les ambitions digitales en succès
-  concrets. Stratégie, design, développement et hébergement réunis sous un même
-  toit pour une présence web puissante et sur mesure.
+  'Agence web fondée à Alger en 2011, Univerweb conçoit, héberge et fait évoluer
+  les sites de ses clients, avec un seul interlocuteur du début à la fin.'
 
-headline: Bâtisseurs de succès digital depuis 2011.
+headline: Une agence web à vos côtés depuis 2011.
 lead:
-  'Depuis notre création à Alger en 2011, Univerweb est animée par une passion
-  unique : transformer vos ambitions digitales en succès concrets. Nous croyons
-  en une approche personnalisée et intégrée, où chaque projet est l’opportunité
-  de bâtir une relation durable et de démontrer notre savoir-faire au service de
-  votre croissance.'
+  'Fondée à Alger en 2011, Univerweb conçoit des sites web, les héberge et les
+  fait vivre, pour des cliniques, des industriels et des institutions. Une même
+  méthode, de la première écoute au suivi, et une même exigence : que chaque
+  site serve ceux qui le visitent, longtemps.'
 
 method:
-  headline: Atteindre votre succès, ensemble
+  headline: Cinq étapes, de la première écoute au suivi.
   list:
-    - title: Écoute active
+    - title: Écoute
       description:
-        Nous plongeons dans votre univers pour comprendre en profondeur votre
-        activité, vos défis et vos ambitions. C’est ici que naît la fondation
-        solide de votre projet.
+        Nous commençons par comprendre votre activité, vos clients et ce que
+        votre site doit leur apporter. Tout le reste du projet en découle.
 
-    - title: Stratégie et conception
+    - title: Conception
       description:
-        Forts de notre analyse, nous élaborons la stratégie digitale et
-        concevons la solution (design, architecture) qui non seulement répond à
-        vos besoins, mais vous donne un avantage distinctif.
+        À partir de ce que nous avons appris, nous concevons la structure du
+        site et son design, page par page.
 
-    - title: Développement et intégration
+    - title: Développement
       description:
-        Notre équipe technique donne vie à la conception avec un code propre,
-        performant et évolutif. Nous intégrons les différentes briques (site,
-        hébergement, outils marketing) de manière fluide.
+        Nous développons le site avec un code propre et durable, sous Drupal ou
+        Nuxt selon ce que le projet demande.
 
-    - title: Tests et déploiement
+    - title: Tests et mise en ligne
       description:
-        Nous testons rigoureusement chaque aspect pour garantir une qualité
-        irréprochable et une expérience utilisateur optimale avant le lancement
-        sécurisé de votre solution.
+        Nous vérifions chaque page sur ordinateur, tablette et téléphone, puis
+        mettons le site en ligne sur le serveur que nous administrons.
 
-    - title: Suivi et optimisation
+    - title: Suivi
       description:
-        Après la mise en ligne, nous restons à vos côtés. Nous assurons la
-        maintenance, les mises à jour et vous conseillons pour faire évoluer
-        votre présence digitale et maximiser vos résultats.
+        Une fois le site en ligne, nous l’hébergeons, le maintenons à jour et
+        restons votre interlocuteur pour le faire évoluer.
 
 choose:
-  headline: Ce qui fait notre différence
+  headline: Ce qui fait notre différence.
   list:
     - icon: IconSuccess
-      title: Votre succès est notre priorité
+      title: Un seul interlocuteur, du début à la fin
       description:
-        Depuis 2011, notre passion est de transformer vos ambitions en
-        croissance mesurable. Nous ne nous contentons pas de livrables ; nous
-        nous concentrons sur les résultats concrets et le retour sur
-        investissement de vos actions digitales.
+        'Celui qui vous écoute est celui qui conçoit et développe votre site :
+        votre demande ne passe pas de main en main.'
 
     - icon: IconExpertise
-      title: Expertise intégrée, simplicité pour vous
+      title: Conçu, hébergé et maintenu par nous
       description:
-        'Nous réunissons sous un même toit toutes les compétences essentielles :
-        création de sites performants, identité de marque percutante,
-        hébergement fiable, et marketing digital axé performance. Cette synergie
-        unique vous assure une présence en ligne cohérente et optimisée, sans
-        multiplier les interlocuteurs.'
+        'Nous hébergeons les sites que nous créons et les tenons à jour : en cas
+        de souci, vous n’avez qu’un numéro à appeler.'
 
     - icon: IconApproach
-      title: Une approche véritablement sur mesure
+      title: Des clients fidèles depuis 2011
       description:
-        Oubliez les solutions génériques. Chaque projet est unique. Nous nous
-        immergeons dans votre univers pour concevoir des stratégies et des
-        outils parfaitement adaptés à vos spécificités, vos objectifs et votre
-        budget.
+        Nos premiers clients nous font toujours confiance, comme ceux qui nous
+        ont rejoints depuis.
 
     - icon: IconExperience
-      title: L’expérience et la proximité à votre service
+      title: Des sites qui durent
       description:
-        Forts de plus de {years} ans d’expérience forgée à Alger, nous
-        connaissons les réalités du marché. Notre ancrage local nous permet
-        d’être réactifs et de vous offrir un accompagnement de proximité, basé
-        sur une relation de confiance durable.
+        'Nous construisons nos sites avec des outils éprouvés et suivis, et les
+        mettons à jour régulièrement : ils restent sûrs et rapides des années
+        après leur mise en ligne.'

@@ -98,7 +98,7 @@ export function useSeo(options: Options) {
       { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg', sizes: 'any' },
       { rel: 'icon', type: 'image/png', href: '/favicon-48x48.png', sizes: '48x48' },
       { rel: 'apple-touch-icon', href: '/apple-touch-icon.png', sizes: '180x180' },
-      { rel: 'manifest', href: '/site.webmanifest' },
+      { rel: 'manifest', href: () => locale.value === 'fr' ? '/site.webmanifest' : `/site-${locale.value}.webmanifest` },
       { rel: 'canonical', href: ogUrl },
       { rel: 'alternate', href: linkAltFr, hreflang: 'x-default' },
       { rel: 'alternate', href: linkAltFr, hreflang: 'fr' },

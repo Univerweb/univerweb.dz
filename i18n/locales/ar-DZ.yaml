@@ -41,8 +41,8 @@ actions:
     main: الانتقال إلى المحتوى الرئيسي
     footer: الانتقال إلى التذييل
   requestMeeting:
-    headline: مقتنع؟ لنشرب القهوة معًا.
-    text: اتصل بنا
+    headline: هل لديكم مشروع؟
+    text: لنتحدث عنه
   visit: زيارة الموقع
   copy: نسخ!
   directions: الحصول على الاتجاهات
@@ -53,8 +53,8 @@ headings:
   completedServices: الخدمات المُنجزة
   technologiesUsed: التقنيات المستخدمة
   about: نبذة عن {client}
-  otherSimilar: مشاريع أخرى مماثلة ومخصصة حسب الطلب
-  otherTurnkey: حلول أخرى متكاملة ومخصصة حسب الطلب
+  otherSimilar: مشاريع أخرى مماثلة
+  otherTurnkey: خدماتنا الأخرى
   mapLocation: أين تجدوننا
   otherContact: طرق أخرى للتواصل معنا
   manager: مسيّر
