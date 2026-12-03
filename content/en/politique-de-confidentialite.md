@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-description: Privacy policy for the Univerweb website, web agency in Algiers: data collected, third-party providers, cookies, and your rights.
+description: 'Privacy policy for the Univerweb website, web agency in Algiers: data collected, third-party providers, cookies, and your rights.'
 createdAt: 2026-11-08
 updatedAt: 2026-12-02
 ---
