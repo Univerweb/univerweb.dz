@@ -5,6 +5,7 @@ site:
   name: '@:nuxtSiteConfig.name'
   logo: 'Logo d’@:nuxtSiteConfig.name'
   founderJobTitle: Fondateur et gérant
+  projectTitle: '{category} de {client}'
 
 navigation:
   menu:

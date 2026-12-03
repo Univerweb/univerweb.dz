@@ -5,6 +5,7 @@ site:
   name: '@:nuxtSiteConfig.name'
   logo: 'شعار @:nuxtSiteConfig.name'
   founderJobTitle: المؤسس والمدير
+  projectTitle: '{category} ل{client}'
 
 navigation:
   menu:

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const { path, params: { slug } } = useRoute()
-const { locale, defaultLocale, t, tm, rt } = useI18n()
+const { locale, t, tm, rt } = useI18n()
 const localePath = useLocalePath()
 const { baseUrl } = useUrl()
 
@@ -9,7 +9,7 @@ const { data: project } = await useAsyncData(
   async () => {
     const [translated, common] = await Promise.all([
       queryCollection(`project_${locale.value}`)
-        .select('path', 'title', 'description', 'createdAt', 'updatedAt', 'about')
+        .select('path', 'title', 'seoTitle', 'description', 'createdAt', 'updatedAt', 'about')
         .path(localePath(path))
         .first(),
       queryCollection('project')
@@ -37,9 +37,8 @@ if (!project.value) {
 
 useSeo({
   page: { name: 'realisations', slug: true },
-  title: () => `${project.value!.title}${defaultLocale ? ' :' : ':'} ${t(`category.${project.value!.category}`)} | ${t('navigation.menu.realisations')}`,
+  title: () => project.value!.seoTitle || t('site.projectTitle', { category: t(`category.${project.value!.category}`), client: project.value!.title }),
   description: () => project.value!.description,
-  ogTitle: () => `${project.value!.title}${defaultLocale ? ' :' : ':'} ${t(`category.${project.value!.category}`)}`,
   breadcrumbTitle: () => project.value!.title,
   ogImageAlt: () => t('alt.banner', { client: project.value!.title }),
 })
