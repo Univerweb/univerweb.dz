@@ -41,7 +41,7 @@ const Page = z.object({
 })
 
 const Project = Date.extend({
-  seoTitle: z.string().optional(),
+  seoTitle: z.string(),
   about: z.string(),
 })
 

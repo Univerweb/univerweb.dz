@@ -37,7 +37,7 @@ if (!project.value) {
 
 useSeo({
   page: { name: 'realisations', slug: true },
-  title: () => project.value!.seoTitle || t('site.projectTitle', { category: t(`category.${project.value!.category}`), client: project.value!.title }),
+  title: () => project.value!.seoTitle,
   description: () => project.value!.description,
   breadcrumbTitle: () => project.value!.title,
   ogImageAlt: () => t('alt.banner', { client: project.value!.title }),
