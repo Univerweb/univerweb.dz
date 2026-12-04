@@ -32,9 +32,8 @@ if (!article.value) {
 
 useSeo({
   page: { name: 'blog', slug: true },
-  title: () => `${article.value!.title} | ${t('navigation.menu.blog')}`,
+  title: () => article.value!.title,
   description: () => article.value!.description,
-  ogTitle: () => article.value!.title,
   ogImageAlt: () => article.value!.alt,
 })
 
