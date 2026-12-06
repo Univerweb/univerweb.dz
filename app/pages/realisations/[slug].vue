@@ -37,7 +37,7 @@ if (!project.value) {
 
 const hasStory = computed(() => Boolean(project.value!.challenge && project.value!.solution?.length))
 
-useSeo({
+const { ogImage } = useSeo({
   page: { name: 'realisations', slug: true },
   title: () => project.value!.seoTitle,
   description: () => project.value!.description,
@@ -49,8 +49,11 @@ useSchemaOrg([
   {
     '@type': 'CreativeWork',
     '@id': `${baseUrl(path)}#work`,
-    'name': () => project.value!.title,
+    'name': () => project.value!.seoTitle,
     'description': () => project.value!.description,
+    'abstract': () => hasStory.value ? project.value!.challenge : undefined,
+    'image': ogImage,
+    'url': () => project.value!.website,
     'genre': () => t(`category.${project.value!.category}`),
     'keywords': () => project.value!.tags.map(tag => t(`services.${tag}.name`)),
     'datePublished': () => schemaDate(project.value!.createdAt),
