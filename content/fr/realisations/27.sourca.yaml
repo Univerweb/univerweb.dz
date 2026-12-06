@@ -1,12 +1,34 @@
 title: Sourca
 seoTitle: Site corporate de Sourca
 description:
-  Découvrez sourca.com, un site corporate en architecture découplée, conçu,
-  développé et hébergé par Univerweb.
+  'Site corporate et catalogue de Sourca conçu par Univerweb sous Nuxt et
+  Drupal : développement durable mis en avant, pages rapides et recherche
+  globale.'
 createdAt: 2026-12-02
-updatedAt: 2026-12-02
+updatedAt: 2026-12-06
 about:
   'Sourca conçoit des technologies d’inspection et des solutions CleanTech pour
   l’industrie : contrôle non destructif, lubrifiants de spécialité, adjuvants
   pour béton, protection des installations. Son ambition : concilier performance
   industrielle et respect de l’environnement.'
+challenge:
+  'La demande de Sourca tenait en trois points : mettre en avant son
+  positionnement sur les solutions CleanTech et son engagement pour le
+  développement durable ; offrir des pages rapides et fluides ; intégrer son
+  catalogue à un site corporate.'
+solution:
+  - 'Nous avons conçu une identité graphique et une interface sur mesure qui
+    placent le développement durable au même rang que les produits : une
+    rubrique à part entière présente la vision de Sourca, ses piliers
+    stratégiques et les objectifs de l’ONU qu’elle soutient.'
+  - 'Pour la rapidité, nous avons séparé la gestion des contenus de leur
+    affichage : Sourca publie dans Drupal, et Nuxt 4 sert des pages rendues côté
+    serveur puis mises en cache, fluides sur mobile comme sur grand écran.'
+  - 'Le catalogue a trouvé sa place au cœur du site corporate : il se filtre par
+    solution, industrie, catégorie et marque, chaque fiche réunit
+    caractéristiques, spécifications et documents à télécharger, et une
+    recherche globale parcourt en une saisie produits, actualités et documents.'
+result:
+  Temps de réponse du serveur pour la page d’accueil, contre 0,7 s avant la mise
+  en cache.
+figure: 0,05 s
