@@ -13,7 +13,7 @@ const { data: project } = await useAsyncData(
         .path(localePath(path))
         .first(),
       queryCollection('project')
-        .select('path', 'category', 'tags', 'website')
+        .select('path', 'category', 'tags', 'website', 'logo')
         .path(localePath(path, 'fr'))
         .first(),
     ])
@@ -63,7 +63,7 @@ useSchemaOrg([
     'about': {
       '@type': 'Organization',
       'name': () => project.value!.title,
-      'description': () => hasStory.value ? undefined : project.value!.about,
+      'description': () => project.value!.about,
       'url': () => project.value!.website,
     },
     'mainEntityOfPage': { '@id': `${baseUrl(path)}#webpage` },
@@ -173,6 +173,17 @@ const { data: surround } = await useAsyncData(
       <div class="container container-flush-top columns-split">
         <div>
           <div v-if="hasStory" class="inner story">
+            <section aria-labelledby="about-company">
+              <h2 id="about-company" :class="project.logo ? 'client-logo' : 'label'">
+                <component :is="project.logo" v-if="project.logo" />
+                <span :class="{ 'visually-hidden': project.logo }">
+                  {{ t('headings.about', { client: project.title }) }}
+                </span>
+              </h2>
+              <p class="lead">
+                {{ project.about }}
+              </p>
+            </section>
             <section aria-labelledby="challenge">
               <h2 id="challenge" class="label">
                 {{ t('headings.challenge') }}

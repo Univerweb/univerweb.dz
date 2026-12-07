@@ -169,6 +169,7 @@ export default defineContentConfig({
         category: z.string(),
         tags: z.array(z.string()),
         website: z.string().url().optional(),
+        logo: z.string().optional(),
       }),
     }),
     project_fr: defineCollection({

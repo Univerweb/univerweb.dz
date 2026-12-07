@@ -17,6 +17,22 @@
   }
 
   .story {
+    .client-logo {
+      @include transition(color);
+
+      display: flex;
+      margin-bottom: var(--spacing-32);
+      color: var(--text-color-heading);
+
+      path {
+        @include transition(fill);
+      }
+
+      :root.dark & path {
+        fill: currentcolor;
+      }
+    }
+
     section + section {
       margin-top: var(--spacing-48);
     }

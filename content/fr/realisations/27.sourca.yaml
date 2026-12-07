@@ -7,10 +7,8 @@ description:
 createdAt: 2026-12-02
 updatedAt: 2026-12-07
 about:
-  'Sourca conçoit des technologies d’inspection et des solutions CleanTech pour
-  l’industrie : contrôle non destructif, lubrifiants de spécialité, adjuvants
-  pour béton, protection des installations. Son ambition : concilier performance
-  industrielle et respect de l’environnement.'
+  'Depuis 2011, grâce à son réseau mondial de partenaires, Sourca équipe
+  l’industrie en technologies d’inspection et en solutions CleanTech.'
 challenge:
   'La demande de Sourca tenait en trois points : mettre en avant son
   positionnement sur les solutions CleanTech et son engagement pour le
@@ -30,4 +28,4 @@ solution:
     recherche globale parcourt en une saisie produits, actualités et documents.'
 result:
   Score de performances Lighthouse sur 100, sur ordinateur comme sur mobile.
-figure: '96'
+figure: '100'
