@@ -4,8 +4,27 @@ description:
   Découvrez sourcadz.com, un site e-catalogue avec blog conçu, développé et
   hébergé par Univerweb.
 createdAt: 2021-08-24
-updatedAt: 2021-08-24
+updatedAt: 2026-12-07
 about:
-  Sourça Algérie est une équipe de professionnels dédiée à fournir des
-  technologies d’inspections et produits de contrôle non destructif de la plus
-  haute qualité.
+  'Sourça Algérie fournit à l’industrie des équipements de contrôle non
+  destructif, de la radiographie aux ultrasons, avec la maintenance et
+  l’assistance en radioprotection.'
+challenge:
+  'La demande de Sourça Algérie tenait en trois points : présenter un très large
+  catalogue de contrôle non destructif, facile à parcourir ; faire connaître ses
+  services ; publier un blog.'
+solution:
+  - 'Nous avons conçu une interface sur mesure qui met les produits au premier
+    plan. Le catalogue s’organise en douze techniques, de la radiographie aux
+    ultrasons, chacune avec sa sélection de produits en vedette ; une recherche
+    filtrée par catégorie et par marque mène au bon produit, et chaque fiche
+    réunit spécifications, fiche technique à télécharger et produits similaires.'
+  - 'Une rubrique présente les cinq services de Sourça Algérie, de la
+    maintenance des appareils de gammagraphie à l’assistance en radioprotection,
+    accessibles directement depuis le menu.'
+  - 'Le blog permet à l’équipe de publier ses actualités elle-même, avec auteurs
+    et mots-clés.'
+result:
+  Produits intégrés par les équipes de Sourça elles-mêmes, grâce à une
+  administration pensée pour elles.
+figure: '275'
