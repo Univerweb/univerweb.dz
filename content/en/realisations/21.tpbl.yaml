@@ -1,11 +1,27 @@
 title: TPBL
 seoTitle: E-catalog Website for TPBL
 description:
-  Discover tpbl.dz, an e-catalog website designed, developed & hosted by
-  Univerweb.
+  'Logo and e-catalog website for TPBL by Univerweb: the Aïchouche Residence
+  presented in full detail, and new programs that TPBL publishes on its own.'
 createdAt: 2019-04-01
-updatedAt: 2019-04-01
+updatedAt: 2026-12-07
 about:
-  Founded in 2016 and based in Skikda, TPBL is a company specializing in real
-  estate promotion. It stands out for its expertise and commitment to providing
-  quality real estate projects that meet the diverse needs of its clients.
+  'Since 2016, TPBL has been developing residential programs in Skikda, such as
+  the Aïchouche Residence and its 74 apartments overlooking the bay.'
+challenge:
+  'TPBL’s request came down to three points: getting a logo; presenting its
+  program with everything a buyer wants to know; and being able to publish its
+  upcoming programs on its own.'
+solution:
+  - 'We created TPBL’s logo: green building silhouettes set above the name,
+    announcing the developer’s trade at a glance.'
+  - 'The Aïchouche Residence page brings together everything a buyer wants to
+    know: location on the map, construction progress, contractors, amenities,
+    photo gallery, and the details of each apartment type, from three-room units
+    to duplexes.'
+  - 'Built with Drupal, each program is a content item in its own right, with
+    its apartments: TPBL can publish its next residences without us.'
+result:
+  Fields to publish a complete program, from its location on the map to the
+  apartments’ data sheets.
+figure: '20'
