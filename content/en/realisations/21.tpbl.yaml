@@ -20,7 +20,8 @@ solution:
     photo gallery, and the details of each apartment type, from three-room units
     to duplexes.'
   - 'Built with Drupal, each program is a content item in its own right, with
-    its apartments: TPBL can publish its next residences without us.'
+    its apartments: TPBL can publish its next residences without going through
+    us.'
 result:
   Fields to publish a complete program, from its location on the map to the
   apartments’ data sheets.
