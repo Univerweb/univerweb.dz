@@ -32,6 +32,12 @@
       position: sticky;
       top: var(--spacing-responsive);
     }
+
+    .columns-split:has(.story) .preview {
+      contain: size;
+      aspect-ratio: auto;
+      align-self: stretch;
+    }
   }
 
   .preview {
