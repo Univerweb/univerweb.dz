@@ -28,7 +28,7 @@
         @include transition(fill);
       }
 
-      :root.dark & path {
+      :root.dark & path:not([fill^='url'], [fill='#fff']) {
         fill: currentcolor;
       }
     }

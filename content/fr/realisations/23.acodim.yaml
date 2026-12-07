@@ -4,8 +4,23 @@ description:
   Découvrez acodim.dz, un site e-catalogue conçu, développé et hébergé par
   Univerweb.
 createdAt: 2020-12-28
-updatedAt: 2020-12-28
+updatedAt: 2026-12-07
 about:
-  Basée à Alger, Acodim est une entreprise innovante dans le domaine de la
-  promotion immobilière. Forte de son expérience et de sa vision moderne, elle
-  conçoit des projets immobiliers qui allient qualité, design et fonctionnalité.
+  'Basée à Alger, Acodim réalise des programmes immobiliers de haut standing,
+  comme la Résidence Jawhara à Chéraga et ses 140 logements.'
+challenge:
+  'La demande d’Acodim tenait en trois points : présenter sa résidence de façon
+  attractive ; recueillir des réservations en ligne ; publier elle-même et
+  rapidement ses programmes, présents et futurs.'
+solution:
+  - 'Nous avons mis la Résidence Jawhara en scène : images 3D en plein écran,
+    vidéo, emplacement sur la carte, caractéristiques et programme détaillé, du
+    F3 aux commerces, avec des boutons pour partager la page.'
+  - 'Un bouton « Réserver », placé dès le haut de la page, ouvre un formulaire
+    de réservation en ligne.'
+  - 'Sous Drupal, chaque programme est un contenu à part entière : Acodim publie
+    ses résidences, leurs médias et leur programme sans passer par nous.'
+result:
+  Pour publier un programme complet, contenus en main, de la présentation aux
+  fiches techniques.
+figure: '5 min'
