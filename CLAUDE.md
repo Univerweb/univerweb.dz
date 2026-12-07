@@ -72,6 +72,7 @@ Site vitrine d'Univerweb (agence web, Alger). Nuxt 4 + Vue 3 + TypeScript, conte
 - SEO : chaque page appelle `useSeo({ page, title, description, ... })` avec des **getters** (`() => …`) ; ne pas appeler `useSeoMeta`/`useHead` directement dans les pages. Ajouter toute nouvelle page à `PageKey` dans `useSeo.ts`.
 - URLs absolues via `useUrl()` (`baseUrl(path)`, `localeBaseUrl`) ; liens internes via `useLocalePath()` / `<NuxtLinkLocale>`.
 - Variables d'environnement exposées uniquement via `runtimeConfig.public` ; toute nouvelle variable doit aussi être ajoutée aux secrets du workflow de déploiement.
+- **Redirections** : une page renommée ou supprimée (article, prestation, réalisation) reçoit une redirection 301, dans les trois langues. La production est servie par nginx seul (pas d’Apache, aucun `.htaccess` lu) : la règle `rewrite … permanent` va dans les directives nginx supplémentaires de Plesk, **avant** `rewrite ^/(?!_)(.+)/$ /$1 permanent`, pour un seul saut. Houssem l’enregistre ; vérifier ensuite avec `curl -I` (une seule 301, puis 200).
 
 ## i18n et contenu
 
