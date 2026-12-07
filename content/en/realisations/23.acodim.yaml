@@ -1,11 +1,27 @@
 title: Acodim
 seoTitle: E-catalog Website for Acodim
 description:
-  Discover acodim.dz, an e-catalog website designed, developed & hosted by
-  Univerweb.
+  'E-catalog website for Acodim by Univerweb: the Jawhara Residence showcased in
+  3D, online reservations, and a full program published in 5 minutes.'
 createdAt: 2020-12-28
-updatedAt: 2020-12-28
+updatedAt: 2026-12-07
 about:
-  Based in Algiers, Acodim is an innovative company in the field of real estate
-  promotion. With its experience and modern vision, it designs real estate
-  projects that combine quality, design, and functionality.
+  'Based in Algiers, Acodim develops high-end residential programs, such as the
+  Jawhara Residence in Chéraga and its 140 housing units.'
+challenge:
+  'Acodim’s request came down to three points: presenting its residence
+  attractively; collecting reservations online; and publishing its current and
+  future programs quickly, on its own.'
+solution:
+  - 'We put the Jawhara Residence in the spotlight: full-screen 3D renderings,
+    video, location on the map, features, and a detailed program, from
+    three-room apartments to retail units, with buttons to share the page.'
+  - 'A “Book” button, placed right at the top of the page, opens an online
+    reservation form.'
+  - 'Built with Drupal, each program is a content item in its own right: Acodim
+    publishes its residences, their media, and their program without going
+    through us.'
+result:
+  To publish a complete program, content in hand, from the presentation to the
+  data sheets.
+figure: '5 min'
