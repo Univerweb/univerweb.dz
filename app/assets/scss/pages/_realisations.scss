@@ -28,15 +28,19 @@
   }
 
   @media (min-width: $bp-lg) {
-    article .inner {
+    article .inner:not(.story) {
       position: sticky;
       top: var(--spacing-responsive);
     }
 
     .columns-split:has(.story) .preview {
-      contain: size;
+      position: sticky;
+      top: var(--spacing-responsive);
+      align-self: start;
+      height: calc(
+        100svh - var(--header-height) - var(--spacing-responsive) * 2
+      );
       aspect-ratio: auto;
-      align-self: stretch;
     }
   }
 
