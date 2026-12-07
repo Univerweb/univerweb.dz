@@ -28,3 +28,5 @@ solution:
   - 'Built with Nuxt, the website loads fast, installs like an app on mobile,
     and takes care of its search ranking, with optimized pages and a sitemap for
     search engines.'
+result: Lighthouse performance score out of 100, on desktop.
+figure: '99'
