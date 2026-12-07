@@ -4,8 +4,29 @@ description:
   Découvrez etkapower.com, un site web fonctionnel conçu, développé et hébergé
   par Univerweb.
 createdAt: 2023-12-11
-updatedAt: 2023-12-11
+updatedAt: 2026-12-07
 about:
-  Etka Power Company s’est engagée dans une quête continue d’amélioration,
-  visant à mieux servir ses clients en répondant de manière optimale à leurs
-  exigences en matière de groupes électrogènes.
+  'Etka Power Company équipe les entreprises algériennes en groupes
+  électrogènes, onduleurs, stabilisateurs, transformateurs et batteries, de
+  l’étude à l’intervention sur site.'
+challenge:
+  'La demande d’Etka tenait en trois points : présenter une offre très large
+  avec des fiches techniques détaillées ; aider chaque visiteur à trouver le bon
+  produit ; transformer les visites en demandes.'
+solution:
+  - 'Nous avons organisé l’offre en cinq familles, des groupes électrogènes aux
+    batteries, et donné à chaque produit une fiche complète : puissances,
+    moteur, consommation, normes et certifications. Etka tient son catalogue à
+    jour en important simplement ses tableurs.'
+  - 'Pour trouver le bon produit, chaque famille se filtre selon ses propres
+    critères, comme la puissance, l’alternateur ou le nombre de cylindres pour
+    les groupes électrogènes, et une entrée par marque de moteur mène
+    directement aux modèles concernés.'
+  - 'Chaque besoin a enfin son formulaire, de la demande de devis aux pièces de
+    rechange, en passant par l’étude personnalisée et la réparation, et la page
+    contact oriente vers le bon interlocuteur, du service commercial au service
+    technique.'
+result:
+  Fiches produits, chacune disponible en fiche technique PDF générée
+  automatiquement et toujours à jour.
+figure: '373'
