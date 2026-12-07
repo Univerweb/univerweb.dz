@@ -174,11 +174,14 @@ const { data: surround } = await useAsyncData(
         <div>
           <div v-if="hasStory" class="inner story">
             <section aria-labelledby="about-company">
-              <h2 id="about-company" :class="project.logo ? 'client-logo' : 'label'">
-                <component :is="project.logo" v-if="project.logo" />
-                <span :class="{ 'visually-hidden': project.logo }">
-                  {{ t('headings.about', { client: project.title }) }}
+              <h2 v-if="project.logo" id="about-company" class="client-logo">
+                <component :is="project.logo" />
+                <span class="visually-hidden">
+                  {{ project.title }}
                 </span>
+              </h2>
+              <h2 v-else id="about-company" class="label">
+                {{ t('headings.about', { client: project.title }) }}
               </h2>
               <p class="lead">
                 {{ project.about }}
