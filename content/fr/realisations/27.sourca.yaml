@@ -5,7 +5,7 @@ description:
   Drupal : développement durable mis en avant, pages rapides et recherche
   globale.'
 createdAt: 2026-12-02
-updatedAt: 2026-12-06
+updatedAt: 2026-12-07
 about:
   'Sourca conçoit des technologies d’inspection et des solutions CleanTech pour
   l’industrie : contrôle non destructif, lubrifiants de spécialité, adjuvants
@@ -29,6 +29,5 @@ solution:
     caractéristiques, spécifications et documents à télécharger, et une
     recherche globale parcourt en une saisie produits, actualités et documents.'
 result:
-  Temps de réponse du serveur pour la page d’accueil, contre 0,7 s avant la mise
-  en cache.
-figure: 0,05 s
+  Score de performances Lighthouse sur 100, sur ordinateur comme sur mobile.
+figure: '96'
