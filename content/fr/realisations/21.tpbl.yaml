@@ -4,9 +4,24 @@ description:
   Découvrez tpbl.dz, un site e-catalogue conçu, développé et hébergé par
   Univerweb.
 createdAt: 2019-04-01
-updatedAt: 2019-04-01
+updatedAt: 2026-12-07
 about:
-  Fondée en 2016 et basée à Skikda, TPBL est une entreprise spécialisée dans la
-  promotion immobilière. Elle se distingue par son expertise et son engagement à
-  offrir des projets immobiliers de qualité, répondant aux besoins variés de ses
-  clients.
+  'Depuis 2016, TPBL réalise à Skikda des programmes immobiliers, comme la
+  Résidence Aïchouche et ses 74 appartements face à la baie.'
+challenge:
+  'La demande de TPBL tenait en trois points : se doter d’un logo ; présenter
+  son programme avec tout ce qu’un acheteur veut savoir ; pouvoir publier
+  elle-même ses prochains programmes.'
+solution:
+  - 'Nous avons créé le logo de TPBL : des silhouettes d’immeubles en vert,
+    posées au-dessus du nom, qui annoncent d’emblée le métier de promoteur.'
+  - 'La page de la Résidence Aïchouche réunit tout ce qu’un acheteur veut
+    savoir : emplacement sur la carte, avancement des travaux, intervenants,
+    prestations, galerie photo et le détail de chaque type d’appartement, du F3
+    au duplex.'
+  - 'Sous Drupal, chaque programme est un contenu à part entière, avec ses
+    appartements : TPBL peut publier ses prochaines résidences sans nous.'
+result:
+  Champs pour publier un programme complet, de l’emplacement sur la carte aux
+  fiches techniques des appartements.
+figure: '20'
