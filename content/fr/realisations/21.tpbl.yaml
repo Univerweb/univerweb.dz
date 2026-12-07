@@ -20,7 +20,8 @@ solution:
     prestations, galerie photo et le détail de chaque type d’appartement, du F3
     au duplex.'
   - 'Sous Drupal, chaque programme est un contenu à part entière, avec ses
-    appartements : TPBL peut publier ses prochaines résidences sans nous.'
+    appartements : TPBL peut publier ses prochaines résidences sans passer par
+    nous.'
 result:
   Champs pour publier un programme complet, de l’emplacement sur la carte aux
   fiches techniques des appartements.
