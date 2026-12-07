@@ -28,8 +28,10 @@
         @include transition(fill);
       }
 
-      :root.dark & path:not([fill^='url'], [fill='#fff']) {
-        fill: currentcolor;
+      :root.dark & svg:not(.brand-colors) {
+        path:not([fill^='url'], [fill='#fff']) {
+          fill: currentcolor;
+        }
       }
     }
 

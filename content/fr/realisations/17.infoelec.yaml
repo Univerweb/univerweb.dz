@@ -4,10 +4,22 @@ description:
   Découvrez infoelec.dz, un site web d’actualité conçu, développé et hébergé par
   Univerweb.
 createdAt: 2017-02-12
-updatedAt: 2017-02-12
+updatedAt: 2026-12-07
 about:
-  infoElec est le premier magazine algérien dédié à la filière électrique et
-  énergétique. Conçu pour répondre aux besoins des architectes, bureaux
-  d’études, électriciens, entreprises du bâtiment. Le magazine informe sur les
-  produits, normes, nouvelles technologies et actualités liées à l’électricité
-  et à l’énergie.
+  'Édité par Thematic Edition, infoElec est le premier magazine algérien de la
+  filière électrique et énergétique, pour les architectes, bureaux d’études,
+  électriciens et entreprises du bâtiment.'
+challenge:
+  'La demande d’infoElec tenait en deux points : donner une version numérique à
+  son magazine papier ; y vendre des espaces publicitaires.'
+solution:
+  - 'Nous avons transposé le magazine en six rubriques, de l’actualité aux
+    outils et astuces. Chaque article présente son auteur, ses dates, des
+    boutons de partage et des commentaires, et trois listes relancent la
+    lecture : les articles sur le même sujet, ceux à la une et les plus lus.'
+  - 'Pour les annonceurs, la rédaction gère elle-même ses publicités par format
+    et suit le nombre de clics de chacune.'
+result:
+  'Lectures pour un seul article, « Régimes du neutre : TT, TN ou IT », toujours
+  consulté des années après sa publication.'
+figure: '467 640'
