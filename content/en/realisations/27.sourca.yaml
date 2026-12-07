@@ -4,7 +4,7 @@ description:
   'Corporate website and catalog for Sourca, built by Univerweb with Nuxt and
   Drupal: sustainability in the spotlight, fast pages, and global search.'
 createdAt: 2026-12-02
-updatedAt: 2026-12-06
+updatedAt: 2026-12-07
 about:
   'Sourca designs inspection technologies and CleanTech solutions for industry:
   non-destructive testing, specialty lubricants, concrete admixtures, and asset
@@ -25,6 +25,5 @@ solution:
     be filtered by solution, industry, category, and brand, each product page
     brings together features, specifications, and downloadable documents, and a
     global search covers products, news, and documents in a single query.'
-result:
-  Server response time for the home page, compared with 0.7 s before caching.
-figure: 0.05 s
+result: Lighthouse performance score out of 100, on desktop and mobile alike.
+figure: '96'
