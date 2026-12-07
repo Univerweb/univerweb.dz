@@ -28,3 +28,5 @@ solution:
   - 'Développé sous Nuxt, le site s’affiche vite, s’installe comme une
     application sur mobile et soigne son référencement, avec des pages
     optimisées et un plan du site pour les moteurs de recherche.'
+result: Score de performances Lighthouse sur 100, sur ordinateur.
+figure: '99'
