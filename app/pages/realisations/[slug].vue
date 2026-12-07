@@ -193,7 +193,7 @@ const { data: surround } = await useAsyncData(
               <h2 id="result" class="label">
                 {{ t('headings.result') }}
               </h2>
-              <p v-if="project.figure" class="figure">
+              <p v-if="project.figure" class="big-count">
                 {{ project.figure }}
               </p>
               <p>

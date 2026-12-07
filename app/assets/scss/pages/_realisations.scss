@@ -25,23 +25,6 @@
       display: inline-block;
       margin-top: var(--spacing-32);
     }
-
-    .figure {
-      @include typo(
-        var(--font-size-40),
-        $weight: 600,
-        $line-height: var(--line-height-heading),
-        $letter-spacing: var(--letter-spacing-tight)
-      );
-      @include transition(color);
-
-      margin-bottom: var(--spacing-12);
-      color: var(--accent-color);
-
-      @media (min-width: $bp-md) {
-        @include typo(var(--font-size-56));
-      }
-    }
   }
 
   @media (min-width: $bp-lg) {
