@@ -18,5 +18,6 @@ solution:
     section.'
   - 'The contact block brings together the address, phone numbers, and email,
     with icons drawn for the website, and a form relays inquiries.'
-result: 'Page to say it all: the company, its nine services, and contact.'
+result:
+  'One page that says it all: the company, its nine services, and contact.'
 figure: '1'
