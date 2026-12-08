@@ -50,10 +50,13 @@ actions:
 headings:
   client: Client
   category: Catégorie
-  completedServices: Prestations effectuées
+  services: Prestations
   technologiesUsed: Technologies utilisées
   about: À propos de {client}
   otherSimilar: Autres projets similaires
+  challenge: La demande du client
+  solution: La solution
+  result: Le résultat
   otherTurnkey: Nos autres prestations
   mapLocation: Où nous trouver
   otherContact: Autres moyens pour nous contacter
@@ -130,6 +133,9 @@ blog:
   createdAt: Publié le
   updatedAt: Modifié le
   author: Par
+
+realisation:
+  offline: Site en ligne de {from} à {to}
 
 footer:
   copy: Copyright © {year} @:site.name{'.'} Tous droits réservés.

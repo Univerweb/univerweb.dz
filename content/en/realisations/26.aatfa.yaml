@@ -1,12 +1,31 @@
 title: Aatfa
 seoTitle: Corporate Website for Aatfa
 description:
-  Discover aatfa.com, a corporate website designed, developed & hosted by
-  Univerweb.
+  'Logo, brand guidelines, and bilingual corporate website for Aatfa by
+  Univerweb: expertise by sector, client references, and fast pages built with
+  Nuxt.'
 createdAt: 2025-10-16
-updatedAt: 2026-12-02
+updatedAt: 2026-12-07
 about:
-  For more than twenty years, Aatfa has established itself as a trusted partner
-  for industry players. Specialized in technical assistance, engineering,
-  maintenance, and commissioning, the company supports its clients across
-  strategic sectors such as oil, gas, energy, transport, and services.
+  'For more than twenty years, Aatfa has provided technical assistance,
+  engineering, maintenance, and commissioning for facilities in the oil, gas,
+  energy, and transport sectors.'
+challenge:
+  'Aatfa’s request came down to three points: refreshing its image, from the
+  logo to the website; presenting its expertise and references to its clients,
+  in English as well as French; and offering a fast website that ranks well in
+  search engines.'
+solution:
+  - 'We created its logo and brand guidelines: a square, a pledge of stability,
+    from which a triangle shaped like an “A” springs forward, a drive toward the
+    future. The website carries this identity through to some twenty icons drawn
+    for each area of expertise and each sector.'
+  - 'The areas of expertise can be browsed by sector, from oil to transport, and
+    the references lead by example: seventeen projects carried out for
+    TotalEnergies, Engie, Technip, or Saipem, presented with their logos. The
+    entire website exists in English and French, addresses included.'
+  - 'Built with Nuxt, the website loads fast, installs like an app on mobile,
+    and takes care of its search ranking, with optimized pages and a sitemap for
+    search engines.'
+result: Lighthouse performance score out of 100, on desktop.
+figure: '99'

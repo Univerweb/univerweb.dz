@@ -1,11 +1,30 @@
 title: Etka Power Company
 seoTitle: Functional Website for Etka Power Company
 description:
-  Discover etkapower.com, a functional website designed, developed & hosted by
-  Univerweb.
+  'Functional website for Etka Power Company by Univerweb: 373 filterable
+  product pages, PDF data sheets, and a dedicated form for every need.'
 createdAt: 2023-12-11
-updatedAt: 2023-12-11
+updatedAt: 2026-12-07
 about:
-  Etka Power Company has embarked on a continual journey of improvement to
-  better serve its clients and meet their requirements in the field of power
-  generators.
+  'Etka Power Company equips Algerian businesses with generators, UPS systems,
+  voltage stabilizers, transformers, and batteries, from the initial study to
+  on-site service.'
+challenge:
+  'Etka’s request came down to three points: presenting a very wide range with
+  detailed data sheets; helping each visitor find the right product; and turning
+  visits into inquiries.'
+solution:
+  - 'We organized the range into five families, from generators to batteries,
+    and gave each product a complete page: power ratings, engine, fuel
+    consumption, standards, and certifications. Etka keeps its catalog up to
+    date simply by importing its spreadsheets.'
+  - 'To find the right product, each family can be filtered by its own criteria,
+    such as power, alternator, or number of cylinders for generators, and an
+    entry by engine brand leads straight to the relevant models.'
+  - 'Finally, every need has its own form, from quote requests to spare parts,
+    including custom studies and repairs, and the contact page points to the
+    right department, from sales to technical support.'
+result:
+  Product pages, each available as an automatically generated PDF data sheet
+  that is always up to date.
+figure: '373'

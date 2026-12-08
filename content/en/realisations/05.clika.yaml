@@ -1,9 +1,23 @@
 title: Clika
 seoTitle: Showcase Website for Clika
 description:
-  Discover clika.dz, a showcase website designed & developed by Univerweb.
+  'Showcase website for Clika by Univerweb: a home page shaped like its logo,
+  three trades and 38 projects in photos, online from 2014 to 2016.'
 createdAt: 2014-01-15
-updatedAt: 2026-10-27
+updatedAt: 2026-12-08
 about:
-  Established in Algiers since 2012, Clika leads and assists its clients in the
-  manufacturing of display stands, signage, advertising, and decoration.
+  'Based in Algiers since 2012, Clika designs and manufactures display stands,
+  signage, advertising media and decor, from design to installation.'
+challenge:
+  'Clika’s request came down to three points: a creative website that reflected
+  who it was; present its three trades; show its work in pictures.'
+solution:
+  - 'The home page took up the shape of its logo: a tilted tile with rounded
+    corners, made of four black-and-white photos that led to the rest of the
+    website and turned red on hover.'
+  - 'The Agency and Services pages detailed its three trades: display stand
+    manufacturing, signage and advertising, and decoration.'
+  - 'The portfolio sorted its work by trade, from display stands to events, for
+    brands such as Quick, Nissan and Komatsu.'
+result: 'Projects presented in photos, from display stands to events.'
+figure: '38'

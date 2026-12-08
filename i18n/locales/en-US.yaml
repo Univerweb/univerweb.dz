@@ -50,10 +50,13 @@ actions:
 headings:
   client: Client
   category: Category
-  completedServices: Completed Services
+  services: Services
   technologiesUsed: Technologies Used
   about: About {client}
   otherSimilar: Other Similar Projects
+  challenge: The Client’s Request
+  solution: The Solution
+  result: The Result
   otherTurnkey: Our Other Services
   mapLocation: Where to Find Us
   otherContact: Other Ways to Contact Us
@@ -129,6 +132,9 @@ blog:
   createdAt: Published on
   updatedAt: Updated on
   author: By
+
+realisation:
+  offline: Website online from {from} to {to}
 
 footer:
   copy: Copyright © {year} @:site.name{'.'} All rights reserved.

@@ -9,11 +9,11 @@ const { data: project } = await useAsyncData(
   async () => {
     const [translated, common] = await Promise.all([
       queryCollection(`project_${locale.value}`)
-        .select('path', 'title', 'seoTitle', 'description', 'createdAt', 'updatedAt', 'about')
+        .select('path', 'title', 'seoTitle', 'description', 'createdAt', 'updatedAt', 'about', 'challenge', 'solution', 'result', 'figure')
         .path(localePath(path))
         .first(),
       queryCollection('project')
-        .select('path', 'category', 'tags', 'website')
+        .select('path', 'category', 'tags', 'website', 'logo', 'offline')
         .path(localePath(path, 'fr'))
         .first(),
     ])
@@ -35,7 +35,14 @@ if (!project.value) {
   })
 }
 
-useSeo({
+const hasStory = computed(() => Boolean(project.value!.challenge && project.value!.solution?.length))
+const onlineFrom = computed(() => new Date(project.value!.createdAt).getUTCFullYear())
+
+const { yearsSince } = useYears()
+const online = useState(`online-${slug}`, () => yearsSince(project.value!.createdAt))
+const result = computed(() => project.value!.result?.replaceAll('{online}', String(online.value)))
+
+const { ogImage } = useSeo({
   page: { name: 'realisations', slug: true },
   title: () => project.value!.seoTitle,
   description: () => project.value!.description,
@@ -47,8 +54,11 @@ useSchemaOrg([
   {
     '@type': 'CreativeWork',
     '@id': `${baseUrl(path)}#work`,
-    'name': () => project.value!.title,
+    'name': () => project.value!.seoTitle,
     'description': () => project.value!.description,
+    'abstract': () => hasStory.value ? project.value!.challenge : undefined,
+    'image': ogImage,
+    'url': () => project.value!.website,
     'genre': () => t(`category.${project.value!.category}`),
     'keywords': () => project.value!.tags.map(tag => t(`services.${tag}.name`)),
     'datePublished': () => schemaDate(project.value!.createdAt),
@@ -142,7 +152,7 @@ const { data: surround } = await useAsyncData(
 
         <section aria-labelledby="services">
           <h2 id="services" class="label">
-            {{ t('headings.completedServices') }}
+            {{ t('headings.services') }}
           </h2>
           <ul class="services">
             <li v-for="tag in project.tags" :key="tag">
@@ -167,7 +177,56 @@ const { data: surround } = await useAsyncData(
 
       <div class="container container-flush-top columns-split">
         <div>
-          <section class="inner" aria-labelledby="about-company">
+          <div v-if="hasStory" class="inner story">
+            <section aria-labelledby="about-company">
+              <h2 v-if="project.logo" id="about-company" class="client-logo">
+                <component :is="project.logo" />
+                <span class="visually-hidden">
+                  {{ project.title }}
+                </span>
+              </h2>
+              <h2 v-else id="about-company" class="label">
+                {{ project.title }}
+              </h2>
+              <p class="lead">
+                {{ project.about }}
+              </p>
+            </section>
+            <section aria-labelledby="challenge">
+              <h2 id="challenge" class="label">
+                {{ t('headings.challenge') }}
+              </h2>
+              <p>
+                {{ project.challenge }}
+              </p>
+            </section>
+            <section aria-labelledby="solution">
+              <h2 id="solution" class="label">
+                {{ t('headings.solution') }}
+              </h2>
+              <p v-for="paragraph in project.solution" :key="paragraph">
+                {{ paragraph }}
+              </p>
+            </section>
+            <section v-if="project.result" aria-labelledby="result">
+              <h2 id="result" class="label">
+                {{ t('headings.result') }}
+              </h2>
+              <p v-if="project.figure" class="big-count">
+                {{ project.figure }}
+              </p>
+              <p>
+                {{ result }}
+              </p>
+            </section>
+            <a v-if="project.website" :href="project.website" class="link">
+              {{ t('actions.visit') }}
+            </a>
+            <p v-else-if="project.offline" class="label offline">
+              {{ t('realisation.offline', { from: onlineFrom, to: project.offline }) }}
+            </p>
+          </div>
+          <section v-else class="inner" aria-labelledby="about-company">
             <h2 id="about-company" class="label">
               {{ t('headings.about', { client: project.title }) }}
             </h2>
@@ -177,6 +236,9 @@ const { data: surround } = await useAsyncData(
             <a v-if="project.website" :href="project.website" class="link">
               {{ t('actions.visit') }}
             </a>
+            <p v-else-if="project.offline" class="label offline">
+              {{ t('realisation.offline', { from: onlineFrom, to: project.offline }) }}
+            </p>
           </section>
         </div>
         <AppPicture

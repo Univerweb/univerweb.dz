@@ -1,12 +1,24 @@
 title: ETS Ouar
 seoTitle: Site vitrine d’ETS Ouar
 description:
-  Découvrez etsouar.com, un site web vitrine conçu, développé et hébergé par
-  Univerweb.
+  'Site vitrine d’ETS Ouar conçu par Univerweb : 24 équipementiers partenaires,
+  trois points de vente à Alger et un thème Drupal sur mesure, léger.'
 createdAt: 2019-06-20
-updatedAt: 2019-06-20
+updatedAt: 2026-12-08
 about:
-  ETS Ouar est une organisation engagée sur la qualité OE (Original) pour le
-  marché algérien de la pièce de rechange, des composants et des produits de
-  haute précision de la première monte, des pièces détachées automobiles de
-  toute première qualité.
+  Basée à Alger, ETS Ouar distribue les pièces de rechange d’origine de 24
+  équipementiers dans ses trois points de vente.
+challenge:
+  'La demande d’ETS Ouar tenait en trois points : mettre en avant ses marques
+  partenaires ; faciliter le contact avec ses points de vente ; offrir un site
+  rapide.'
+solution:
+  - 'La page « Nos partenaires » présente les 24 équipementiers, chacun avec son
+    logo et sa description.'
+  - 'Les trois points de vente, à Kouba, aux Sources et à Bab Ezzouar, figurent
+    au pied de chaque page, et un formulaire de contact protégé contre les
+    robots relaie les demandes.'
+  - 'Un thème Drupal sur mesure garde les pages légères, moins de 450 Ko pour
+    l’accueil, et le cache de Drupal sert les pages déjà prêtes.'
+result: Score de performances Lighthouse sur 100, sur ordinateur.
+figure: '99'
