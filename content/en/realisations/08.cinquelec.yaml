@@ -1,12 +1,25 @@
 title: Cinquelec
 seoTitle: E-catalog Website for Cinquelec
 description:
-  Discover cinquelec.com, an e-catalog website designed, developed, and hosted
-  by Univerweb.
+  'E-catalog website for Cinquelec by Univerweb: 36 ranges of electrical
+  equipment, 27 downloadable documents, brand and category filters, and search.'
 createdAt: 2014-12-16
-updatedAt: 2014-12-16
+updatedAt: 2026-12-08
 about:
-  Founded in 1994, Cinquelec is a company specializing in the import and
-  distribution of electrical equipment for the building and industry,
-  industrial, tertiary and public lighting, VDI networks, technical alarms,
-  assembly of cabinets and boxes.
+  'Founded in 1994, Cinquelec imports and distributes electrical equipment for
+  buildings and industry, from Legrand to Schneider Electric.'
+challenge:
+  'Cinquelec’s request came down to four points: present the ranges of its
+  partner brands; make its documents available to customers; make any product
+  easy to find; deliver a fast website.'
+solution:
+  - 'The catalog presents 36 product ranges, from Céliane to Altis, and each
+    partner brand has its own page.'
+  - 'Brochures, data sheets, certificates of conformity: 27 documents can be
+    downloaded, each with a preview of its first page.'
+  - 'Filters by brand and by category, from lighting to protection, along with a
+    search engine, lead straight to the right product.'
+result:
+  'Lighthouse performance score out of 100, on desktop, {online} years after
+  launch.'
+figure: '98'

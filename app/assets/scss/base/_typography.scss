@@ -42,7 +42,8 @@ h3,
 
 h1,
 .h1,
-ol .big-count::before {
+ol .big-count::before,
+.big-count:not(li) {
   @include typo(
     var(--font-size-40),
     $weight: 600,
@@ -141,12 +142,16 @@ ol {
   }
 
   .big-count::before {
-    @include transition(color);
-
-    color: var(--accent-color);
-    margin-bottom: var(--spacing-12);
     display: block;
   }
+}
+
+ol .big-count::before,
+.big-count:not(li) {
+  @include transition(color);
+
+  color: var(--accent-color);
+  margin-bottom: var(--spacing-12);
 }
 
 strong {

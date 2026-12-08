@@ -43,6 +43,10 @@ const Page = z.object({
 const Project = Date.extend({
   seoTitle: z.string(),
   about: z.string(),
+  challenge: z.string().optional(),
+  solution: z.array(z.string()).optional(),
+  result: z.string().optional(),
+  figure: z.string().optional(),
 })
 
 const Service = Date.extend({
@@ -165,6 +169,8 @@ export default defineContentConfig({
         category: z.string(),
         tags: z.array(z.string()),
         website: z.string().url().optional(),
+        logo: z.string().optional(),
+        offline: z.number().int().optional(),
       }),
     }),
     project_fr: defineCollection({
