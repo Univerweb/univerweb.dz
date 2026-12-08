@@ -151,7 +151,7 @@ const { data: surround } = await useAsyncData(
 
         <section aria-labelledby="services">
           <h2 id="services" class="label">
-            {{ t('headings.completedServices') }}
+            {{ t('headings.services') }}
           </h2>
           <ul class="services">
             <li v-for="tag in project.tags" :key="tag">

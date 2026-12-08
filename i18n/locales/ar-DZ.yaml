@@ -50,7 +50,7 @@ actions:
 headings:
   client: الزبون
   category: الفئة
-  completedServices: الخدمات المُنجزة
+  services: الخدمات
   technologiesUsed: التقنيات المستخدمة
   about: نبذة عن {client}
   otherSimilar: مشاريع أخرى مماثلة

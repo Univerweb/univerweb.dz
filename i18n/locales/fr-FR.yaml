@@ -50,7 +50,7 @@ actions:
 headings:
   client: Client
   category: Catégorie
-  completedServices: Prestations effectuées
+  services: Prestations
   technologiesUsed: Technologies utilisées
   about: À propos de {client}
   otherSimilar: Autres projets similaires
