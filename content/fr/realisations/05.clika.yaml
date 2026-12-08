@@ -1,9 +1,23 @@
 title: Clika
 seoTitle: Site vitrine de Clika
 description:
-  Découvrez clika.dz, un site web vitrine conçu et développé par Univerweb.
+  'Site vitrine de Clika conçu par Univerweb : un accueil à la forme de son
+  logo, trois métiers et 38 réalisations en photos, en ligne de 2014 à 2016.'
 createdAt: 2014-01-15
-updatedAt: 2014-01-15
+updatedAt: 2026-12-08
 about:
-  Implantée à Alger depuis 2012, Clika conduit et accompagne ses clients dans la
-  fabrication de présentoirs, la signalétique, la publicité et la décoration.
+  Implantée à Alger depuis 2012, Clika conçoit et fabrique présentoirs,
+  signalétique, supports publicitaires et décors, de l’étude à la pose.
+challenge:
+  'La demande de Clika tenait en trois points : un site créatif, à son image ;
+  présenter ses trois métiers ; montrer ses réalisations en images.'
+solution:
+  - 'La page d’accueil reprenait la forme de son logo : une tuile inclinée aux
+    coins arrondis, faite de quatre photos en noir et blanc qui menaient au
+    reste du site et se coloraient de rouge au survol.'
+  - 'Les pages L’agence et Prestations détaillaient ses trois métiers : la
+    fabrication de présentoirs, la signalétique et la publicité, la décoration.'
+  - Le portfolio rangeait ses réalisations par métier, des présentoirs à
+    l’événementiel, pour des marques comme Quick, Nissan ou Komatsu.
+result: Réalisations présentées en photos, des présentoirs à l’événementiel.
+figure: '38'

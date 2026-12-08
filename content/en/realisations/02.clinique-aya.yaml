@@ -1,10 +1,22 @@
 title: Clinique Aya
 seoTitle: Showcase Website for Clinique Aya
 description:
-  Discover cliniqueaya.dz, a showcase website designed & developed by Univerweb.
+  'Showcase website for Clinique Aya by Univerweb: three care units, 39 partner
+  mutual insurers and companies, and a location map, from 2012 to 2024.'
 createdAt: 2012-01-09
-updatedAt: 2026-10-27
+updatedAt: 2026-12-08
 about:
-  Opened in 2010, Clinique Aya is a private hospital whose main objective is to
-  provide patients with quality care. It brings together more than 35 specialist
-  doctors and a team of 60 people.
+  'Opened in Algiers in 2010, Clinique Aya is a private hospital with more than
+  35 specialist doctors, a team of 60 people and a 24/7 emergency department.'
+challenge:
+  'Clinique Aya’s request came down to three points: present its departments;
+  list its agreements; help patients find it.'
+solution:
+  - 'The departments were grouped into three units: surgery; medicine, with
+    fourteen consultations; and diagnostics, from MRI to the laboratory.'
+  - 'The Agreements page listed the mutual insurers and companies with which the
+    clinic had agreements.'
+  - 'We drew its location map, placed on the contact page with its details and a
+    form.'
+result: 'Partner mutual insurers and companies, listed for patients.'
+figure: '39'

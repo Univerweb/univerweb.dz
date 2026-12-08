@@ -1,13 +1,29 @@
 title: We Service
 seoTitle: Site vitrine de We Service
 description:
-  Découvrez weservice.dz, un site web vitrine conçu, développé et hébergé par
-  Univerweb.
+  'Logo et site vitrine de We Service conçus par Univerweb : services par
+  technique d’analyse, quatre contrats de maintenance et demandes par
+  formulaire.'
 createdAt: 2017-03-04
-updatedAt: 2017-03-04
+updatedAt: 2026-12-08
 about:
-  We Service est une société de services et de consulting qui propose une
-  solution globale d’expertise pour les laboratoires de recherche et de contrôle
-  qualité. Elle s’appuie sur un groupe de consultants et d’ingénieurs hautement
-  qualifiés, formés dans des centres de formation renommés aux États-Unis et en
-  Europe.
+  We Service qualifie, entretient et répare les équipements des laboratoires
+  d’analyse et de contrôle qualité, toutes marques confondues.
+challenge:
+  'La demande de We Service tenait en quatre points : se doter d’un logo ;
+  présenter clairement aux laboratoires ses services et ses contrats de
+  maintenance ; recevoir des demandes directement en ligne ; offrir un site
+  rapide.'
+solution:
+  - 'Nous avons créé son logo, puis une icône pour chacun de ses secteurs :
+    pétrochimie, pharmacie, contrôle qualité et développement.'
+  - 'Les services se lisent par technique d’analyse, de la chromatographie à la
+    spectrométrie, suivis de la qualification des équipements, de la maintenance
+    préventive et des quatre contrats, de We Start à We Customize. Les onze
+    marques prises en charge figurent au pied de chaque page.'
+  - 'Le formulaire de contact transmet chaque demande à la messagerie de
+    l’entreprise, que nous hébergeons avec le site.'
+result:
+  'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
+  la mise en ligne.'
+figure: '97'
