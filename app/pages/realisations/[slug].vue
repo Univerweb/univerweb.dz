@@ -39,7 +39,8 @@ const hasStory = computed(() => Boolean(project.value!.challenge && project.valu
 const onlineFrom = computed(() => new Date(project.value!.createdAt).getUTCFullYear())
 
 const { yearsSince } = useYears()
-const result = computed(() => project.value!.result?.replaceAll('{online}', String(yearsSince(project.value!.createdAt))))
+const online = useState(`online-${slug}`, () => yearsSince(project.value!.createdAt))
+const result = computed(() => project.value!.result?.replaceAll('{online}', String(online.value)))
 
 const { ogImage } = useSeo({
   page: { name: 'realisations', slug: true },
