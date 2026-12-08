@@ -22,5 +22,6 @@ solution:
   - 'The contact form forwards each inquiry to the company’s email, which we
     host along with the website.'
 result:
-  'Lighthouse performance score out of 100, on desktop, nine years after launch.'
+  'Lighthouse performance score out of 100, on desktop, {online} years after
+  launch.'
 figure: '97'

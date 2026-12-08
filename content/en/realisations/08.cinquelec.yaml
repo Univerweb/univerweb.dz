@@ -20,6 +20,6 @@ solution:
   - 'Filters by brand and by category, from lighting to protection, along with a
     search engine, lead straight to the right product.'
 result:
-  'Lighthouse performance score out of 100, on desktop, twelve years after
+  'Lighthouse performance score out of 100, on desktop, {online} years after
   launch.'
 figure: '98'
