@@ -3,9 +3,21 @@ seoTitle: Site institutionnel du Club Économique Algérien
 description:
   Découvrez cea.dz, un site web institutionnel conçu et développé par Univerweb.
 createdAt: 2015-05-21
-updatedAt: 2015-05-21
+updatedAt: 2026-12-08
 about:
-  Le Club Économique Algérien est une organisation à but non lucratif agréée
-  depuis 2004. Il vise à créer un espace de consultation, à favoriser l’échange
-  d’expériences et à présenter des propositions, des visions et des alternatives
-  économiques.
+  Agréé depuis 2004, le Club Économique Algérien est une organisation à but non
+  lucratif qui réunit des entreprises pour échanger leurs expériences et
+  proposer des pistes pour l’économie du pays.
+challenge:
+  'La demande du Club tenait en trois points : refaire son logo ; informer ses
+  membres des salons et forums à l’étranger ; recevoir les demandes d’adhésion
+  des entreprises.'
+solution:
+  - Nous avons redessiné son logo, où les lettres « Cea » en bleu sarcelle
+    s’inscrivent sous son nom en arabe.
+  - L’agenda présentait chaque salon, foire ou forum avec son secteur, ses dates
+    et son lieu, dans 26 pays, en arabe et en français.
+  - Un formulaire d’adhésion, en deux langues, recueillait les informations sur
+    l’entreprise et son dirigeant.
+result: Salons, foires et forums annoncés à l’agenda, de Dakar au Caire.
+figure: '68'
