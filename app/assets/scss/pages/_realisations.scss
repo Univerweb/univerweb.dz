@@ -33,6 +33,10 @@
           fill: currentcolor;
         }
       }
+
+      :root.dark & .logo-clinique-aya path[fill^='url'] {
+        fill: transparent;
+      }
     }
 
     section + section {

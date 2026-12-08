@@ -4,8 +4,20 @@ description:
   Découvrez cliniqueaya.dz, un site web vitrine conçu et développé par
   Univerweb.
 createdAt: 2012-01-09
-updatedAt: 2012-01-09
+updatedAt: 2026-12-08
 about:
-  Ouverte en 2010, La Clinique Aya est un établissement hospitalier privé ayant
-  pour objectif principal de fournir aux patients des soins de qualité. Elle
-  regroupe plus de 35 médecins spécialistes et une équipe de 60 personnes.
+  Ouverte en 2010 à Alger, la Clinique Aya est un établissement hospitalier
+  privé qui réunit plus de 35 médecins spécialistes, une équipe de 60 personnes
+  et des urgences ouvertes 24 h/24.
+challenge:
+  'La demande de la Clinique Aya tenait en trois points : présenter ses
+  services ; indiquer ses conventions ; aider les patients à la trouver.'
+solution:
+  - 'Les services étaient présentés en trois pôles : chirurgical, médical, avec
+    quatorze consultations, et explorations, de l’IRM au laboratoire.'
+  - La page Conventions listait les mutuelles et les entreprises avec lesquelles
+    la clinique était conventionnée.
+  - Nous avons dessiné son plan de situation, placé sur la page de contact avec
+    ses coordonnées et un formulaire.
+result: Mutuelles et entreprises conventionnées, listées pour les patients.
+figure: '39'
