@@ -181,7 +181,7 @@ const { data: surround } = await useAsyncData(
                 </span>
               </h2>
               <h2 v-else id="about-company" class="label">
-                {{ t('headings.about', { client: project.title }) }}
+                {{ project.title }}
               </h2>
               <p class="lead">
                 {{ project.about }}

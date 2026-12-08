@@ -4,8 +4,26 @@ description:
   Découvrez optimumtransmission.dz, un site web vitrine conçu, développé et
   hébergé par Univerweb.
 createdAt: 2016-10-01
-updatedAt: 2016-10-01
+updatedAt: 2026-12-08
 about:
-  Installée depuis 2006 aux portes du sud algérien, Optimum Transmission est une
-  entreprise spécialisée dans la fabrication et la distribution de courroies de
-  transmission.
+  Installée à Biskra depuis 2006, Optimum Transmission fabrique et distribue des
+  courroies de transmission pour l’industrie, dont celles d’Optibelt et de
+  Megadyne.
+challenge:
+  'La demande d’Optimum Transmission tenait en trois points : présenter sa gamme
+  de courroies et son atelier de fabrication ; être trouvée par les industriels
+  sur les moteurs de recherche ; recevoir des demandes de devis.'
+solution:
+  - 'La page Produits présente les six familles de courroies, des trapézoïdales
+    aux courroies spéciales, avec leurs références Optibelt, et l’atelier qui
+    les fabrique sur mesure.'
+  - 'Nous avons créé son nom de domaine en .dz et optimisé chaque page pour les
+    moteurs de recherche : le site se place en tête des recherches sur la
+    fabrication de courroies en Algérie.'
+  - 'Un formulaire de demande de devis attend les industriels sur la page
+    Contact, et les téléphones de ses deux sites, à Biskra et à Alger, figurent
+    au pied de chaque page.'
+result:
+  Score de performances Lighthouse sur 100, sur ordinateur, dix ans après la
+  mise en ligne.
+figure: '95'
