@@ -37,6 +37,16 @@
       :root.dark & .logo-clinique-aya path[fill^='url'] {
         fill: transparent;
       }
+
+      :root.dark & svg.logo-ets-ouar {
+        path[fill='#fff'] {
+          fill: var(--background-color);
+        }
+
+        path[fill='#fab900'] {
+          fill: #fab900;
+        }
+      }
     }
 
     section + section {
