@@ -37,6 +37,9 @@ if (!project.value) {
 
 const hasStory = computed(() => Boolean(project.value!.challenge && project.value!.solution?.length))
 
+const { yearsSince } = useYears()
+const result = computed(() => project.value!.result?.replaceAll('{online}', String(yearsSince(project.value!.createdAt))))
+
 const { ogImage } = useSeo({
   page: { name: 'realisations', slug: true },
   title: () => project.value!.seoTitle,
@@ -211,7 +214,7 @@ const { data: surround } = await useAsyncData(
                 {{ project.figure }}
               </p>
               <p>
-                {{ project.result }}
+                {{ result }}
               </p>
             </section>
             <a v-if="project.website" :href="project.website" class="link">

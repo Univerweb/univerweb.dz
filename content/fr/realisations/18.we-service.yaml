@@ -24,6 +24,6 @@ solution:
   - 'Le formulaire de contact transmet chaque demande à la messagerie de
     l’entreprise, que nous hébergeons avec le site.'
 result:
-  Score de performances Lighthouse sur 100, sur ordinateur, neuf ans après la
-  mise en ligne.
+  'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
+  la mise en ligne.'
 figure: '97'

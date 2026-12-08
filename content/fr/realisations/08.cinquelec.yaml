@@ -21,6 +21,6 @@ solution:
   - 'Des filtres par marque et par catégorie, de l’éclairage à la protection, et
     un moteur de recherche mènent directement au bon produit.'
 result:
-  Score de performances Lighthouse sur 100, sur ordinateur, douze ans après la
-  mise en ligne.
+  'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
+  la mise en ligne.'
 figure: '98'

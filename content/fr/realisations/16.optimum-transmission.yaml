@@ -26,6 +26,6 @@ solution:
     Contact, et les téléphones de ses deux sites, à Biskra et à Alger, figurent
     au pied de chaque page.'
 result:
-  Score de performances Lighthouse sur 100, sur ordinateur, dix ans après la
-  mise en ligne.
+  'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
+  la mise en ligne.'
 figure: '95'

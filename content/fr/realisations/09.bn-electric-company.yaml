@@ -23,6 +23,6 @@ solution:
     attestation, à ouvrir en grand, et 26 partenaires avec leur logo, de Legrand
     à Siemens.'
 result:
-  Score de performances Lighthouse sur 100, sur ordinateur, onze ans après la
-  mise en ligne.
+  'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
+  la mise en ligne.'
 figure: '96'
