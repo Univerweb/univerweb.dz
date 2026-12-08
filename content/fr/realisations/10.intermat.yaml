@@ -4,8 +4,20 @@ description:
   Découvrez intermatalgeria.com, un site e-catalogue conçu et développé par
   Univerweb.
 createdAt: 2015-05-01
-updatedAt: 2015-05-01
+updatedAt: 2026-12-08
 about:
-  Intermat est un acteur majeur dans le domaine des engins et matériels pour le
-  bâtiment et les travaux publics. Avec une expertise reconnue et une large
-  gamme de produits de qualité.
+  Intermat distribue en Algérie les engins d’Ammann, Powerscreen et Terex pour
+  les travaux publics, des postes d’enrobage aux concasseurs et aux compacteurs.
+challenge:
+  'La demande d’Intermat tenait en trois points : refaire son logo ; présenter
+  les engins de ses marques partenaires, classés par usage ; s’adresser à ses
+  clients en français et en arabe.'
+solution:
+  - Nous avons redessiné son logo, où les barres des deux « t » s’étirent
+    au-dessus du nom.
+  - Le catalogue range les engins par usage, des postes d’enrobage à l’entretien
+    des routes, puis par gamme ; chaque fiche réunit description, photos et,
+    pour certains, la brochure à télécharger.
+  - Le site s’affiche en français et en arabe, menus et catégories compris.
+result: Engins intégrés dans le catalogue, chacun avec sa fiche.
+figure: '161'
