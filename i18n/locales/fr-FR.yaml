@@ -134,6 +134,9 @@ blog:
   updatedAt: Modifié le
   author: Par
 
+realisation:
+  offline: Site en ligne de {from} à {to}
+
 footer:
   copy: Copyright © {year} @:site.name{'.'} Tous droits réservés.
   address: Adresse postale

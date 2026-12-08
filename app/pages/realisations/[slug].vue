@@ -13,7 +13,7 @@ const { data: project } = await useAsyncData(
         .path(localePath(path))
         .first(),
       queryCollection('project')
-        .select('path', 'category', 'tags', 'website', 'logo')
+        .select('path', 'category', 'tags', 'website', 'logo', 'offline')
         .path(localePath(path, 'fr'))
         .first(),
     ])
@@ -36,6 +36,7 @@ if (!project.value) {
 }
 
 const hasStory = computed(() => Boolean(project.value!.challenge && project.value!.solution?.length))
+const onlineFrom = computed(() => new Date(project.value!.createdAt).getUTCFullYear())
 
 const { yearsSince } = useYears()
 const result = computed(() => project.value!.result?.replaceAll('{online}', String(yearsSince(project.value!.createdAt))))
@@ -220,6 +221,9 @@ const { data: surround } = await useAsyncData(
             <a v-if="project.website" :href="project.website" class="link">
               {{ t('actions.visit') }}
             </a>
+            <p v-else-if="project.offline" class="label offline">
+              {{ t('realisation.offline', { from: onlineFrom, to: project.offline }) }}
+            </p>
           </div>
           <section v-else class="inner" aria-labelledby="about-company">
             <h2 id="about-company" class="label">
@@ -231,6 +235,9 @@ const { data: surround } = await useAsyncData(
             <a v-if="project.website" :href="project.website" class="link">
               {{ t('actions.visit') }}
             </a>
+            <p v-else-if="project.offline" class="label offline">
+              {{ t('realisation.offline', { from: onlineFrom, to: project.offline }) }}
+            </p>
           </section>
         </div>
         <AppPicture

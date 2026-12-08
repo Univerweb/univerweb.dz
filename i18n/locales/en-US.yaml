@@ -133,6 +133,9 @@ blog:
   updatedAt: Updated on
   author: By
 
+realisation:
+  offline: Website online from {from} to {to}
+
 footer:
   copy: Copyright © {year} @:site.name{'.'} All rights reserved.
   address: Postal Address

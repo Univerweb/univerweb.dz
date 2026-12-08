@@ -43,6 +43,10 @@
       display: inline-block;
       margin-top: var(--spacing-32);
     }
+
+    > .offline {
+      margin-top: var(--spacing-32);
+    }
   }
 
   @media (min-width: $bp-lg) {

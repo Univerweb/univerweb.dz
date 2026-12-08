@@ -170,6 +170,7 @@ export default defineContentConfig({
         tags: z.array(z.string()),
         website: z.string().url().optional(),
         logo: z.string().optional(),
+        offline: z.number().int().optional(),
       }),
     }),
     project_fr: defineCollection({
