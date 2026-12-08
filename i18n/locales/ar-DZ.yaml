@@ -131,7 +131,7 @@ blog:
   author: بقلم
 
 realisation:
-  offline: كان الموقع على الإنترنت من {from} إلى {to}
+  offline: كان الموقع متاحًا على الإنترنت من {from} إلى {to}
 
 footer:
   copy: حقوق النشر © {year} @:site.name{'.'} جميع الحقوق محفوظة.
