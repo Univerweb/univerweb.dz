@@ -1,10 +1,27 @@
 title: Clinique Sonya
 seoTitle: Showcase Website for Clinique Sonya
 description:
-  Discover cliniquesonya.dz, a showcase website designed, developed & hosted by
-  Univerweb.
+  'Visual identity and showcase website for Clinique Sonya by Univerweb: patient
+  comfort during dialysis, practical and medical information.'
 createdAt: 2013-03-04
-updatedAt: 2026-10-27
+updatedAt: 2026-12-08
 about:
-  Sonya Hemodialysis Clinic is a private clinic specializing in the treatment of
-  chronic end-stage renal disease.
+  'Based in Algiers, Clinique Sonya treats chronic kidney failure, with ten
+  hemodialysis stations and nephrology consultations.'
+challenge:
+  'Clinique Sonya’s request came down to four points: get a visual identity;
+  reassure patients about the welcome and comfort during dialysis; inform
+  patients and their families, from session times to medical information;
+  deliver a fast website.'
+solution:
+  - 'We created its visual identity: the logo and letterhead.'
+  - 'The clinic page sets out patient comfort and safety in nine points, from
+    air conditioning to the isolation room, along with the snack, water
+    treatment, and the backup generator.'
+  - 'The Services, Practical Information, and Medical Information pages answer
+    patients’ questions: session slots, coverage, transport, nutrition, and what
+    to know about the kidney and hemodialysis.'
+result:
+  'Lighthouse performance score out of 100, on desktop, {online} years after
+  launch.'
+figure: '99'
