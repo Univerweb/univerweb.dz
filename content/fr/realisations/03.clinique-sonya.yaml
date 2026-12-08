@@ -4,7 +4,24 @@ description:
   Découvrez cliniquesonya.dz, un site web vitrine conçu, développé et hébergé
   par Univerweb.
 createdAt: 2013-03-04
-updatedAt: 2013-03-04
+updatedAt: 2026-12-08
 about:
-  La clinique d’Hémodialyse Sonya est une clinique privée spécialisée dans le
-  traitement de l’insuffisance rénale chronique terminale.
+  Installée à Alger, la Clinique Sonya soigne l’insuffisance rénale chronique,
+  avec dix postes d’hémodialyse et des consultations de néphrologie.
+challenge:
+  'La demande de la Clinique Sonya tenait en quatre points : se doter d’une
+  identité visuelle ; rassurer les patients sur l’accueil et le confort pendant
+  la dialyse ; informer patients et proches, des horaires des séances aux
+  informations médicales ; offrir un site rapide.'
+solution:
+  - 'Nous avons créé son identité visuelle : le logo et le papier à en-tête.'
+  - 'La page de la clinique décrit en neuf points le confort et la sécurité des
+    patients, de l’ambiance climatisée à la salle d’isolement, en passant par la
+    collation, le traitement de l’eau et le groupe électrogène.'
+  - 'Les pages Services, Infos pratiques et Infos médicales répondent aux
+    questions des patients : créneaux des séances, prise en charge, transport,
+    nutrition, et ce qu’il faut savoir du rein et de l’hémodialyse.'
+result:
+  'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
+  la mise en ligne.'
+figure: '99'
