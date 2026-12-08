@@ -1,10 +1,22 @@
 title: Integral
 seoTitle: E-catalogue d’Integral
 description:
-  Découvrez integral.sarl, un site e-catalogue conçu et développé par Univerweb.
+  'E-catalogue d’Integral conçu par Univerweb : 161 engins de travaux publics
+  classés par usage et une page dédiée au service après-vente.'
 createdAt: 2016-05-02
-updatedAt: 2016-05-02
+updatedAt: 2026-12-08
 about:
-  Integral distribue des équipements pour les travaux publics, elle fournit à
-  ses clients des machines et des pièces de rechange fabriquées par les
-  principaux constructeurs européens et américains.
+  Depuis 1998, Integral distribue en France des engins de travaux publics et
+  leurs pièces de rechange, et en assure la maintenance.
+challenge:
+  'La demande d’Integral tenait en deux points : présenter les engins de ses
+  marques partenaires, classés par usage ; faire connaître son service
+  après-vente.'
+solution:
+  - Le catalogue classe les engins d’Ammann, Powerscreen, Terex et Hydrog par
+    usage, des postes d’enrobage à l’entretien des routes ; chaque fiche réunit
+    description, photos et, pour certains, la brochure à télécharger.
+  - La page SAV détaille son accompagnement, de l’installation sur le chantier à
+    la formation des opérateurs et à l’approvisionnement en pièces.
+result: Engins intégrés dans le catalogue, chacun avec sa fiche.
+figure: '161'

@@ -1,11 +1,27 @@
 title: Microtel Training Institute
 seoTitle: Site fonctionnel de Microtel Training Institute
 description:
-  Découvrez microtel-net.com, un site web fonctionnel conçu, développé et
-  hébergé par Univerweb.
+  'Site de Microtel Training Institute conçu par Univerweb : formations
+  informatiques, calendrier des sessions et inscriptions en ligne, de 2016 à
+  2025.'
 createdAt: 2016-07-11
-updatedAt: 2016-07-11
+updatedAt: 2026-12-08
 about:
-  Créée en 1992, Microtel Training Institute s’est donné comme objectif
-  d’assister les entreprises et institutions à mettre en place des solutions
-  réseaux performantes, évolutives et manageables.
+  Créée en 1992, Microtel Training Institute forme les professionnels de
+  l’informatique aux technologies de Cisco, Microsoft, Red Hat ou Fortinet, et
+  les prépare à leurs certifications.
+challenge:
+  'La demande de Microtel tenait en trois points : présenter son catalogue de
+  formations informatiques ; publier le calendrier de ses sessions ; recevoir
+  les inscriptions en ligne.'
+solution:
+  - 'Chaque formation avait sa fiche : objectifs, public, prérequis, contenu du
+    cours, certification, durée et programme en PDF ; le catalogue en a compté
+    jusqu’à 201.'
+  - 'Les équipes de Microtel publiaient elles-mêmes leurs sessions, avec date,
+    lieu et formule : inter-entreprises, intra-entreprise ou classe virtuelle ;
+    570 de 2016 à 2024.'
+  - Chaque session s’ouvrait aux inscriptions en ligne, que les équipes de
+    Microtel géraient directement depuis le site.
+result: Inscriptions en ligne aux sessions de formation, de 2016 à 2025.
+figure: '819'

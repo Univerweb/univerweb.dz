@@ -1,10 +1,29 @@
 title: Sourça Algérie
 seoTitle: E-catalog Website and Blog for Sourça Algérie
 description:
-  Discover sourcadz.com, an e-catalog website with a blog, designed, developed,
-  and hosted by Univerweb.
+  'E-catalog and blog for Sourça Algérie by Univerweb: 275 non-destructive
+  testing products across twelve techniques, and five services.'
 createdAt: 2021-08-24
-updatedAt: 2026-10-27
+updatedAt: 2026-12-07
 about:
-  Sourça Algérie is a team of professionals dedicated to providing the highest
-  quality inspection technologies and non-destructive testing products.
+  'Sourça Algérie supplies industry with non-destructive testing equipment, from
+  radiography to ultrasound, along with maintenance and radiation protection
+  support.'
+challenge:
+  'Sourça Algérie’s request came down to three points: present a very large
+  non-destructive testing catalog that is easy to browse; promote its services;
+  publish a blog.'
+solution:
+  - 'We designed a custom interface that puts products front and center. The
+    catalog is organized into twelve techniques, from radiography to ultrasound,
+    each with its own selection of featured products; a search filtered by
+    category and brand leads to the right product, and each product page brings
+    together specifications, a downloadable data sheet, and similar products.'
+  - 'A dedicated section presents Sourça Algérie’s five services, from the
+    maintenance of gamma radiography equipment to radiation protection support,
+    accessible directly from the menu.'
+  - 'The blog lets the team publish its own news, with authors and tags.'
+result:
+  'Products added by Sourça’s own teams, thanks to an administration interface
+  designed for them.'
+figure: '275'

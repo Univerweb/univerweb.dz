@@ -1,11 +1,25 @@
 title: Pibo
 seoTitle: E-catalogue de Pibo
 description:
-  Découvrez pibo.dz, un site e-catalogue conçu et développé par Univerweb.
+  'E-catalogue de Pibo conçu par Univerweb : résidences vendues sur plan,
+  avancement des chantiers en images et garanties, en ligne de 2015 à 2025.'
 createdAt: 2015-05-08
-updatedAt: 2015-05-08
+updatedAt: 2026-12-08
 about:
-  Pibo est une entreprise de promotion immobilière créée en 2014 par le
-  cofondateur et gérant de la Soprofort, qui a acquis depuis une décennie une
-  expérience un savoir-faire important dans le domaine de la promotion
-  immobilière.
+  Créée en 2014 par le cofondateur de Soprofort, Pibo est une entreprise de
+  promotion immobilière qui vend ses résidences sur plan.
+challenge:
+  'La demande de Pibo tenait en trois points : présenter ses résidences vendues
+  sur plan ; montrer en images l’avancement de ses chantiers ; rassurer les
+  acheteurs sur ses garanties.'
+solution:
+  - 'Chaque résidence avait sa page : programme des logements, fiches
+    techniques, vues 3D et plan d’accès.'
+  - Chaque projet affichait son état, de « En voie de lancement » à « Projet
+    réalisé », avec son pourcentage d’avancement et des photos datées du
+    chantier.
+  - Une page Garanties présentait son agrément de promoteur, le fonds de
+    garantie, les assurances et le contrôle technique de ses projets.
+result:
+  Les acheteurs suivaient l’avancement de leur chantier en images, publiées par
+  les équipes de Pibo.

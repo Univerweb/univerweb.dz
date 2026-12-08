@@ -135,4 +135,6 @@ export function useSeo(options: Options) {
       }),
     }),
   ])
+
+  return { ogImage }
 }

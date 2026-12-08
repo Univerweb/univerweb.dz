@@ -1,19 +1,20 @@
 const FOUNDED = new Date('2011-02-22')
 
-function getYears(now = new Date()) {
-  const years = now.getUTCFullYear() - FOUNDED.getUTCFullYear()
+function getYears(from: Date, now = new Date()) {
+  const years = now.getUTCFullYear() - from.getUTCFullYear()
   const anniversary = new Date(Date.UTC(
     now.getUTCFullYear(),
-    FOUNDED.getUTCMonth(),
-    FOUNDED.getUTCDate(),
+    from.getUTCMonth(),
+    from.getUTCDate(),
   ))
 
   return now < anniversary ? years - 1 : years
 }
 
 export function useYears() {
-  const years = useState('years', () => getYears())
+  const years = useState('years', () => getYears(FOUNDED))
   const withYears = (text: string) => text.replaceAll('{years}', String(years.value))
+  const yearsSince = (date: string) => getYears(new Date(date))
 
-  return { years, withYears }
+  return { years, withYears, yearsSince }
 }
