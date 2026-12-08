@@ -4,10 +4,20 @@ description:
   Découvrez jardinbotaniqueduhamma.dz, un site web institutionnel conçu et
   développé par Univerweb.
 createdAt: 2013-12-18
-updatedAt: 2013-12-18
+updatedAt: 2026-12-08
 about:
-  Le Jardin Botanique du Hamma est un jardin botanique situé à Alger. Fondé en
-  1832, il s’étend sur environ 32 hectares et abrite une grande variété de
-  plantes, notamment des espèces méditerranéennes, subtropicales et exotiques.
-  Le jardin est renommé pour sa diversité botanique, ses allées ombragées, ses
-  bassins et ses sculptures.
+  'Fondé en 1832 à Alger, le Jardin d’essai du Hamma s’étend sur 32 hectares :
+  jardins à la française et à l’anglaise, arbres remarquables, collections
+  botaniques et zoo.'
+challenge:
+  'La demande du Jardin tenait en trois points : créer son logo ; préparer la
+  visite des promeneurs ; faire vivre ses activités au fil de l’année.'
+solution:
+  - Nous avons créé son logo, où une jeune pousse accompagne le nom « Hamma » en
+    grandes lettres vertes.
+  - 'Un plan interactif présentait le jardin zone par zone, et les pages
+    pratiques donnaient horaires, tarifs et accès, en français et en arabe.'
+  - 'Agenda, actualités et galeries racontaient sa vie : journées mondiales,
+    salons, ateliers et visites officielles.'
+result: Photos réparties en 16 galeries, des allées aux arbres remarquables.
+figure: '373'
