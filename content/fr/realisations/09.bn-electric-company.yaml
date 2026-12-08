@@ -4,8 +4,25 @@ description:
   Découvrez bnelectric.dz, un site web vitrine conçu, développé et hébergé par
   Univerweb.
 createdAt: 2015-04-04
-updatedAt: 2015-04-04
+updatedAt: 2026-12-08
 about:
-  Fondée en 2010, BN Electric Company est une entreprise spécialisée dans la
-  téléphonie mobile, l’industrie, les énergies renouvelables, le tertiaire et
-  les services.
+  Fondée en 2010 à Alger, BN Electric Company installe des infrastructures
+  télécoms et électriques, de l’anti-incendie aux énergies renouvelables.
+challenge:
+  'La demande de BN Electric Company tenait en quatre points : se doter d’un
+  logo ; présenter clairement des métiers très variés, des télécoms aux énergies
+  renouvelables ; prouver son sérieux par ses références et ses partenaires ;
+  offrir un site rapide.'
+solution:
+  - 'Nous avons créé son logo, une fiche électrique dessinée dans le « B », puis
+    les icônes de chaque page du site.'
+  - 'La page Services présente ses sept métiers, des pylônes de
+    télécommunication aux énergies renouvelables, et la page Produits ses gammes
+    de matériel électrique.'
+  - 'Huit clients, de ZTE à ETRHB, figurent dans les références avec leur
+    attestation, à ouvrir en grand, et 26 partenaires avec leur logo, de Legrand
+    à Siemens.'
+result:
+  Score de performances Lighthouse sur 100, sur ordinateur, onze ans après la
+  mise en ligne.
+figure: '96'
