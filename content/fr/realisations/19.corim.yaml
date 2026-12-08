@@ -1,10 +1,25 @@
 title: Corim
 seoTitle: Site d’annonces de Corim
 description:
-  Découvrez corim.dz, un site web d’annonces conçu et développé par Univerweb.
+  'Logo et site d’annonces immobilières de Corim conçus par Univerweb : sept
+  types de biens dans les 57 communes d’Alger et une recherche par critères.'
 createdAt: 2017-07-03
-updatedAt: 2017-07-03
+updatedAt: 2026-12-08
 about:
-  Corim est une agence immobilière installée à Alger et spécialisée dans la
-  location et la vente d’appartements, de villas, d’immeubles, de terrains, de
-  locaux et de hangars.
+  Installée à Alger, Corim est une agence immobilière qui vend et loue
+  appartements, villas, immeubles, terrains, locaux et hangars.
+challenge:
+  'La demande de Corim tenait en trois points : créer son identité visuelle ;
+  publier des annonces détaillées de ses biens à vendre et à louer ; aider les
+  visiteurs à trouver le bon bien.'
+solution:
+  - Nous avons dessiné son logo, dont le symbole rouge forme un toit.
+  - Chaque annonce se publiait en vente ou en location, pour sept types de biens
+    dans les 57 communes d’Alger ; son titre se composait tout seul, comme
+    « Appartement en vente à El Achour de 66 m² » ; l’agence y enregistrait
+    aussi les demandes de ses clients, du type de bien au budget.
+  - Photos, carte et caractéristiques accompagnaient chaque bien, et une
+    recherche par critères menait au bon bien.
+result:
+  Champs pour décrire un bien, dont seuls s’affichaient ceux utiles à son type.
+figure: '27'

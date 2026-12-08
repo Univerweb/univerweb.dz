@@ -1,12 +1,27 @@
 title: We Service
 seoTitle: Showcase Website for We Service
 description:
-  Discover weservice.dz, a showcase website designed, developed & hosted by
-  Univerweb.
+  'Logo and showcase website for We Service by Univerweb: services by analytical
+  technique, four maintenance contracts, and inquiries via a form.'
 createdAt: 2017-03-04
-updatedAt: 2026-10-27
+updatedAt: 2026-12-08
 about:
-  We Service is a service and consulting company that offers a comprehensive
-  solution for research and quality control laboratories. It relies on a group
-  of highly qualified consultants and engineers trained in renowned training
-  centers in the United States and Europe.
+  'We Service qualifies, maintains and repairs equipment for analytical and
+  quality control laboratories, whatever the brand.'
+challenge:
+  'We Service’s request came down to four points: get a logo; clearly present
+  its services and maintenance contracts to laboratories; receive inquiries
+  directly online; deliver a fast website.'
+solution:
+  - 'We created its logo, then an icon for each of its sectors: petrochemicals,
+    pharmaceuticals, quality control, and development.'
+  - 'Services are organized by analytical technique, from chromatography to
+    spectrometry, followed by equipment qualification, preventive maintenance,
+    and the four contracts, from We Start to We Customize. The eleven supported
+    brands appear at the foot of every page.'
+  - 'The contact form forwards each inquiry to the company’s email, which we
+    host along with the website.'
+result:
+  'Lighthouse performance score out of 100, on desktop, {online} years after
+  launch.'
+figure: '97'

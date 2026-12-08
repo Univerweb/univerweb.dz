@@ -1,12 +1,25 @@
 title: infoElec
 seoTitle: News Website for infoElec
 description:
-  Discover infoelec.dz, a news website designed, developed, and hosted by
-  Univerweb.
+  'News website for infoElec by Univerweb: the print magazine turned digital,
+  six sections, and advertising spaces managed by format with click tracking.'
 createdAt: 2017-02-12
-updatedAt: 2017-02-12
+updatedAt: 2026-12-07
 about:
-  infoElec is the first Algerian magazine dedicated to the electrical and energy
-  sector. Designed to meet the needs of architects, design offices,
-  electricians, and construction companies. The magazine informs about products,
-  standards, new technologies, and news related to electricity and energy.
+  'Published by Thematic Edition, infoElec is the first Algerian magazine
+  dedicated to the electrical and energy sector, written for architects,
+  engineering firms, electricians, and construction companies.'
+challenge:
+  'infoElec’s request came down to two points: giving its print magazine a
+  digital edition; and selling advertising space on it.'
+solution:
+  - 'We turned the magazine into six sections, from news to tools and tips. Each
+    article shows its author, its dates, share buttons, and comments, and three
+    lists keep readers going: articles on the same topic, featured articles, and
+    the most read.'
+  - 'For advertisers, the editorial team manages its own ads by format and
+    tracks the number of clicks on each one.'
+result:
+  'Reads for a single article on earthing systems, “Régimes du neutre : TT, TN
+  ou IT”, still read years after its publication.'
+figure: '467,640'
