@@ -4,9 +4,20 @@ description:
   Découvrez epizaskikda.com, un site e-catalogue conçu et développé par
   Univerweb.
 createdAt: 2015-12-07
-updatedAt: 2026-12-02
+updatedAt: 2026-12-08
 about:
-  Epiza est une équipe de professionnels passionnés, dédiée à la conception et à
-  la réalisation de projets immobiliers. Grâce à leur expertise et à leur
-  engagement, ils proposent des solutions sur mesure, adaptées aux besoins de
-  chacun de leurs clients.
+  Installée à Skikda, Epiza est une entreprise de promotion immobilière qui
+  conçoit et réalise des projets de logements.
+challenge:
+  'La demande d’Epiza tenait en trois points : créer son identité visuelle ;
+  présenter la Cité des Cerisiers ; aider les acheteurs à choisir leur logement.'
+solution:
+  - Nous avons créé son logo, où des lignes orange dessinent deux immeubles
+    au-dessus du nom, ainsi que ses cartes de visite.
+  - La page de la Cité des Cerisiers réunissait vues 3D, carte, date de
+    lancement et délai des travaux.
+  - Six types de logements, du F4 bis au duplex, s’y affichaient avec leur
+    surface et leur prix, et chaque étage avait son plan à télécharger.
+result:
+  Plans d’étage à télécharger, cellule par cellule, du sous-sol aux étages.
+figure: '17'
