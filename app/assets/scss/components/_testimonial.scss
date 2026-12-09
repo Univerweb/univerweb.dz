@@ -3,19 +3,26 @@
 
 .testimonial {
   display: grid;
-  grid-template-rows: 1fr auto;
+  grid-template-rows: auto 1fr auto;
   gap: var(--spacing-16);
   margin: 0;
 
+  .big-count {
+    height: 0.5em;
+    margin: 0;
+
+    :root[dir='rtl'] & {
+      scale: -1 1;
+    }
+  }
+
   blockquote {
     @include typo(var(--font-size-20), $line-height: var(--line-height-lead));
-    @include transition(color, border-color);
+    @include transition(color);
 
     align-self: start;
     margin: 0;
-    padding-inline-start: var(--spacing-24);
     color: var(--text-color-heading);
-    border-inline-start: 0.1875rem solid var(--accent-color);
   }
 
   figcaption {
@@ -24,7 +31,6 @@
 
     display: grid;
     gap: var(--spacing-4);
-    padding-inline-start: calc(var(--spacing-24) + 0.1875rem);
     color: var(--text-color-muted);
   }
 
@@ -36,19 +42,29 @@
 .card-testimonial {
   @include transition(background-color);
 
+  position: relative;
   display: grid;
   grid-template-rows: 1fr auto;
   gap: var(--spacing-32);
-  justify-items: start;
   padding: var(--spacing-32);
   background-color: var(--surface-color);
   border-radius: var(--radius-32);
-}
 
-.testimonials .card-group {
-  grid-template-columns: 1fr;
+  &:has(a:focus-visible) {
+    @include focus-ring;
+  }
 
-  @media (min-width: $bp-lg) {
-    grid-template-columns: repeat(3, 1fr);
+  .btn {
+    justify-self: end;
+
+    &::before {
+      position: absolute;
+      inset: 0;
+      content: '';
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
   }
 }

@@ -2,10 +2,12 @@
 defineProps<{
   testimonial: {
     quote: string
+    excerpt?: string
     name: string
     role: string
   }
   company: string
+  short?: boolean
 }>()
 
 const { t } = useI18n()
@@ -13,9 +15,12 @@ const { t } = useI18n()
 
 <template>
   <figure class="testimonial">
+    <span class="big-count" aria-hidden="true">
+      “
+    </span>
     <blockquote>
       <p>
-        {{ testimonial.quote }}
+        {{ short && testimonial.excerpt || testimonial.quote }}
       </p>
     </blockquote>
     <figcaption>

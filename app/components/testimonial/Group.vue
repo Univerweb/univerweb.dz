@@ -15,10 +15,11 @@ const { data: items } = await useAsyncData(
     const projects = await queryCollection(`project_${locale.value}`)
       .select('path', 'stem', 'title', 'testimonial')
       .where('testimonial', 'IS NOT NULL')
-      .order('stem', 'DESC')
       .all()
 
-    return projects.flatMap(({ path, title, testimonial }) => testimonial ? [{ path, title, testimonial }] : [])
+    return projects
+      .flatMap(({ path, title, testimonial }) => testimonial ? [{ path, title, testimonial }] : [])
+      .sort((a, b) => new Date(a.testimonial.receivedAt).getTime() - new Date(b.testimonial.receivedAt).getTime())
   },
   { watch: [locale] },
 )
@@ -35,11 +36,12 @@ const { data: items } = await useAsyncData(
       </p>
     </div>
 
-    <ul class="card-group">
+    <ul class="card-group card-group-wide">
       <li v-for="item in items" :key="item.path" class="card-testimonial">
-        <TestimonialQuote :testimonial="item.testimonial" :company="item.title" />
-        <NuxtLink :to="item.path" class="link" :aria-label="t('ariaLabels.viewProject', { client: item.title })">
+        <TestimonialQuote :testimonial="item.testimonial" :company="item.title" short />
+        <NuxtLink :to="item.path" class="btn" :aria-label="t('ariaLabels.viewProject', { client: item.title })">
           {{ t('actions.viewProject') }}
+          <IconNext />
         </NuxtLink>
       </li>
     </ul>

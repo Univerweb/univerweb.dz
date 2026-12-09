@@ -42,7 +42,9 @@ const Home = z.object({
 })
 
 const Testimonial = z.object({
+  receivedAt: z.date(),
   quote: z.string(),
+  excerpt: z.string().optional(),
   name: z.string(),
   role: z.string(),
 })

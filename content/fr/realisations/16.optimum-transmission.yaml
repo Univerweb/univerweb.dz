@@ -30,6 +30,7 @@ result:
   la mise en ligne.'
 figure: '95'
 testimonial:
+  receivedAt: 2026-12-03
   quote:
     'Depuis 2016, Univerweb fait preuve d’un professionnalisme exemplaire. Ses
     conseils, clairs et ciblés dès le début, ont abouti à notre site web, de la
@@ -39,5 +40,12 @@ testimonial:
     notre domaine. Nous songeons maintenant à un site dynamique avec une
     plateforme de vente, et comptons bien poursuivre cette collaboration
     longtemps.'
+  excerpt:
+    'Depuis 2016, Univerweb fait preuve d’un professionnalisme exemplaire. Ses
+    conseils, clairs et ciblés dès le début, ont abouti à notre site web, de la
+    conception à l’hébergement, jusqu’au nom de domaine. Les retombées se sont
+    vite fait sentir : plus d’appels, toujours plus de visites, et notre site
+    figure parmi les trois premiers résultats des moteurs de recherche dans
+    notre domaine.'
   name: Roussafi Sayah
   role: Gérant
