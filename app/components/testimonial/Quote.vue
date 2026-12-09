@@ -15,9 +15,7 @@ const { t } = useI18n()
 
 <template>
   <figure class="testimonial">
-    <span class="big-count" aria-hidden="true">
-      “
-    </span>
+    <IconQuote />
     <blockquote>
       <p>
         {{ short && testimonial.excerpt || testimonial.quote }}

@@ -4,12 +4,13 @@
 .testimonial {
   display: grid;
   grid-template-rows: auto 1fr auto;
-  gap: var(--spacing-16);
+  gap: var(--spacing-48);
   margin: 0;
 
-  .big-count {
-    height: 0.5em;
-    margin: 0;
+  .quote {
+    @include transition(color);
+
+    color: var(--accent-color);
 
     :root[dir='rtl'] & {
       scale: -1 1;
@@ -45,8 +46,8 @@
   position: relative;
   display: grid;
   grid-template-rows: 1fr auto;
-  gap: var(--spacing-32);
-  padding: var(--spacing-32);
+  gap: var(--spacing-48);
+  padding: var(--spacing-48);
   background-color: var(--surface-color);
   border-radius: var(--radius-32);
 
