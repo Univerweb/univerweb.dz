@@ -11,8 +11,19 @@
 
   &-wide {
     @media (min-width: $bp-xxl) {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
       margin-inline: calc(50% - var(--container-width-wide) / 2);
+    }
+  }
+
+  &-3 {
+    @media (min-width: $bp-xl) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  &-4 {
+    @media (min-width: $bp-xxl) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
 }

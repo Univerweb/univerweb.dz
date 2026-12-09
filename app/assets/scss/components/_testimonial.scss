@@ -68,9 +68,3 @@
     }
   }
 }
-
-.testimonials .card-group-wide {
-  @media (min-width: $bp-xl) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
