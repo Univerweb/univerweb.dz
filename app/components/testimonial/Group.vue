@@ -1,5 +1,6 @@
 <script setup lang="ts">
-defineProps<{
+const props = defineProps<{
+  limit?: number
   headlineTag?: string
   testimonials: {
     headline: string
@@ -20,6 +21,7 @@ const { data: items } = await useAsyncData(
     return projects
       .flatMap(({ path, title, testimonial }) => testimonial ? [{ path, title, testimonial }] : [])
       .sort((a, b) => new Date(a.testimonial.receivedAt).getTime() - new Date(b.testimonial.receivedAt).getTime())
+      .slice(0, props.limit)
   },
   { watch: [locale] },
 )

@@ -66,6 +66,7 @@ useSchemaOrg([
     <LazyTestimonialGroup
       v-if="home.sectionTestimonials"
       headline-tag="h2"
+      :limit="6"
       :testimonials="home.sectionTestimonials"
     />
 
