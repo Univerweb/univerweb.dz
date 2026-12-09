@@ -25,3 +25,12 @@ result:
   'Lighthouse performance score out of 100, on desktop, {online} years after
   launch.'
 figure: '97'
+testimonial:
+  quote:
+    'A very professional company that responds to our requests almost instantly.
+    The website is modern, airy, and up to current standards; its search ranking
+    has kept climbing against my competitors. My clients find it very polished,
+    and we often receive inquiries through the website. As for email, it works
+    perfectly: one or two outages at most in a decade.'
+  name: Réda Radi
+  role: Managing Director

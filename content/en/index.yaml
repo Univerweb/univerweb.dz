@@ -30,6 +30,12 @@ sectionPrestations:
     'No designer on one side, developer on the other, and host somewhere else:
     we handle it all, and it all fits together.'
 
+sectionTestimonials:
+  headline: What Our Clients Say.
+  lead:
+    'Companies have trusted us with their websites for years. In their own
+    words, they share what working with us has brought them.'
+
 sectionBlog:
   headline: The Web, Explained Simply.
   lead:
