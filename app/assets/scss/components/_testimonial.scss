@@ -4,53 +4,32 @@
 .testimonial {
   display: grid;
   grid-template-rows: 1fr auto;
-  gap: var(--spacing-24);
+  gap: var(--spacing-16);
   margin: 0;
 
   blockquote {
+    @include typo(var(--font-size-20), $line-height: var(--line-height-lead));
+    @include transition(color, border-color);
+
+    align-self: start;
     margin: 0;
-  }
-
-  blockquote p {
-    @include typo(var(--font-size-18), $line-height: var(--line-height-lead));
-
-    quotes: '«\00a0' '\00a0»';
-
-    &::before {
-      content: open-quote;
-    }
-
-    &::after {
-      content: close-quote;
-    }
-
-    :root[lang^='en'] & {
-      quotes: '“' '”';
-    }
-
-    :root[dir='rtl'] & {
-      quotes: '«' '»';
-    }
+    padding-inline-start: var(--spacing-24);
+    color: var(--text-color-heading);
+    border-inline-start: 0.1875rem solid var(--accent-color);
   }
 
   figcaption {
-    display: grid;
-    gap: var(--spacing-4);
-  }
-
-  .name {
-    @include typo(
-      var(--font-size-16),
-      $weight: 600,
-      $line-height: var(--line-height-snug)
-    );
+    @include typo(var(--font-size-14), $line-height: var(--line-height-snug));
     @include transition(color);
 
-    color: var(--text-color-heading);
+    display: grid;
+    gap: var(--spacing-4);
+    padding-inline-start: calc(var(--spacing-24) + 0.1875rem);
+    color: var(--text-color-muted);
   }
 
-  .label {
-    margin-bottom: 0;
+  cite {
+    font-style: normal;
   }
 }
 
