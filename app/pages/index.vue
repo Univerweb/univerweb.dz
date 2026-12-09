@@ -6,7 +6,7 @@ const { withYears } = useYears()
 const { data: home } = await useAsyncData(
   () => `home-${locale.value}`,
   () => queryCollection(`home_${locale.value}`)
-    .select('title', 'description', 'hero', 'sectionRealisation', 'sectionPrestations', 'sectionBlog')
+    .select('title', 'description', 'hero', 'sectionRealisation', 'sectionPrestations', 'sectionTestimonials', 'sectionBlog')
     .first(),
   { watch: [locale] },
 )
@@ -61,6 +61,12 @@ useSchemaOrg([
       headline-tag="h2"
       title-tag="h3"
       :prestations="home.sectionPrestations"
+    />
+
+    <LazyTestimonialGroup
+      v-if="home.sectionTestimonials"
+      headline-tag="h2"
+      :testimonials="home.sectionTestimonials"
     />
 
     <LazyArticleCardGroup

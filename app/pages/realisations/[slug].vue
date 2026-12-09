@@ -9,7 +9,7 @@ const { data: project } = await useAsyncData(
   async () => {
     const [translated, common] = await Promise.all([
       queryCollection(`project_${locale.value}`)
-        .select('path', 'title', 'seoTitle', 'description', 'createdAt', 'updatedAt', 'about', 'challenge', 'solution', 'result', 'figure')
+        .select('path', 'title', 'seoTitle', 'description', 'createdAt', 'updatedAt', 'about', 'challenge', 'solution', 'result', 'figure', 'testimonial')
         .path(localePath(path))
         .first(),
       queryCollection('project')
@@ -218,6 +218,12 @@ const { data: surround } = await useAsyncData(
               <p>
                 {{ result }}
               </p>
+            </section>
+            <section v-if="project.testimonial" aria-labelledby="testimonial">
+              <h2 id="testimonial" class="label">
+                {{ t('headings.testimonial') }}
+              </h2>
+              <TestimonialQuote :testimonial="project.testimonial" :company="project.title" />
             </section>
             <a v-if="project.website" :href="project.website" class="link">
               {{ t('actions.visit') }}

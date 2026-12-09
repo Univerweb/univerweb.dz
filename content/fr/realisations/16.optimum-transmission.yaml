@@ -29,3 +29,15 @@ result:
   'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
   la mise en ligne.'
 figure: '95'
+testimonial:
+  quote:
+    'Depuis 2016, Univerweb fait preuve d’un professionnalisme exemplaire. Ses
+    conseils, clairs et ciblés dès le début, ont abouti à notre site web, de la
+    conception à l’hébergement, jusqu’au nom de domaine. Les retombées se sont
+    vite fait sentir : plus d’appels, toujours plus de visites, et notre site
+    figure parmi les trois premiers résultats des moteurs de recherche dans
+    notre domaine. Nous songeons maintenant à un site dynamique avec une
+    plateforme de vente, et comptons bien poursuivre cette collaboration
+    longtemps.'
+  name: Roussafi Sayah
+  role: Gérant
