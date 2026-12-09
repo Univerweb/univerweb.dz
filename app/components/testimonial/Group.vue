@@ -14,7 +14,7 @@ const { data: items } = await useAsyncData(
   () => `testimonials-${locale.value}`,
   async () => {
     const projects = await queryCollection(`project_${locale.value}`)
-      .select('path', 'stem', 'title', 'testimonial')
+      .select('path', 'title', 'testimonial')
       .where('testimonial', 'IS NOT NULL')
       .all()
 
