@@ -4,7 +4,7 @@
 .testimonial {
   display: grid;
   grid-template-rows: auto 1fr auto;
-  gap: var(--spacing-48);
+  gap: var(--spacing-16);
   margin: 0;
 
   .quote {
@@ -46,8 +46,8 @@
   position: relative;
   display: grid;
   grid-template-rows: 1fr auto;
-  gap: var(--spacing-48);
-  padding: var(--spacing-48);
+  gap: var(--spacing-32);
+  padding: var(--spacing-32);
   background-color: var(--surface-color);
   border-radius: var(--radius-32);
 
