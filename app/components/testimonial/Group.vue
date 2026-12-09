@@ -1,6 +1,7 @@
 <script setup lang="ts">
 const props = defineProps<{
   limit?: number
+  order?: 'asc' | 'desc'
   headlineTag?: string
   testimonials: {
     headline: string
@@ -20,7 +21,10 @@ const { data: items } = await useAsyncData(
 
     return projects
       .flatMap(({ path, title, testimonial }) => testimonial ? [{ path, title, testimonial }] : [])
-      .sort((a, b) => new Date(b.testimonial.receivedAt).getTime() - new Date(a.testimonial.receivedAt).getTime())
+      .sort((a, b) => {
+        const gap = new Date(a.testimonial.receivedAt).getTime() - new Date(b.testimonial.receivedAt).getTime()
+        return props.order === 'asc' ? gap : -gap
+      })
       .slice(0, props.limit)
   },
   { watch: [locale] },
