@@ -4,13 +4,17 @@
 .testimonial {
   display: grid;
   grid-template-rows: auto 1fr auto;
-  gap: var(--spacing-16);
   margin: 0;
 
   .quote {
     @include transition(color);
 
     color: var(--accent-color);
+    margin-block-end: var(--spacing-32);
+
+    @media (min-width: $bp-xl) {
+      margin-block-end: var(--spacing-48);
+    }
 
     :root[dir='rtl'] & {
       scale: -1 1;
@@ -33,10 +37,11 @@
     display: grid;
     gap: var(--spacing-4);
     color: var(--text-color-muted);
-  }
+    margin-block-start: var(--spacing-16);
 
-  cite {
-    font-style: normal;
+    @media (min-width: $bp-xl) {
+      margin-block-start: var(--spacing-24);
+    }
   }
 }
 
@@ -50,6 +55,11 @@
   padding: var(--spacing-32);
   background-color: var(--surface-color);
   border-radius: var(--radius-32);
+
+  @media (min-width: $bp-xl) {
+    gap: var(--spacing-48);
+    padding: var(--spacing-48);
+  }
 
   &:has(a:focus-visible) {
     @include focus-ring;
