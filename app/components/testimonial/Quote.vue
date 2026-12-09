@@ -22,9 +22,9 @@ const { t } = useI18n()
       </p>
     </blockquote>
     <figcaption>
-      <cite>
+      <span class="name">
         {{ testimonial.name }}
-      </cite>
+      </span>
       <span>
         {{ t('testimonial.byline', { role: testimonial.role, company }) }}
       </span>

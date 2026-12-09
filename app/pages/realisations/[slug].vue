@@ -219,12 +219,6 @@ const { data: surround } = await useAsyncData(
                 {{ result }}
               </p>
             </section>
-            <section v-if="project.testimonial" aria-labelledby="testimonial">
-              <h2 id="testimonial" class="label">
-                {{ t('headings.testimonial') }}
-              </h2>
-              <TestimonialQuote :testimonial="project.testimonial" :company="project.title" />
-            </section>
             <a v-if="project.website" :href="project.website" class="link">
               {{ t('actions.visit') }}
             </a>
@@ -256,6 +250,13 @@ const { data: surround } = await useAsyncData(
           :img-attrs="null"
         />
       </div>
+
+      <section v-if="project.testimonial" class="container container-narrow" aria-labelledby="testimonial">
+        <h2 id="testimonial" class="visually-hidden">
+          {{ t('headings.testimonial') }}
+        </h2>
+        <TestimonialQuote :testimonial="project.testimonial" :company="project.title" />
+      </section>
     </article>
 
     <aside v-if="related && related.length" class="container" aria-labelledby="related">
