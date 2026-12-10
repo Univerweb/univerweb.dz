@@ -203,7 +203,7 @@ const leave = (el: Element) => {
           {{ t('headings.otherTurnkey') }}
         </h2>
       </div>
-      <div class="card-group">
+      <div class="card-group card-group-3">
         <PrestationCard v-for="card in related" :key="card.path" title-tag="h3" :card />
       </div>
     </aside>

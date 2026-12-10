@@ -27,3 +27,18 @@ result:
   'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
   la mise en ligne.'
 figure: '97'
+testimonial:
+  receivedAt: 2026-12-07
+  quote:
+    'Une société très professionnelle, qui répond presque instantanément à nos
+    demandes. Le site est moderne, aéré et conforme aux normes en vigueur ; son
+    référencement n’a cessé de progresser face à mes concurrents. Mes clients le
+    trouvent très abouti, et nous recevons souvent des demandes par le site.
+    Quant à la messagerie, elle fonctionne parfaitement : un ou deux arrêts au
+    plus en une décennie.'
+  excerpt:
+    'Le site est moderne, aéré et conforme aux normes en vigueur ; son
+    référencement n’a cessé de progresser face à mes concurrents. Mes clients le
+    trouvent très abouti, et nous recevons souvent des demandes par le site.'
+  name: Réda Radi
+  role: Gérant / Ingénieur Senior

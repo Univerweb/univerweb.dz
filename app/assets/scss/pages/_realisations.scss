@@ -16,6 +16,14 @@
     }
   }
 
+  article .columns-split > :first-child {
+    padding-block-start: calc(var(--spacing-responsive) * 3);
+
+    @media (min-width: $bp-lg) {
+      padding-block-start: 0;
+    }
+  }
+
   .story {
     .client-logo {
       @include transition(color);
@@ -77,6 +85,14 @@
         100svh - var(--header-height) - var(--spacing-responsive) * 2
       );
       aspect-ratio: auto;
+    }
+  }
+
+  .testimonial blockquote {
+    @include typo($letter-spacing: var(--letter-spacing-snug));
+
+    @media (min-width: $bp-md) {
+      @include typo(var(--font-size-24));
     }
   }
 

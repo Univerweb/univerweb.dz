@@ -28,16 +28,25 @@ const Hero = Teaser.extend({
   link: Link,
 })
 
+const Page = z.object({
+  headline: z.string(),
+  lead: z.string(),
+})
+
 const Home = z.object({
   hero: Hero,
   sectionRealisation: Teaser,
   sectionPrestations: Teaser,
+  sectionTestimonials: Page.optional(),
   sectionBlog: Teaser,
 })
 
-const Page = z.object({
-  headline: z.string(),
-  lead: z.string(),
+const Testimonial = z.object({
+  receivedAt: z.date(),
+  quote: z.string(),
+  excerpt: z.string().optional(),
+  name: z.string(),
+  role: z.string(),
 })
 
 const Project = Date.extend({
@@ -47,6 +56,7 @@ const Project = Date.extend({
   solution: z.array(z.string()).optional(),
   result: z.string().optional(),
   figure: z.string().optional(),
+  testimonial: Testimonial.optional(),
 })
 
 const Service = Date.extend({
