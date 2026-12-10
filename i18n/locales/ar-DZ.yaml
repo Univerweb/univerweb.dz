@@ -19,6 +19,7 @@ navigation:
 ariaLabels:
   langSwitch: Choisir le français
   scrollToProjects: الانتقال إلى قسم المشاريع
+  viewProject: عرض مشروع {client}
   theme:
     light: تفعيل الوضع الفاتح
     dark: تفعيل الوضع الداكن
@@ -44,6 +45,7 @@ actions:
     headline: هل لديكم مشروع؟
     text: لنتحدث عنه
   visit: زيارة الموقع
+  viewProject: عرض المشروع
   copy: نسخ!
   directions: الحصول على الاتجاهات
 
@@ -57,6 +59,7 @@ headings:
   challenge: طلب العميل
   solution: الحل
   result: النتيجة
+  testimonial: كلمة العميل
   otherTurnkey: خدماتنا الأخرى
   mapLocation: أين تجدوننا
   otherContact: طرق أخرى للتواصل معنا
@@ -129,6 +132,9 @@ blog:
   createdAt: نُشر في
   updatedAt: آخر تحديث في
   author: بقلم
+
+testimonial:
+  byline: '{role}، {company}'
 
 realisation:
   offline: كان الموقع متاحًا على الإنترنت من {from} إلى {to}

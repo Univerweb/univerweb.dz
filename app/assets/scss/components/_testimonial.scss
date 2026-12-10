@@ -1,0 +1,81 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.testimonial {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  margin: 0;
+
+  .quote {
+    @include transition(color);
+
+    color: var(--accent-color);
+    margin-block-end: var(--spacing-32);
+
+    @media (min-width: $bp-xl) {
+      margin-block-end: var(--spacing-48);
+    }
+
+    :root[dir='rtl'] & {
+      scale: -1 1;
+    }
+  }
+
+  blockquote {
+    @include typo(var(--font-size-20), $line-height: var(--line-height-lead));
+    @include transition(color);
+
+    align-self: start;
+    margin: 0;
+    color: var(--text-color-heading);
+  }
+
+  figcaption {
+    @include typo(var(--font-size-14), $line-height: var(--line-height-snug));
+    @include transition(color);
+
+    display: grid;
+    gap: var(--spacing-4);
+    color: var(--text-color-muted);
+    margin-block-start: var(--spacing-16);
+
+    @media (min-width: $bp-xl) {
+      margin-block-start: var(--spacing-24);
+    }
+  }
+}
+
+.card-testimonial {
+  @include transition(background-color);
+
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: var(--spacing-32);
+  padding: var(--spacing-32);
+  background-color: var(--surface-color);
+  border-radius: var(--radius-32);
+
+  @media (min-width: $bp-xl) {
+    gap: var(--spacing-48);
+    padding: var(--spacing-48);
+  }
+
+  &:has(a:focus-visible) {
+    @include focus-ring;
+  }
+
+  .btn {
+    justify-self: end;
+
+    &::before {
+      position: absolute;
+      inset: 0;
+      content: '';
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
+  }
+}

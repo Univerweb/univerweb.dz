@@ -42,7 +42,7 @@ useSchemaOrg([
 
 <template>
   <main v-if="prestations">
-    <PrestationCardGroup :prestations />
+    <PrestationCardGroup :columns="3" :prestations />
     <LazyAppRequest />
   </main>
 </template>

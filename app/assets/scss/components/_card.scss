@@ -3,16 +3,27 @@
 
 .card-group {
   display: grid;
-  grid-template-columns: repeat(
-    auto-fill,
-    minmax(max(16rem, (100% - var(--spacing-16)) / 2), 1fr)
-  );
   gap: var(--spacing-16);
+
+  @media (min-width: $bp-md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 
   &-wide {
     @media (min-width: $bp-xxl) {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
       margin-inline: calc(50% - var(--container-width-wide) / 2);
+    }
+  }
+
+  &-3 {
+    @media (min-width: $bp-xl) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  &-4 {
+    @media (min-width: $bp-xxl) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
 }
@@ -74,7 +85,7 @@
   }
 
   .h3 {
-    margin-top: var(--spacing-24);
+    margin-top: var(--spacing-32);
   }
 
   p {

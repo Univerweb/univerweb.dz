@@ -32,6 +32,12 @@ sectionPrestations:
     'Pas de graphiste d’un côté, de développeur de l’autre et d’hébergeur
     ailleurs : nous assurons tout, et tout s’accorde.'
 
+sectionTestimonials:
+  headline: Ce que nos clients en disent.
+  lead:
+    'Des entreprises nous confient leur site depuis des années. Elles racontent,
+    avec leurs mots, ce que notre collaboration leur a apporté.'
+
 sectionBlog:
   headline: Le web, expliqué simplement.
   lead:

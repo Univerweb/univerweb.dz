@@ -19,6 +19,7 @@ navigation:
 ariaLabels:
   langSwitch: Switch to English
   scrollToProjects: Aller à la section des projets
+  viewProject: Voir la réalisation {client}
   theme:
     light: Passer au mode clair
     dark: Passer au mode sombre
@@ -44,6 +45,7 @@ actions:
     headline: Un projet en tête ?
     text: Parlons-en
   visit: Visiter le site web
+  viewProject: Voir la réalisation
   copy: Copié !
   directions: Obtenir l’itinéraire
 
@@ -57,6 +59,7 @@ headings:
   challenge: La demande du client
   solution: La solution
   result: Le résultat
+  testimonial: Le mot du client
   otherTurnkey: Nos autres prestations
   mapLocation: Où nous trouver
   otherContact: Autres moyens pour nous contacter
@@ -133,6 +136,9 @@ blog:
   createdAt: Publié le
   updatedAt: Modifié le
   author: Par
+
+testimonial:
+  byline: '{role}, {company}'
 
 realisation:
   offline: Site en ligne de {from} à {to}

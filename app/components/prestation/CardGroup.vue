@@ -2,6 +2,7 @@
 defineProps<{
   headlineTag?: string
   titleTag?: string
+  columns?: 3 | 4
   prestations: {
     headline: string
     lead: string
@@ -31,7 +32,7 @@ const { data: services } = await useAsyncData(
       </p>
     </div>
 
-    <div class="card-group card-group-wide">
+    <div :class="['card-group', 'card-group-wide', `card-group-${columns || 4}`]">
       <PrestationCard v-for="card in services" :key="card.path" :title-tag="titleTag || 'h2'" :card />
     </div>
   </section>
