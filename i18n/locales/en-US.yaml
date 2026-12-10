@@ -19,6 +19,7 @@ navigation:
 ariaLabels:
   langSwitch: اختر اللغة العربية
   scrollToProjects: Go to the projects section
+  viewProject: View the {client} project
   theme:
     light: Switch to light mode
     dark: Switch to dark mode
@@ -44,6 +45,7 @@ actions:
     headline: Have a Project in Mind?
     text: Let’s Talk
   visit: Visit Website
+  viewProject: View Project
   copy: Copied!
   directions: Get Directions
 
@@ -57,6 +59,7 @@ headings:
   challenge: The Client’s Request
   solution: The Solution
   result: The Result
+  testimonial: In the Client’s Words
   otherTurnkey: Our Other Services
   mapLocation: Where to Find Us
   otherContact: Other Ways to Contact Us
@@ -132,6 +135,9 @@ blog:
   createdAt: Published on
   updatedAt: Updated on
   author: By
+
+testimonial:
+  byline: '{role}, {company}'
 
 realisation:
   offline: Website online from {from} to {to}
