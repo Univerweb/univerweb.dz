@@ -30,13 +30,13 @@ useSchemaOrg([
     '@type': 'CollectionPage',
     'mainEntity': { '@id': `${baseUrl(path)}#itemlist` },
   }),
-  defineItemList({
+  defineItemList(computed(() => ({
     '@id': `${baseUrl(path)}#itemlist`,
-    'itemListElement': () => (items.value ?? []).map(item => ({
+    'itemListElement': (items.value ?? []).map(item => ({
       name: item.title,
       url: baseUrl(item.path),
     })),
-  }),
+  }))),
 ])
 </script>
 

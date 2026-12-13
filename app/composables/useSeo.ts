@@ -110,30 +110,32 @@ export function useSeo(options: Options) {
     ],
   })
 
+  const breadcrumbItems = () => {
+    const home = { name: ogSiteName.value, item: localeBaseUrl.value }
+
+    if (pageName === 'home') {
+      return [home]
+    }
+
+    if (pageName === 'legal') {
+      return [home, { name: title(), item: ogUrl }]
+    }
+
+    return [
+      home,
+      { name: t(`navigation.menu.${pageName}`), item: baseUrl(localePath(pageName)) },
+      ...(pageSlug ? [{ name: breadcrumbTitle(), item: ogUrl }] : []),
+    ]
+  }
+
   useSchemaOrg([
     defineWebPage({
       primaryImageOfPage: ogImage,
     }),
 
-    defineBreadcrumb({
-      itemListElement: computed(() => {
-        const home = { name: ogSiteName.value, item: localeBaseUrl.value }
-
-        if (pageName === 'home') {
-          return [home]
-        }
-
-        if (pageName === 'legal') {
-          return [home, { name: title(), item: ogUrl }]
-        }
-
-        return [
-          home,
-          { name: t(`navigation.menu.${pageName}`), item: baseUrl(localePath(pageName)) },
-          ...(pageSlug ? [{ name: breadcrumbTitle(), item: ogUrl }] : []),
-        ]
-      }),
-    }),
+    defineBreadcrumb(computed(() => ({
+      itemListElement: breadcrumbItems(),
+    }))),
   ])
 
   return { ogImage }

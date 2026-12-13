@@ -60,7 +60,7 @@ useSchemaOrg([
     'image': ogImage,
     'url': () => project.value!.website,
     'genre': () => t(`category.${project.value!.category}`),
-    'keywords': () => project.value!.tags.map(tag => t(`services.${tag}.name`)),
+    'keywords': () => project.value!.tags?.map(tag => t(`services.${tag}.name`)),
     'datePublished': () => schemaDate(project.value!.createdAt),
     'dateModified': () => schemaDate(project.value!.updatedAt),
     'creator': { '@id': baseUrl('/#identity') },

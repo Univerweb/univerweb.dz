@@ -14,15 +14,15 @@ const { data: contact } = useAsyncData(
 )
 
 useSchemaOrg([
-  defineOrganization({
-    name: () => t('site.name'),
+  defineOrganization(computed(() => ({
+    name: t('site.name'),
     url: baseUrl('/'),
     logo: baseUrl('/favicon.svg'),
-    image: () => baseUrl(`/images/univerweb${locale.value === 'ar' ? '-ar' : ''}.png`),
+    image: baseUrl(`/images/univerweb${locale.value === 'ar' ? '-ar' : ''}.png`),
     email: config.public.baseEmail,
     telephone: config.public.baseMobile,
-    sameAs: () => contact.value?.platforms?.map(p => p.url) ?? [],
-    address: () => contact.value?.address
+    sameAs: contact.value?.platforms?.map(p => p.url) ?? [],
+    address: contact.value?.address
       ? {
           streetAddress: contact.value.address.streetAddress,
           postalCode: contact.value.address.postalCode,
@@ -32,14 +32,14 @@ useSchemaOrg([
         }
       : undefined,
     founder: {
-      '@type': 'Person',
+      '@type': 'Person' as const,
       '@id': baseUrl('/#founder'),
       'name': founder.name,
       'alternateName': founder.alternateName,
-      'jobTitle': () => t('site.founderJobTitle'),
+      'jobTitle': t('site.founderJobTitle'),
       'sameAs': founder.sameAs,
     },
-  }),
+  }))),
 ])
 
 const fonts = computed(() => locale.value === 'ar' ? ['AlexandriaArabic', 'AlexandriaLatin'] : ['Outfit'])

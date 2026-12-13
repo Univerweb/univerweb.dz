@@ -41,21 +41,21 @@ const author = article.value.author
 const authorIsFounder = !!author && founder.sameAs.includes(author.url)
 
 useSchemaOrg([
-  defineArticle({
-    '@type': 'BlogPosting',
-    'headline': () => article.value!.title,
-    'description': () => article.value!.description,
-    'datePublished': () => schemaDate(article.value!.createdAt),
-    'dateModified': () => schemaDate(article.value!.updatedAt),
-    'keywords': () => article.value!.tags,
-    'articleSection': () => t('navigation.menu.blog'),
+  defineArticle(computed(() => ({
+    '@type': 'BlogPosting' as const,
+    'headline': article.value!.title,
+    'description': article.value!.description,
+    'datePublished': schemaDate(article.value!.createdAt),
+    'dateModified': schemaDate(article.value!.updatedAt),
+    'keywords': article.value!.tags,
+    'articleSection': [t('navigation.menu.blog')],
     'author': authorIsFounder
       ? { '@id': baseUrl('/#founder') }
       : author
-        ? { '@type': 'Person', 'name': author.name, 'url': author.url }
+        ? { '@type': 'Person' as const, 'name': author.name, 'url': author.url }
         : { '@id': baseUrl('/#identity') },
     'publisher': { '@id': baseUrl('/#identity') },
-  }),
+  }))),
 ])
 </script>
 
