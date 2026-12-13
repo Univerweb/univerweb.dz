@@ -20,8 +20,8 @@ useSeo({
 const { data: items } = await useAsyncData(
   () => `realisations-items-${locale.value}`,
   () => queryCollection(`project_${locale.value}`)
-    .select('path', 'title')
     .order('stem', 'DESC')
+    .select('path', 'title')
     .all(),
   { watch: [locale] },
 )
@@ -31,13 +31,13 @@ useSchemaOrg([
     '@type': 'CollectionPage',
     'mainEntity': { '@id': `${baseUrl(path)}#itemlist` },
   }),
-  defineItemList({
+  defineItemList(computed(() => ({
     '@id': `${baseUrl(path)}#itemlist`,
-    'itemListElement': () => (items.value ?? []).map(item => ({
+    'itemListElement': (items.value ?? []).map(item => ({
       name: item.title,
       url: baseUrl(item.path),
     })),
-  }),
+  }))),
 ])
 </script>
 
