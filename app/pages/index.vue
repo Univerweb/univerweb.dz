@@ -61,6 +61,7 @@ useSchemaOrg([
     <LazyPrestationCardGroup
       headline-tag="h2"
       title-tag="h3"
+      wide
       :prestations="home.sectionPrestations"
     />
 
