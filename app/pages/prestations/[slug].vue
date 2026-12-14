@@ -61,53 +61,17 @@ useSchemaOrg([
     acceptedAnswer: faq.answer,
   })),
 ])
-
-const activeIndex = ref<number | null>(null)
-
-const toggle = (index: number) => {
-  activeIndex.value = activeIndex.value === index ? null : index
-}
-
-const beforeEnter = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  elHTMLElement.style.height = '0'
-  elHTMLElement.style.overflow = 'hidden'
-}
-
-const enter = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  elHTMLElement.style.height = elHTMLElement.scrollHeight + 'px'
-}
-
-const afterEnter = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  elHTMLElement.style.height = 'auto'
-  elHTMLElement.style.overflow = 'visible'
-}
-
-const beforeLeave = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  elHTMLElement.style.height = elHTMLElement.scrollHeight + 'px'
-}
-
-const leave = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  nextTick(() => {
-    elHTMLElement.style.height = '0'
-    elHTMLElement.style.overflow = 'hidden'
-  })
-}
 </script>
 
 <template>
   <main v-if="service" class="prestations">
     <article aria-labelledby="service-title">
-      <header class="container columns-1">
-        <AppBack path="prestations" :label="t('navigation.menu.prestations')" />
-        <h1 id="service-title">
-          {{ service.title }}
-        </h1>
-      </header>
+      <PageHeader
+        id="service-title"
+        :title="service.title"
+        back-path="prestations"
+        :back-label="t('navigation.menu.prestations')"
+      />
 
       <AppPicture
         :picture="service"
@@ -149,11 +113,7 @@ const leave = (el: Element) => {
       </section>
 
       <section class="container" aria-labelledby="process">
-        <div class="columns-1">
-          <h2 id="process">
-            {{ service.process.title }}
-          </h2>
-        </div>
+        <SectionHeader id="process" :headline="service.process.title" />
         <ol class="columns-4">
           <li v-for="process in service.process.steps" :key="process.title" class="big-count">
             <h3>{{ process.title }}</h3>
@@ -162,47 +122,11 @@ const leave = (el: Element) => {
         </ol>
       </section>
 
-      <section class="container faq" aria-labelledby="faq">
-        <div class="columns-1">
-          <h2 id="faq">
-            {{ service.faq.title }}
-          </h2>
-        </div>
-        <div v-for="(faq, index) in service.faq.questions" :key="index" class="question">
-          <h3>
-            <button :id="`faq-header-${index + 1}`" :aria-expanded="activeIndex === index" :aria-controls="`faq-panel-${index + 1}`" @click="toggle(index)">
-              <span>
-                {{ faq.question }}
-              </span>
-              <span class="icon" aria-hidden="true">
-                <span :class="{ expanded: activeIndex === index }" />
-                <span />
-              </span>
-            </button>
-          </h3>
-          <Transition @before-enter="beforeEnter" @enter="enter" @after-enter="afterEnter" @before-leave="beforeLeave" @leave="leave">
-            <div
-              v-show="activeIndex === index"
-              :id="`faq-panel-${index + 1}`"
-              :aria-labelledby="`faq-header-${index + 1}`"
-              :aria-hidden="activeIndex !== index"
-              class="columns-1"
-            >
-              <p>
-                {{ faq.answer }}
-              </p>
-            </div>
-          </Transition>
-        </div>
-      </section>
+      <PrestationFaq :faq="service.faq" />
     </article>
 
     <aside class="container" aria-labelledby="other">
-      <div class="columns-1">
-        <h2 id="other">
-          {{ t('headings.otherTurnkey') }}
-        </h2>
-      </div>
+      <SectionHeader id="other" :headline="t('headings.otherTurnkey')" />
       <div class="card-group card-group-3">
         <PrestationCard v-for="card in related" :key="card.path" title-tag="h3" :card />
       </div>

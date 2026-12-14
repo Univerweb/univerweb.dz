@@ -5,6 +5,10 @@ import { join } from 'node:path'
 
 const ipxPrefix = /^\/_ipx\/([^/]+)/
 
+export const ipxOptions = {
+  maxOutputDimension: 16383,
+}
+
 function ipxVersions(): string {
   const lockfile = readFileSync(join(process.cwd(), 'pnpm-lock.yaml'), 'utf8')
   return [...new Set(lockfile.match(/^ {2}(?:ipx|sharp)@[^:(\s]+/gm))].map(v => v.trim()).sort().join('_')
@@ -26,7 +30,7 @@ export async function ipxCachePath(route: string): Promise<string | undefined> {
   const file = await readFile(join(process.cwd(), 'public', source)).catch(() => undefined)
   if (!file) return
 
-  return join(ipxCacheDir, createHash('sha256').update(decodeURI(route)).update(file).digest('hex'))
+  return join(ipxCacheDir, createHash('sha256').update(JSON.stringify(ipxOptions)).update(decodeURI(route)).update(file).digest('hex'))
 }
 
 export function ipxContentType(route: string): string {

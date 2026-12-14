@@ -1,4 +1,4 @@
-export default function useTooltip() {
+export function useTooltip() {
   const { locale } = useI18n()
 
   const langMap: Record<string, ['fr' | 'en' | 'ar', string]> = {

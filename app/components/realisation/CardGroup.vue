@@ -14,11 +14,10 @@ const props = defineProps<{
   }
 }>()
 
-const { path } = useRoute()
 const { locale } = useI18n()
 
 const { data: projects } = await useAsyncData(
-  `projects-${path}`,
+  () => `projects-${locale.value}-${props.limit || 'all'}`,
   async () => {
     const [translated, common] = await Promise.all([
       queryCollection(`project_${locale.value}`)
@@ -31,19 +30,7 @@ const { data: projects } = await useAsyncData(
         .all(),
     ])
 
-    const commonMap = new Map(common.map(item => [item.path.split('/').pop(), item]))
-
-    const filteredTranslated = translated.filter((translatedData) => {
-      const slug = translatedData.path.split('/').pop()
-      return commonMap.has(slug)
-    })
-
-    return filteredTranslated.map((translatedData) => {
-      const slug = translatedData.path.split('/').pop()
-      const commonData = commonMap.get(slug)!
-
-      return { translated: translatedData, common: commonData }
-    })
+    return mergeProjects(translated, common)
   },
   { watch: [locale] },
 )
@@ -51,14 +38,13 @@ const { data: projects } = await useAsyncData(
 
 <template>
   <section id="realisations" class="container" aria-labelledby="realisations-title">
-    <div class="columns-1">
-      <component :is="headlineTag || 'h1'" id="realisations-title" class="h1">
-        {{ realisations.headline }}
-      </component>
-      <p class="lead">
-        {{ realisations.lead }}
-      </p>
-    </div>
+    <SectionHeader
+      id="realisations-title"
+      :tag="headlineTag || 'h1'"
+      :headline="realisations.headline"
+      :lead="realisations.lead"
+      large
+    />
 
     <div class="card-group">
       <RealisationCard

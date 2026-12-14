@@ -41,38 +41,40 @@ const author = article.value.author
 const authorIsFounder = !!author && founder.sameAs.includes(author.url)
 
 useSchemaOrg([
-  defineArticle({
-    '@type': 'BlogPosting',
-    'headline': () => article.value!.title,
-    'description': () => article.value!.description,
-    'datePublished': () => schemaDate(article.value!.createdAt),
-    'dateModified': () => schemaDate(article.value!.updatedAt),
-    'keywords': () => article.value!.tags,
-    'articleSection': () => t('navigation.menu.blog'),
+  defineArticle(computed(() => ({
+    '@type': 'BlogPosting' as const,
+    'headline': article.value!.title,
+    'description': article.value!.description,
+    'datePublished': schemaDate(article.value!.createdAt),
+    'dateModified': schemaDate(article.value!.updatedAt),
+    'keywords': article.value!.tags,
+    'articleSection': [t('navigation.menu.blog')],
     'author': authorIsFounder
       ? { '@id': baseUrl('/#founder') }
       : author
-        ? { '@type': 'Person', 'name': author.name, 'url': author.url }
+        ? { '@type': 'Person' as const, 'name': author.name, 'url': author.url }
         : { '@id': baseUrl('/#identity') },
     'publisher': { '@id': baseUrl('/#identity') },
-  }),
+  }))),
 ])
 </script>
 
 <template>
   <main v-if="article" class="blog">
     <article aria-labelledby="article-title">
-      <header class="container columns-1">
-        <AppBack path="blog" :label="t('navigation.menu.blog')" />
-        <ul class="tags">
-          <li v-for="tag in article.tags" :key="tag">
-            {{ tag }}
-          </li>
-        </ul>
-
-        <h1 id="article-title">
-          {{ article.title }}
-        </h1>
+      <PageHeader
+        id="article-title"
+        :title="article.title"
+        back-path="blog"
+        :back-label="t('navigation.menu.blog')"
+      >
+        <template #before>
+          <ul class="tags">
+            <li v-for="tag in article.tags" :key="tag">
+              {{ tag }}
+            </li>
+          </ul>
+        </template>
 
         <dl class="meta">
           <div>
@@ -113,7 +115,7 @@ useSchemaOrg([
             </dd>
           </div>
         </dl>
-      </header>
+      </PageHeader>
 
       <AppPicture
         :picture="article"

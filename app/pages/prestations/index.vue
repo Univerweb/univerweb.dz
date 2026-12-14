@@ -30,19 +30,19 @@ useSchemaOrg([
     '@type': 'CollectionPage',
     'mainEntity': { '@id': `${baseUrl(path)}#itemlist` },
   }),
-  defineItemList({
+  defineItemList(computed(() => ({
     '@id': `${baseUrl(path)}#itemlist`,
-    'itemListElement': () => (items.value ?? []).map(item => ({
+    'itemListElement': (items.value ?? []).map(item => ({
       name: item.title,
       url: baseUrl(item.path),
     })),
-  }),
+  }))),
 ])
 </script>
 
 <template>
   <main v-if="prestations">
-    <PrestationCardGroup :columns="3" :prestations />
+    <PrestationCardGroup :prestations />
     <LazyAppRequest />
   </main>
 </template>

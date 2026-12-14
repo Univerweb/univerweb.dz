@@ -60,7 +60,7 @@ useSchemaOrg([
     'image': ogImage,
     'url': () => project.value!.website,
     'genre': () => t(`category.${project.value!.category}`),
-    'keywords': () => project.value!.tags.map(tag => t(`services.${tag}.name`)),
+    'keywords': () => project.value!.tags?.map(tag => t(`services.${tag}.name`)),
     'datePublished': () => schemaDate(project.value!.createdAt),
     'dateModified': () => schemaDate(project.value!.updatedAt),
     'creator': { '@id': baseUrl('/#identity') },
@@ -89,18 +89,7 @@ const { data: related } = await useAsyncData(
         .all(),
     ])
 
-    const commonMap = new Map(common.map(item => [item.path.split('/').pop(), item]))
-
-    const filteredTranslated = translated.filter((translatedData) => {
-      const slug = translatedData.path.split('/').pop()
-      return commonMap.has(slug)
-    })
-
-    return filteredTranslated.map((translatedData) => {
-      const slug = translatedData.path.split('/').pop()
-      const commonData = commonMap.get(slug)!
-      return { translated: translatedData, common: commonData }
-    })
+    return mergeProjects(translated, common)
   },
   { watch: [locale] },
 )
@@ -115,12 +104,12 @@ const { data: surround } = await useAsyncData(
 <template>
   <main v-if="project" class="realisations">
     <article aria-labelledby="project-title">
-      <header class="container columns-1">
-        <AppBack path="realisations" :label="t('navigation.menu.realisations')" />
-        <h1 id="project-title">
-          {{ project.title }}
-        </h1>
-      </header>
+      <PageHeader
+        id="project-title"
+        :title="project.title"
+        back-path="realisations"
+        :back-label="t('navigation.menu.realisations')"
+      />
 
       <AppPicture
         :picture="project"
@@ -132,39 +121,19 @@ const { data: surround } = await useAsyncData(
       />
 
       <div class="container columns-2">
-        <section aria-labelledby="client">
-          <h2 id="client" class="label">
-            {{ t('headings.client') }}
-          </h2>
-          <p>
-            {{ project.title }}
-          </p>
-        </section>
+        <SectionLabeled id="client" :label="t('headings.client')" :text="project.title" />
 
-        <section aria-labelledby="category">
-          <h2 id="category" class="label">
-            {{ t('headings.category') }}
-          </h2>
-          <p>
-            {{ t(`category.${project.category}`) }}
-          </p>
-        </section>
+        <SectionLabeled id="category" :label="t('headings.category')" :text="t(`category.${project.category}`)" />
 
-        <section aria-labelledby="services">
-          <h2 id="services" class="label">
-            {{ t('headings.services') }}
-          </h2>
+        <SectionLabeled id="services" :label="t('headings.services')">
           <ul class="services">
             <li v-for="tag in project.tags" :key="tag">
               {{ t(`services.${tag}.name`) }}
             </li>
           </ul>
-        </section>
+        </SectionLabeled>
 
-        <section aria-labelledby="technologies">
-          <h2 id="technologies" class="label">
-            {{ t('headings.technologiesUsed') }}
-          </h2>
+        <SectionLabeled id="technologies" :label="t('headings.technologiesUsed')">
           <ul class="technos">
             <template v-for="tag in project.tags" :key="tag">
               <li v-for="icon in (tm(`services.${tag}.icon`) as string[])" :key="rt(icon)">
@@ -172,7 +141,7 @@ const { data: surround } = await useAsyncData(
               </li>
             </template>
           </ul>
-        </section>
+        </SectionLabeled>
       </div>
 
       <div class="container container-flush-top columns-split">
@@ -192,33 +161,16 @@ const { data: surround } = await useAsyncData(
                 {{ project.about }}
               </p>
             </section>
-            <section aria-labelledby="challenge">
-              <h2 id="challenge" class="label">
-                {{ t('headings.challenge') }}
-              </h2>
-              <p>
-                {{ project.challenge }}
-              </p>
-            </section>
-            <section aria-labelledby="solution">
-              <h2 id="solution" class="label">
-                {{ t('headings.solution') }}
-              </h2>
-              <p v-for="paragraph in project.solution" :key="paragraph">
-                {{ paragraph }}
-              </p>
-            </section>
-            <section v-if="project.result" aria-labelledby="result">
-              <h2 id="result" class="label">
-                {{ t('headings.result') }}
-              </h2>
+            <SectionLabeled id="challenge" :label="t('headings.challenge')" :text="project.challenge" />
+            <SectionLabeled id="solution" :label="t('headings.solution')" :text="project.solution" />
+            <SectionLabeled v-if="project.result" id="result" :label="t('headings.result')">
               <p v-if="project.figure" class="big-count">
                 {{ project.figure }}
               </p>
               <p>
                 {{ result }}
               </p>
-            </section>
+            </SectionLabeled>
             <a v-if="project.website" :href="project.website" class="link">
               {{ t('actions.visit') }}
             </a>
@@ -226,20 +178,14 @@ const { data: surround } = await useAsyncData(
               {{ t('realisation.offline', { from: onlineFrom, to: project.offline }) }}
             </p>
           </div>
-          <section v-else class="inner" aria-labelledby="about-company">
-            <h2 id="about-company" class="label">
-              {{ t('headings.about', { client: project.title }) }}
-            </h2>
-            <p>
-              {{ project.about }}
-            </p>
+          <SectionLabeled v-else id="about-company" class="inner" :label="t('headings.about', { client: project.title })" :text="project.about">
             <a v-if="project.website" :href="project.website" class="link">
               {{ t('actions.visit') }}
             </a>
             <p v-else-if="project.offline" class="label offline">
               {{ t('realisation.offline', { from: onlineFrom, to: project.offline }) }}
             </p>
-          </section>
+          </SectionLabeled>
         </div>
         <AppPicture
           :picture="project"
@@ -247,7 +193,6 @@ const { data: surround } = await useAsyncData(
           :alt="t('alt.preview', { client: project.title })"
           sizes="304px xs:354px sm:697px md:921px lg:522px xl:687px"
           class="preview"
-          :img-attrs="null"
         />
       </div>
 
@@ -260,11 +205,7 @@ const { data: surround } = await useAsyncData(
     </article>
 
     <aside v-if="related && related.length" class="container" aria-labelledby="related">
-      <div class="columns-1">
-        <h2 id="related">
-          {{ t('headings.otherSimilar') }}
-        </h2>
-      </div>
+      <SectionHeader id="related" :headline="t('headings.otherSimilar')" />
       <div class="card-group">
         <RealisationCard v-for="card in related" :key="card.translated.path" :card title-tag="h3" />
       </div>

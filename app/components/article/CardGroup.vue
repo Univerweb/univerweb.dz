@@ -14,11 +14,10 @@ const props = defineProps<{
   }
 }>()
 
-const { path } = useRoute()
 const { locale } = useI18n()
 
 const { data: articles } = await useAsyncData(
-  `articles-${path}`,
+  () => `articles-${locale.value}-${props.limit || 'all'}`,
   () => queryCollection(`article_${locale.value}`)
     .select('path', 'stem', 'title', 'description', 'createdAt', 'updatedAt', 'alt', 'tags', 'author')
     .order('stem', 'DESC')
@@ -30,14 +29,13 @@ const { data: articles } = await useAsyncData(
 
 <template>
   <section id="blog" class="container" aria-labelledby="blog-title">
-    <div class="columns-1">
-      <component :is="headlineTag || 'h1'" id="blog-title" class="h1">
-        {{ blog.headline }}
-      </component>
-      <p class="lead">
-        {{ blog.lead }}
-      </p>
-    </div>
+    <SectionHeader
+      id="blog-title"
+      :tag="headlineTag || 'h1'"
+      :headline="blog.headline"
+      :lead="blog.lead"
+      large
+    />
 
     <div class="card-group">
       <ArticleCard

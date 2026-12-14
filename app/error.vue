@@ -40,17 +40,13 @@ const handleError = () => clearError({ redirect: localePath('/') })
 
 <template>
   <NuxtLayout>
-    <main v-if="errorPage" class="container error columns-1">
-      <h1>
-        {{ errorPage.headline }}
-      </h1>
-      <p class="lead">
-        {{ errorPage.lead }}
-      </p>
-      <button class="btn" @click="handleError">
-        {{ errorPage.cta }}
-        <IconNext />
-      </button>
+    <main v-if="errorPage" class="error">
+      <PageHero :headline="errorPage.headline" :lead="errorPage.lead" full>
+        <button class="btn" @click="handleError">
+          {{ errorPage.cta }}
+          <IconNext />
+        </button>
+      </PageHero>
     </main>
   </NuxtLayout>
 </template>

@@ -5,11 +5,14 @@ const switchLocalePath = useSwitchLocalePath()
 const { menuOpen, closeMenu, toggleMenu } = useMenu()
 const mode = useColorMode({ disableTransition: false })
 const { langNext, isLangNext, langTooltip } = useTooltip()
+
+const skipLinks = computed(() => Object.keys(tm('actions.skipLink')))
+const menu = computed(() => Object.keys(tm('navigation.menu')))
 </script>
 
 <template>
   <header id="header">
-    <NuxtLinkLocale v-for="path in Object.keys(tm('actions.skipLink'))" :key="path" :to="`${$route.path}#${path}`" class="btn skip-link">
+    <NuxtLinkLocale v-for="path in skipLinks" :key="path" :to="`${$route.path}#${path}`" class="btn skip-link">
       {{ t(`actions.skipLink.${path}`) }}
     </NuxtLinkLocale>
 
@@ -17,10 +20,10 @@ const { langNext, isLangNext, langTooltip } = useTooltip()
       <AppLogo />
     </NuxtLinkLocale>
 
-    <nav id="main-navigation" class="nav" :style="{ '--item-total': Object.keys(tm('navigation.menu')).length }">
+    <nav id="main-navigation" class="nav" :style="{ '--item-total': menu.length }">
       <ul class="menu">
-        <li v-for="(path, index) in Object.keys(tm('navigation.menu'))" :key="path">
-          <NuxtLinkLocale :to="path" active-class="active" :class="{ active: $route.path.startsWith(localePath(path)) }" :style="{ '--item-number': index }" @click.enter="closeMenu()">
+        <li v-for="(path, index) in menu" :key="path">
+          <NuxtLinkLocale :to="path" active-class="active" :class="{ active: $route.path.startsWith(localePath(path)) }" :style="{ '--item-number': index }" @click="closeMenu()">
             {{ t(`navigation.menu.${path}`) }}
           </NuxtLinkLocale>
         </li>
