@@ -1,0 +1,92 @@
+name: ✅ Vérifications
+
+on:
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Vérifications
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 📦 Récupération du dépôt
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: 🛠️ Configuration de Node.js v26
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - name: 📦 Configuration de pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 12
+
+      - name: 📥 Installation des dépendances
+        run: pnpm install --frozen-lockfile
+
+      - name: 🔢 Version de package.json
+        run: |
+          base=$(git show "origin/${{ github.base_ref }}:package.json" | node -p "JSON.parse(require('fs').readFileSync(0)).version")
+          head=$(node -p "require('./package.json').version")
+          echo "Version de ${{ github.base_ref }} : $base ; version de la PR : $head"
+          node -e "
+            const [a, b] = process.argv.slice(1).map(v => v.split('.').map(Number))
+            const cmp = a[0] - b[0] || a[1] - b[1] || a[2] - b[2]
+            if (cmp < 0) {
+              console.error('❌ La version de la PR est inférieure à celle de main : fusionner main dans la branche.')
+              process.exit(1)
+            }
+          " "$head" "$base"
+
+      - name: 🧹 ESLint
+        run: pnpm lint
+
+      - name: 🎨 Stylelint
+        run: pnpm lint:css
+
+      - name: 📐 Prettier (SCSS)
+        run: pnpm format:check
+
+      - name: 🔎 Types
+        run: pnpm exec nuxi typecheck
+
+      - name: 🔑 Clé du cache des images
+        id: ipx
+        run: |
+          deps=$(ls -d node_modules/.pnpm/{ipx,sharp}@* | sha256sum)
+          images=$(find public/images -type f | sort | xargs sha256sum | sha256sum)
+          echo "deps=${deps:0:16}" >> "$GITHUB_OUTPUT"
+          echo "images=${images:0:16}" >> "$GITHUB_OUTPUT"
+
+      - name: 🗃️ Cache des images optimisées (lecture seule)
+        uses: actions/cache/restore@v6
+        with:
+          path: node_modules/.cache/ipx
+          key: ipx-${{ steps.ipx.outputs.deps }}-${{ steps.ipx.outputs.images }}
+          restore-keys: ipx-${{ steps.ipx.outputs.deps }}-
+
+      - name: 🧱 Génération du site statique
+        run: pnpm run generate
+        env:
+          BASE_URL: https://univerweb.dz
+          BASE_EMAIL: contact@example.com
+          MANAGER_EMAIL: manager@example.com
+          SUPPORT_EMAIL: support@example.com
+          BASE_MOBILE: '+213 000 00 00 00'
+          GMAPS_KEY: ci
+          GMAPS_ID: ci
+
+      - name: ❌ Échec si .output/public est vide
+        run: |
+          if [ -z "$(ls -A .output/public)" ]; then
+            echo "❌ Le dossier .output/public est vide. La génération a échoué."
+            exit 1
+          fi
