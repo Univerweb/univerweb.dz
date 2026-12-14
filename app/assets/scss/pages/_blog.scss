@@ -168,10 +168,11 @@
         width: max-content;
         color: var(--text-color-on-accent);
         background-color: var(--success-color);
-        padding: 0 var(--spacing-8);
+        padding: var(--spacing-4) var(--spacing-8);
         border-radius: var(--radius-pill);
         position: absolute;
         inset-inline-end: 2.125rem;
+        align-self: center;
 
         &-enter-active,
         &-leave-active {
