@@ -30,7 +30,7 @@ jobs:
       - name: 🔑 Clé du cache des images
         id: ipx
         run: |
-          deps=$(ls -d node_modules/.pnpm/{ipx,sharp}@* | sha256sum)
+          deps=$( (ls -d node_modules/.pnpm/{ipx,sharp}@*; cat server/utils/ipxCache.ts) | sha256sum)
           images=$(find public/images -type f | sort | xargs sha256sum | sha256sum)
           echo "deps=${deps:0:16}" >> "$GITHUB_OUTPUT"
           echo "images=${images:0:16}" >> "$GITHUB_OUTPUT"
