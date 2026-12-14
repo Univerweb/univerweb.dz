@@ -8,7 +8,7 @@ const { data: legal } = await useAsyncData(
   () => `legal-${locale.value}-${slug}`,
   () => queryCollection(`legal_${locale.value}`)
     .select('title', 'description', 'createdAt', 'updatedAt', 'body')
-    .path(computed(() => localePath(path)).value)
+    .path(localePath(path))
     .first(),
   { watch: [locale] },
 )
