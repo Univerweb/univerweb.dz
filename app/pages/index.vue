@@ -26,29 +26,23 @@ useSchemaOrg([
 
 <template>
   <main v-if="home">
-    <section class="container hero" aria-labelledby="intro-title">
-      <div class="columns-1">
-        <h1 id="intro-title">
-          {{ home.hero.headline }}
-        </h1>
-        <p class="lead">
-          {{ withYears(home.hero.lead) }}
-        </p>
-        <div class="hero-actions">
-          <NuxtLinkLocale :to="home.hero.cta.path" class="btn">
-            {{ home.hero.cta.label }}
-            <IconNext />
-          </NuxtLinkLocale>
-          <NuxtLinkLocale :to="home.hero.link.path" class="btn btn-outline">
-            {{ home.hero.link.label }}
-            <IconNext />
-          </NuxtLinkLocale>
-        </div>
+    <PageHero :headline="home.hero.headline" :lead="withYears(home.hero.lead)" full>
+      <div class="hero-actions">
+        <NuxtLinkLocale :to="home.hero.cta.path" class="btn">
+          {{ home.hero.cta.label }}
+          <IconNext />
+        </NuxtLinkLocale>
+        <NuxtLinkLocale :to="home.hero.link.path" class="btn btn-outline">
+          {{ home.hero.link.label }}
+          <IconNext />
+        </NuxtLinkLocale>
       </div>
-      <NuxtLinkLocale to="/#realisations" :aria-label="t('ariaLabels.scrollToProjects')" class="btn btn-icon">
-        <IconArrow />
-      </NuxtLinkLocale>
-    </section>
+      <template #after>
+        <NuxtLinkLocale to="/#realisations" :aria-label="t('ariaLabels.scrollToProjects')" class="btn btn-icon">
+          <IconArrow />
+        </NuxtLinkLocale>
+      </template>
+    </PageHero>
 
     <LazyRealisationCardGroup
       headline-tag="h2"
