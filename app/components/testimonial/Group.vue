@@ -33,14 +33,13 @@ const { data: items } = await useAsyncData(
 
 <template>
   <section v-if="items?.length" id="testimonials" class="container testimonials" aria-labelledby="testimonials-title">
-    <div class="columns-1">
-      <component :is="headlineTag || 'h1'" id="testimonials-title" class="h1">
-        {{ testimonials.headline }}
-      </component>
-      <p class="lead">
-        {{ testimonials.lead }}
-      </p>
-    </div>
+    <SectionHeader
+      id="testimonials-title"
+      :tag="headlineTag || 'h1'"
+      :headline="testimonials.headline"
+      :lead="testimonials.lead"
+      large
+    />
 
     <ul class="card-group card-group-wide card-group-3">
       <li v-for="item in items" :key="item.path" class="card-testimonial">
