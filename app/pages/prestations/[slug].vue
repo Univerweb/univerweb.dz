@@ -149,11 +149,7 @@ const leave = (el: Element) => {
       </section>
 
       <section class="container" aria-labelledby="process">
-        <div class="columns-1">
-          <h2 id="process">
-            {{ service.process.title }}
-          </h2>
-        </div>
+        <SectionHeader id="process" :headline="service.process.title" />
         <ol class="columns-4">
           <li v-for="process in service.process.steps" :key="process.title" class="big-count">
             <h3>{{ process.title }}</h3>
@@ -163,11 +159,7 @@ const leave = (el: Element) => {
       </section>
 
       <section class="container faq" aria-labelledby="faq">
-        <div class="columns-1">
-          <h2 id="faq">
-            {{ service.faq.title }}
-          </h2>
-        </div>
+        <SectionHeader id="faq" :headline="service.faq.title" />
         <div v-for="(faq, index) in service.faq.questions" :key="index" class="question">
           <h3>
             <button :id="`faq-header-${index + 1}`" :aria-expanded="activeIndex === index" :aria-controls="`faq-panel-${index + 1}`" @click="toggle(index)">
@@ -198,11 +190,7 @@ const leave = (el: Element) => {
     </article>
 
     <aside class="container" aria-labelledby="other">
-      <div class="columns-1">
-        <h2 id="other">
-          {{ t('headings.otherTurnkey') }}
-        </h2>
-      </div>
+      <SectionHeader id="other" :headline="t('headings.otherTurnkey')" />
       <div class="card-group card-group-3">
         <PrestationCard v-for="card in related" :key="card.path" title-tag="h3" :card />
       </div>

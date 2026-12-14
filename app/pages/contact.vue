@@ -98,11 +98,7 @@ function zoom() {
     </section>
 
     <section class="container request other" aria-labelledby="other-title">
-      <div class="columns-1">
-        <h2 id="other-title">
-          {{ t('headings.otherContact') }}
-        </h2>
-      </div>
+      <SectionHeader id="other-title" :headline="t('headings.otherContact')" />
       <div class="columns-2">
         <div>
           <h3 class="label">

@@ -259,11 +259,7 @@ const { data: surround } = await useAsyncData(
     </article>
 
     <aside v-if="related && related.length" class="container" aria-labelledby="related">
-      <div class="columns-1">
-        <h2 id="related">
-          {{ t('headings.otherSimilar') }}
-        </h2>
-      </div>
+      <SectionHeader id="related" :headline="t('headings.otherSimilar')" />
       <div class="card-group">
         <RealisationCard v-for="card in related" :key="card.translated.path" :card title-tag="h3" />
       </div>
