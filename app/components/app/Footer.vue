@@ -24,7 +24,7 @@ const { data: contact } = await useAsyncData(
         {{ contact.address.streetAddress }}<br>
         <span dir="ltr">{{ contact.address.postalCode }}</span> {{ contact.address.addressLocality }}<br>
         <a
-          href="https://www.google.com/maps/dir/?api=1&destination=36.720937,3.047607"
+          :href="officeDirectionsUrl"
           target="_blank"
           rel="noopener noreferrer"
           :aria-label="t('ariaLabels.directions')"
