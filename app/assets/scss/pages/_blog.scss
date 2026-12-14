@@ -172,6 +172,7 @@
         border-radius: var(--radius-pill);
         position: absolute;
         inset-inline-end: 2.125rem;
+        align-self: center;
 
         &-enter-active,
         &-leave-active {
