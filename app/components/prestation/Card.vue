@@ -9,7 +9,7 @@ defineProps<{
 
 <template>
   <div class="card-prestation">
-    <component :is="card.icon" fill="var(--accent-color)" />
+    <component :is="card.icon" class="icon-accent" />
 
     <component :is="titleTag" class="h3">
       {{ card.title }}

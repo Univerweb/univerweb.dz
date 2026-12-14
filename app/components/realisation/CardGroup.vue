@@ -14,11 +14,10 @@ const props = defineProps<{
   }
 }>()
 
-const { path } = useRoute()
 const { locale } = useI18n()
 
 const { data: projects } = await useAsyncData(
-  `projects-${path}`,
+  () => `projects-${locale.value}-${props.limit || 'all'}`,
   async () => {
     const [translated, common] = await Promise.all([
       queryCollection(`project_${locale.value}`)

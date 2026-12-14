@@ -13,8 +13,7 @@ defineProps<{
     :height="height || 24"
     :viewBox="`0 0 ${width || 24} ${height || 24}`"
     :fill="fill || 'currentColor'"
-    role="img"
-    :aria-hidden="true"
+    aria-hidden="true"
   >
     <slot />
   </svg>

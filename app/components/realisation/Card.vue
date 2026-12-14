@@ -20,7 +20,7 @@ const titleId = useId()
     class="card"
     :aria-labelledby="titleId"
   >
-    <AppPicture :picture="card.translated" alt="" :priority />
+    <AppPicture :picture="card.translated" :priority />
 
     <div class="inner">
       <span class="label">

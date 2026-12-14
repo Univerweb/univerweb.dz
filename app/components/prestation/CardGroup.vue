@@ -9,11 +9,10 @@ defineProps<{
   }
 }>()
 
-const { path } = useRoute()
 const { locale } = useI18n()
 
 const { data: services } = await useAsyncData(
-  `services-${path}`,
+  () => `services-${locale.value}`,
   () => queryCollection(`service_${locale.value}`)
     .select('icon', 'title', 'description', 'cta', 'path')
     .all(),
