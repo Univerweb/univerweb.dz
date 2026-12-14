@@ -66,12 +66,12 @@ useSchemaOrg([
 <template>
   <main v-if="service" class="prestations">
     <article aria-labelledby="service-title">
-      <header class="container columns-1">
-        <AppBack path="prestations" :label="t('navigation.menu.prestations')" />
-        <h1 id="service-title">
-          {{ service.title }}
-        </h1>
-      </header>
+      <PageHeader
+        id="service-title"
+        :title="service.title"
+        back-path="prestations"
+        :back-label="t('navigation.menu.prestations')"
+      />
 
       <AppPicture
         :picture="service"

@@ -27,14 +27,7 @@ useSchemaOrg([
 
 <template>
   <main v-if="agence">
-    <section class="container columns-1" aria-labelledby="intro-title">
-      <h1 id="intro-title">
-        {{ agence.headline }}
-      </h1>
-      <p class="lead">
-        {{ agence.lead }}
-      </p>
-    </section>
+    <PageHero :headline="agence.headline" :lead="agence.lead" />
 
     <section class="container" aria-labelledby="method-title">
       <SectionHeader id="method-title" :headline="agence.method.headline" />
