@@ -34,7 +34,7 @@ const { data: contact } = await useAsyncData(
       </address>
 
       <p>
-        <a :href="`tel:${config.public.baseMobile.replace(/\s/g, '')}`" :aria-label="t('ariaLabels.mobile')" class="mobile">
+        <a :href="`tel:${config.public.baseMobile.replace(/\s/g, '')}`" :aria-label="`${t('ariaLabels.mobile')} ${config.public.baseMobile}`" class="mobile">
           <IconMobile />
           <span dir="ltr">{{ config.public.baseMobile }}</span>
         </a>
@@ -46,7 +46,7 @@ const { data: contact } = await useAsyncData(
         {{ contact.footer.lead }}
       </p>
 
-      <a :href="`mailto:${config.public.baseEmail}`" :aria-label="t('ariaLabels.email')" class="link outfit" dir="ltr">
+      <a :href="`mailto:${config.public.baseEmail}`" :aria-label="`${t('ariaLabels.email')} ${config.public.baseEmail}`" class="link outfit" dir="ltr">
         {{ config.public.baseEmail }}
       </a>
     </div>
