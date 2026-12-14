@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs'
 import { mkdir, rm, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
-import { ipxCacheDir, ipxCachePath, ipxSource } from './server/utils/ipxCache'
+import { ipxCacheDir, ipxCachePath, ipxOptions, ipxSource } from './server/utils/ipxCache'
 
 export default defineNuxtConfig({
   modules: [
@@ -101,6 +101,7 @@ export default defineNuxtConfig({
       xl: 1279,
       xxl: 1439,
     },
+    ipx: ipxOptions,
   },
 
   sitemap: {
