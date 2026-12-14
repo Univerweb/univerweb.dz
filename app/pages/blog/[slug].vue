@@ -106,6 +106,7 @@ useSchemaOrg([
                 v-if="article.author && article.author.name && article.author.url"
                 :href="article.author.url"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 @{{ article.author.name }}
               </a>
