@@ -10,7 +10,7 @@ const [{ data: article }, { data: surround }] = await Promise.all([
     () => `article-${locale.value}-${slug}`,
     () => queryCollection(`article_${locale.value}`)
       .select('path', 'title', 'description', 'alt', 'createdAt', 'updatedAt', 'tags', 'author', 'body')
-      .path(computed(() => localePath(path)).value)
+      .path(localePath(path))
       .first(),
     { watch: [locale] },
   ),

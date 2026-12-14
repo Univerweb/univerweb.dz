@@ -48,7 +48,6 @@ useSchemaOrg([
       headline-tag="h2"
       title-tag="h3"
       :limit="6"
-      order="desc"
       :realisations="home.sectionRealisation"
     />
 
