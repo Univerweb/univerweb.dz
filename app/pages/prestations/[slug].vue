@@ -61,42 +61,6 @@ useSchemaOrg([
     acceptedAnswer: faq.answer,
   })),
 ])
-
-const activeIndex = ref<number | null>(null)
-
-const toggle = (index: number) => {
-  activeIndex.value = activeIndex.value === index ? null : index
-}
-
-const beforeEnter = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  elHTMLElement.style.height = '0'
-  elHTMLElement.style.overflow = 'hidden'
-}
-
-const enter = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  elHTMLElement.style.height = elHTMLElement.scrollHeight + 'px'
-}
-
-const afterEnter = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  elHTMLElement.style.height = 'auto'
-  elHTMLElement.style.overflow = 'visible'
-}
-
-const beforeLeave = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  elHTMLElement.style.height = elHTMLElement.scrollHeight + 'px'
-}
-
-const leave = (el: Element) => {
-  const elHTMLElement = el as HTMLElement
-  nextTick(() => {
-    elHTMLElement.style.height = '0'
-    elHTMLElement.style.overflow = 'hidden'
-  })
-}
 </script>
 
 <template>
@@ -158,35 +122,7 @@ const leave = (el: Element) => {
         </ol>
       </section>
 
-      <section class="container faq" aria-labelledby="faq">
-        <SectionHeader id="faq" :headline="service.faq.title" />
-        <div v-for="(faq, index) in service.faq.questions" :key="index" class="question">
-          <h3>
-            <button :id="`faq-header-${index + 1}`" :aria-expanded="activeIndex === index" :aria-controls="`faq-panel-${index + 1}`" @click="toggle(index)">
-              <span>
-                {{ faq.question }}
-              </span>
-              <span class="icon" aria-hidden="true">
-                <span :class="{ expanded: activeIndex === index }" />
-                <span />
-              </span>
-            </button>
-          </h3>
-          <Transition @before-enter="beforeEnter" @enter="enter" @after-enter="afterEnter" @before-leave="beforeLeave" @leave="leave">
-            <div
-              v-show="activeIndex === index"
-              :id="`faq-panel-${index + 1}`"
-              :aria-labelledby="`faq-header-${index + 1}`"
-              :aria-hidden="activeIndex !== index"
-              class="columns-1"
-            >
-              <p>
-                {{ faq.answer }}
-              </p>
-            </div>
-          </Transition>
-        </div>
-      </section>
+      <PrestationFaq :faq="service.faq" />
     </article>
 
     <aside class="container" aria-labelledby="other">
