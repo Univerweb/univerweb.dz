@@ -1,19 +1,30 @@
 <script setup lang="ts">
-defineProps<{
+type PictureType = 'thumbnail' | 'banner' | 'preview'
+
+const props = defineProps<{
   picture: { path: string, alt?: string }
-  type?: 'thumbnail' | 'banner' | 'preview'
+  type?: PictureType
+  alt?: string
   sizes?: string
   priority?: boolean
 }>()
 
+const defaultSizes: Record<PictureType, string> = {
+  thumbnail: '310px xs:360px sm:702px md:448px xl:560px',
+  banner: 'xs:100vw sm:100vw md:100vw lg:100vw xl:100vw xxl:1400px',
+  preview: '310px xs:360px sm:702px md:448px xl:560px',
+}
+
 const localePath = useLocalePath()
+
+const src = computed(() => `/images${localePath(props.picture.path, 'fr')}_${props.type || 'thumbnail'}.webp`)
 </script>
 
 <template>
   <NuxtPicture
-    :src="`/images${localePath(picture.path, 'fr')}_${type || 'thumbnail'}.webp`"
-    :alt="picture.alt || ''"
-    :sizes="sizes || (type === 'banner' ? 'xs:100vw sm:100vw md:100vw lg:100vw xl:100vw xxl:1400px' : '310px xs:360px sm:702px md:448px xl:560px')"
+    :src
+    :alt="alt ?? picture.alt ?? ''"
+    :sizes="sizes || defaultSizes[type || 'thumbnail']"
     format="avif,webp"
     legacy-format="webp"
     :loading="priority ? 'eager' : 'lazy'"
