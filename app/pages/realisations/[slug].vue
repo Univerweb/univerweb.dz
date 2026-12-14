@@ -104,12 +104,12 @@ const { data: surround } = await useAsyncData(
 <template>
   <main v-if="project" class="realisations">
     <article aria-labelledby="project-title">
-      <header class="container columns-1">
-        <AppBack path="realisations" :label="t('navigation.menu.realisations')" />
-        <h1 id="project-title">
-          {{ project.title }}
-        </h1>
-      </header>
+      <PageHeader
+        id="project-title"
+        :title="project.title"
+        back-path="realisations"
+        :back-label="t('navigation.menu.realisations')"
+      />
 
       <AppPicture
         :picture="project"
