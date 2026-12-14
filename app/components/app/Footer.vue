@@ -1,6 +1,11 @@
 <script setup lang="ts">
 const { t, locale } = useI18n()
 const config = useRuntimeConfig()
+const year = ref(new Date().getFullYear())
+
+onMounted(() => {
+  year.value = new Date().getFullYear()
+})
 
 const { data: contact } = await useAsyncData(
   () => `footer-${locale.value}`,
@@ -56,7 +61,7 @@ const { data: contact } = await useAsyncData(
 
     <div class="copy">
       <p>
-        {{ t('footer.copy', { year: new Date().getFullYear() }) }}
+        {{ t('footer.copy', { year }) }}
       </p>
 
       <ul>

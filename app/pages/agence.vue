@@ -60,7 +60,7 @@ useSchemaOrg([
       </div>
       <div class="columns-2">
         <div v-for="(choose, index) in agence.choose.list" :key="index">
-          <component :is="choose.icon" fill="var(--accent-color)" />
+          <component :is="choose.icon" class="icon-accent" />
           <h3>{{ choose.title }}</h3>
           <p>
             {{ withYears(choose.description) }}

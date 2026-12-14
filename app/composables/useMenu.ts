@@ -1,4 +1,4 @@
-export default function useMenu() {
+export function useMenu() {
   const menuOpen = ref(false)
 
   function closeMenu() {
