@@ -19,17 +19,11 @@ useSeo({
 
 <template>
   <main v-if="contact">
-    <section class="container columns-1" aria-labelledby="intro-title">
-      <h1 id="intro-title">
-        {{ contact.headline }}
-      </h1>
-      <p class="lead">
-        {{ contact.lead }}
-      </p>
+    <PageHero :headline="contact.headline" :lead="contact.lead">
       <a :href="`mailto:${config.public.baseEmail}`" class="link outfit" dir="ltr">
         {{ config.public.baseEmail }}
       </a>
-    </section>
+    </PageHero>
 
     <ContactMap :consent="contact.map" />
 

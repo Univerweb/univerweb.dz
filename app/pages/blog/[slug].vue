@@ -62,17 +62,19 @@ useSchemaOrg([
 <template>
   <main v-if="article" class="blog">
     <article aria-labelledby="article-title">
-      <header class="container columns-1">
-        <AppBack path="blog" :label="t('navigation.menu.blog')" />
-        <ul class="tags">
-          <li v-for="tag in article.tags" :key="tag">
-            {{ tag }}
-          </li>
-        </ul>
-
-        <h1 id="article-title">
-          {{ article.title }}
-        </h1>
+      <PageHeader
+        id="article-title"
+        :title="article.title"
+        back-path="blog"
+        :back-label="t('navigation.menu.blog')"
+      >
+        <template #before>
+          <ul class="tags">
+            <li v-for="tag in article.tags" :key="tag">
+              {{ tag }}
+            </li>
+          </ul>
+        </template>
 
         <dl class="meta">
           <div>
@@ -113,7 +115,7 @@ useSchemaOrg([
             </dd>
           </div>
         </dl>
-      </header>
+      </PageHeader>
 
       <AppPicture
         :picture="article"
