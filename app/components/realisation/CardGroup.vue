@@ -30,19 +30,7 @@ const { data: projects } = await useAsyncData(
         .all(),
     ])
 
-    const commonMap = new Map(common.map(item => [item.path.split('/').pop(), item]))
-
-    const filteredTranslated = translated.filter((translatedData) => {
-      const slug = translatedData.path.split('/').pop()
-      return commonMap.has(slug)
-    })
-
-    return filteredTranslated.map((translatedData) => {
-      const slug = translatedData.path.split('/').pop()
-      const commonData = commonMap.get(slug)!
-
-      return { translated: translatedData, common: commonData }
-    })
+    return mergeProjects(translated, common)
   },
   { watch: [locale] },
 )

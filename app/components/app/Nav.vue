@@ -1,12 +1,12 @@
 <script setup lang="ts">
-interface Props {
+interface NavLink {
   path: string
   title: string
 }
 
 defineProps<{
-  prev?: Props
-  next?: Props
+  prev?: NavLink
+  next?: NavLink
   ariaLabel?: string
 }>()
 
