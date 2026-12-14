@@ -70,7 +70,7 @@ useSchemaOrg([
     <LazyArticleCardGroup
       headline-tag="h2"
       title-tag="h3"
-      :limit="2"
+      :limit="4"
       :blog="home.sectionBlog"
     />
 
