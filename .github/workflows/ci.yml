@@ -90,3 +90,6 @@ jobs:
             echo "❌ Le dossier .output/public est vide. La génération a échoué."
             exit 1
           fi
+
+      - name: ♿ Accessibilité (axe, toutes les pages, thèmes clair et sombre)
+        run: pnpm test:a11y

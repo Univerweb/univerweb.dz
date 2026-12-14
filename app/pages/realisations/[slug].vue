@@ -193,6 +193,9 @@ const { data: surround } = await useAsyncData(
           :alt="t('alt.preview', { client: project.title })"
           sizes="304px xs:354px sm:697px md:921px lg:522px xl:687px"
           class="preview"
+          tabindex="0"
+          role="region"
+          :aria-label="t('alt.preview', { client: project.title })"
         />
       </div>
 
