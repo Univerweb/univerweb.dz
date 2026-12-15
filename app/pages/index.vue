@@ -48,6 +48,7 @@ useSchemaOrg([
       headline-tag="h2"
       title-tag="h3"
       :limit="6"
+      slider
       :realisations="home.sectionRealisation"
     />
 
@@ -55,6 +56,7 @@ useSchemaOrg([
       headline-tag="h2"
       title-tag="h3"
       wide
+      slider
       :prestations="home.sectionPrestations"
     />
 
@@ -70,6 +72,7 @@ useSchemaOrg([
       headline-tag="h2"
       title-tag="h3"
       :limit="4"
+      slider
       :blog="home.sectionBlog"
     />
 

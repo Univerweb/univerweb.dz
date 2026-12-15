@@ -4,6 +4,7 @@ const props = defineProps<{
   headlineTag?: string
   titleTag?: string
   priority?: boolean
+  slider?: boolean
   blog: {
     headline: string
     lead: string
@@ -15,6 +16,8 @@ const props = defineProps<{
 }>()
 
 const { data: articles } = await useArticles(props.limit)
+const { active, goTo } = useSlider()
+const slides = computed(() => (articles.value?.length || 0) + (props.slider && props.blog.cta ? 1 : 0))
 </script>
 
 <template>
@@ -27,7 +30,7 @@ const { data: articles } = await useArticles(props.limit)
       large
     />
 
-    <div class="card-group">
+    <div ref="list" :class="['card-group', { 'card-group-scroll': slider }]">
       <ArticleCard
         v-for="(card, index) in articles"
         :key="card.path"
@@ -35,7 +38,9 @@ const { data: articles } = await useArticles(props.limit)
         :title-tag="titleTag || 'h2'"
         :priority="priority && index === 0"
       />
+      <AppMoreCard v-if="slider && blog.cta" :path="blog.cta.path" :label="blog.cta.label" />
     </div>
+    <AppSliderDots v-if="slider && slides" :count="slides" :active @select="goTo" />
 
     <LazyAppMore v-if="blog.cta" :path="blog.cta.path" :label="blog.cta.label" />
   </section>
