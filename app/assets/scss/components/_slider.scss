@@ -1,0 +1,59 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  margin-block-start: var(--spacing-16);
+
+  button {
+    display: grid;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: none;
+    cursor: pointer;
+
+    &::before {
+      @include transition(background-color, width);
+
+      content: '';
+      width: var(--spacing-8);
+      height: var(--spacing-8);
+      border-radius: var(--radius-pill);
+      background-color: var(--text-color-muted);
+    }
+
+    &[aria-current='true']::before {
+      width: var(--spacing-16);
+      background-color: var(--text-color-heading);
+    }
+
+    @media (hover: hover) {
+      &:hover::before {
+        background-color: var(--accent-color);
+      }
+    }
+
+    &:focus-visible {
+      outline-offset: 0;
+    }
+
+    &:focus-visible::before {
+      background-color: var(--accent-color);
+    }
+
+    @include reduced-motion {
+      &::before {
+        transition-duration: 0s;
+      }
+    }
+  }
+
+  @media (min-width: $bp-md) {
+    display: none;
+  }
+}

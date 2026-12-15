@@ -9,12 +9,14 @@
 @use 'layout/footer';
 @use 'components/utilities';
 @use 'components/card';
+@use 'components/slider';
 @use 'components/button';
 @use 'components/slug-nav';
 @use 'components/more';
 @use 'components/banner';
 @use 'components/request';
 @use 'components/testimonial';
+@use 'pages/home';
 @use 'pages/agence';
 @use 'pages/realisations';
 @use 'pages/prestations';

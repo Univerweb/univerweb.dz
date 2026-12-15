@@ -35,6 +35,7 @@ ariaLabels:
   x: Partager cet article sur X
   linkedIn: Partager cet article sur LinkedIn
   directions: Obtenir l’itinéraire (nouvel onglet)
+  slide: Afficher la carte {index} sur {count}
 
 actions:
   skipLink:

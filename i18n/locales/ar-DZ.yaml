@@ -35,6 +35,7 @@ ariaLabels:
   x: مشاركة هذا المقال على X
   linkedIn: مشاركة هذا المقال على لينكد إن
   directions: الحصول على الاتجاهات (علامة تبويب جديدة)
+  slide: عرض البطاقة {index} من {count}
 
 actions:
   skipLink:

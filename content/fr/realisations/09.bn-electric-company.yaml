@@ -26,3 +26,18 @@ result:
   'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
   la mise en ligne.'
 figure: '96'
+testimonial:
+  receivedAt: 2026-12-09
+  quote:
+    'Univerweb fait preuve d’un grand professionnalisme. Chaque demande reçoit
+    une réponse quasi immédiate, ce qui est très précieux pour nous. Le suivi
+    est irréprochable et la disponibilité, franchement remarquable : au moindre
+    souci, Univerweb intervient directement, sans formalités. Bonne continuation
+    et beaucoup de réussite !'
+  excerpt:
+    'Chaque demande reçoit une réponse quasi immédiate, ce qui est très précieux
+    pour nous. Le suivi est irréprochable et la disponibilité, franchement
+    remarquable : au moindre souci, Univerweb intervient directement, sans
+    formalités.'
+  name: Mohamed Bouloudene
+  role: Gérant

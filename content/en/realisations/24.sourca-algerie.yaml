@@ -27,3 +27,20 @@ result:
   'Products added by Sourça’s own teams, thanks to an administration interface
   designed for them.'
 figure: '275'
+testimonial:
+  receivedAt: 2026-12-15
+  quote:
+    'We particularly appreciated Univerweb’s professionalism, attentiveness, and
+    the relevance of their recommendations during the creation of the Sourça
+    Algérie website. Although we are particularly demanding and meticulous in
+    our customization choices, both aesthetic and functional, they showed
+    patience, understood precisely what we expected, and brought it to life
+    while offering constructive advice. They fully lived up to our high
+    standards, and we highly recommend their services.'
+  excerpt:
+    'We particularly appreciated Univerweb’s professionalism, attentiveness, and
+    the relevance of their recommendations. Although we are demanding and
+    meticulous, they understood precisely what we expected and brought it to
+    life.'
+  name: Samir Azzouni
+  role: Operations Manager
