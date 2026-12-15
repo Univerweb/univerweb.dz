@@ -16,8 +16,10 @@ export function useMenu() {
     }, cssDuration('--duration-slow'))
   }
 
-  function closeMenuOnResize() {
-    if (window.innerWidth > 767) {
+  let desktop: MediaQueryList | undefined
+
+  function closeMenuOnDesktop(event: MediaQueryListEvent) {
+    if (event.matches) {
       closeMenu()
     }
   }
@@ -29,12 +31,14 @@ export function useMenu() {
   }
 
   onMounted(() => {
-    window.addEventListener('resize', closeMenuOnResize)
+    const breakpoint = getComputedStyle(document.documentElement).getPropertyValue('--bp-md').trim()
+    desktop = window.matchMedia(`(min-width: ${breakpoint})`)
+    desktop.addEventListener('change', closeMenuOnDesktop)
     window.addEventListener('keydown', handleEscapeKey)
   })
 
   onUnmounted(() => {
-    window.removeEventListener('resize', closeMenuOnResize)
+    desktop?.removeEventListener('change', closeMenuOnDesktop)
     window.removeEventListener('keydown', handleEscapeKey)
   })
 
