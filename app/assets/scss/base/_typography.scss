@@ -151,7 +151,7 @@ ol .big-count::before,
   @include transition(color);
 
   color: var(--accent-color);
-  margin-bottom: var(--spacing-12);
+  margin-block-end: var(--spacing-12);
 }
 
 strong {
@@ -163,5 +163,5 @@ strong {
 
 address {
   font-style: normal;
-  margin-bottom: var(--spacing-16);
+  margin-block-end: var(--spacing-16);
 }

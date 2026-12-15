@@ -10,5 +10,9 @@ export default {
       { type: 'at-rule', name: 'include', hasBlock: false },
       'declarations',
     ],
+    'max-nesting-depth': [3, {
+      ignore: ['blockless-at-rules', 'pseudo-classes'],
+      ignoreAtRules: ['media', 'supports', 'include'],
+    }],
   },
 }
