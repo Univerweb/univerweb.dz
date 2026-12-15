@@ -75,6 +75,9 @@
   --duration-base: 0.24s;
   --duration-slow: 0.48s;
   --duration-stagger: 0.02s;
+  --duration-reveal: 3s;
+  --duration-reveal-stagger: 0.15s;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
   --transform-origin-start: 0%;
   --transform-origin-end: 100%;
 
@@ -127,5 +130,7 @@
 
   @include reduced-motion {
     --duration-stagger: 0s;
+    --duration-reveal: 0.5s;
+    --duration-reveal-stagger: 0s;
   }
 }
