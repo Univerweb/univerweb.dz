@@ -36,6 +36,10 @@
     .columns-1 {
       @include transition(height);
 
+      @include reduced-motion {
+        transition-property: none;
+      }
+
       align-content: start;
 
       p {
@@ -53,6 +57,10 @@
 
     span {
       @include transition(transform);
+
+      @include reduced-motion {
+        transition-property: none;
+      }
 
       grid-area: 1 / 1;
       background-color: currentcolor;

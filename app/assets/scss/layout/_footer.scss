@@ -4,6 +4,10 @@
 footer {
   @include transition(transform);
 
+  @include reduced-motion {
+    transition-property: none;
+  }
+
   padding: var(--spacing-48) var(--gutter);
   display: grid;
   gap: var(--spacing-48);

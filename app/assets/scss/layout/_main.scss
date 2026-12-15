@@ -4,6 +4,10 @@
 main {
   @include transition(transform);
 
+  @include reduced-motion {
+    transition-property: none;
+  }
+
   transform: translateY(var(--header-height));
 
   &:is(.page-enter-active, .page-leave-active) {
@@ -17,6 +21,10 @@ main {
 
 .hero {
   @include transition(min-height);
+
+  @include reduced-motion {
+    transition-property: none;
+  }
 
   padding-block-end: 0;
   display: grid;
