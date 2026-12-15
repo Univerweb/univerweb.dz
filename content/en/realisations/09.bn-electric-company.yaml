@@ -25,3 +25,17 @@ result:
   'Lighthouse performance score out of 100, on desktop, {online} years after
   launch.'
 figure: '96'
+testimonial:
+  receivedAt: 2026-12-09
+  quote:
+    'Univerweb shows great professionalism. Every request gets an almost
+    immediate response, which is invaluable to us. The follow-up is flawless and
+    the availability, honestly, remarkable: at the slightest issue, Univerweb
+    steps in directly, with no red tape. All the best, and much success going
+    forward!'
+  excerpt:
+    'Every request gets an almost immediate response, which is invaluable to us.
+    The follow-up is flawless and the availability, honestly, remarkable: at the
+    slightest issue, Univerweb steps in directly, with no red tape.'
+  name: Mohamed Bouloudene
+  role: Managing Director
