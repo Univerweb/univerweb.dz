@@ -1,0 +1,94 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.intro .hero .columns-1 > * {
+  --reveal-index: 0;
+
+  animation: reveal var(--duration-reveal) var(--ease-reveal) both;
+  animation-delay: calc(var(--reveal-index) * var(--duration-reveal-stagger));
+
+  &:nth-child(2) {
+    --reveal-index: 1;
+  }
+
+  &:nth-child(3) {
+    --reveal-index: 2;
+  }
+
+  @include reduced-motion {
+    animation-name: reveal-fade;
+  }
+}
+
+.reveal {
+  --reveal-index: 0;
+
+  opacity: 0;
+  translate: 0 var(--spacing-12);
+  transition:
+    opacity var(--duration-reveal) var(--ease-reveal)
+      calc(var(--reveal-index) * var(--duration-reveal-stagger)),
+    translate var(--duration-reveal) var(--ease-reveal)
+      calc(var(--reveal-index) * var(--duration-reveal-stagger));
+
+  &.revealed,
+  &:focus-within {
+    opacity: 1;
+    translate: none;
+  }
+
+  &:focus-within {
+    transition-delay: 0s;
+  }
+
+  @media print {
+    opacity: 1;
+    translate: none;
+  }
+
+  @include reduced-motion {
+    translate: none;
+  }
+}
+
+.home .card-group > :nth-child(2n) {
+  @media (min-width: $bp-md) {
+    --reveal-index: 1;
+  }
+}
+
+.home .card-group-3 {
+  @media (min-width: $bp-xl) {
+    > :nth-child(3n + 1) {
+      --reveal-index: 0;
+    }
+
+    > :nth-child(3n + 2) {
+      --reveal-index: 1;
+    }
+
+    > :nth-child(3n) {
+      --reveal-index: 2;
+    }
+  }
+}
+
+.home .card-group-4 {
+  @media (min-width: $bp-xxl) {
+    > :nth-child(4n + 1) {
+      --reveal-index: 0;
+    }
+
+    > :nth-child(4n + 2) {
+      --reveal-index: 1;
+    }
+
+    > :nth-child(4n + 3) {
+      --reveal-index: 2;
+    }
+
+    > :nth-child(4n) {
+      --reveal-index: 3;
+    }
+  }
+}

@@ -3,6 +3,8 @@ const { locale, t } = useI18n()
 const { baseUrl } = useUrl()
 const { withYears } = useYears()
 
+const { intro } = useReveal()
+
 const { data: home } = await useAsyncData(
   () => `home-${locale.value}`,
   () => queryCollection(`home_${locale.value}`)
@@ -25,7 +27,7 @@ useSchemaOrg([
 </script>
 
 <template>
-  <main v-if="home">
+  <main v-if="home" :class="['home', { intro }]">
     <PageHero :headline="home.hero.headline" :lead="withYears(home.hero.lead)" full>
       <div class="hero-actions">
         <NuxtLinkLocale :to="home.hero.cta.path" class="btn">
