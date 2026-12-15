@@ -33,7 +33,7 @@
 @keyframes tooltip-lang {
   0% {
     opacity: 0;
-    transform: translateX(20%);
+    transform: translateX(var(--tooltip-shift));
   }
 
   30%,
@@ -44,7 +44,7 @@
 
   100% {
     opacity: 0;
-    transform: translateX(-20%);
+    transform: translateX(calc(var(--tooltip-shift) * -1));
   }
 }
 
@@ -135,5 +135,18 @@
 
   100% {
     transform: translateY(-0.5rem) scaleX(1) rotate(45deg);
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    translate: 0 var(--spacing-12);
+  }
+}
+
+@keyframes reveal-fade {
+  from {
+    opacity: 0;
   }
 }

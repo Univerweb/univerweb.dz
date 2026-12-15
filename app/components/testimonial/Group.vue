@@ -11,6 +11,8 @@ const props = defineProps<{
 
 const { locale, t } = useI18n()
 
+const { active, goTo } = useSlider()
+
 const { data: items } = await useAsyncData(
   () => `testimonials-${locale.value}-${props.limit || 'all'}-${props.order || 'desc'}`,
   async () => {
@@ -41,7 +43,7 @@ const { data: items } = await useAsyncData(
       large
     />
 
-    <ul class="card-group card-group-wide card-group-3">
+    <ul ref="list" class="card-group card-group-scroll card-group-wide card-group-3">
       <li v-for="item in items" :key="item.path" class="card-testimonial">
         <TestimonialQuote :testimonial="item.testimonial" :company="item.title" short />
         <NuxtLink :to="item.path" class="btn" :aria-label="t('ariaLabels.viewProject', { client: item.title })">
@@ -50,5 +52,6 @@ const { data: items } = await useAsyncData(
         </NuxtLink>
       </li>
     </ul>
+    <AppSliderDots :count="items.length" :active @select="goTo" />
   </section>
 </template>

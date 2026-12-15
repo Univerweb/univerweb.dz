@@ -3,6 +3,7 @@ defineProps<{
   headlineTag?: string
   titleTag?: string
   wide?: boolean
+  slider?: boolean
   prestations: {
     headline: string
     lead: string
@@ -10,6 +11,7 @@ defineProps<{
 }>()
 
 const { data: services } = await useServices()
+const { active, goTo } = useSlider()
 </script>
 
 <template>
@@ -22,8 +24,9 @@ const { data: services } = await useServices()
       large
     />
 
-    <div :class="['card-group', { 'card-group-wide card-group-4': wide }]">
+    <div ref="list" :class="['card-group', { 'card-group-wide card-group-4': wide, 'card-group-scroll': slider }]">
       <PrestationCard v-for="card in services" :key="card.path" :title-tag="titleTag || 'h2'" :card />
     </div>
+    <AppSliderDots v-if="slider && services?.length" :count="services.length" :active @select="goTo" />
   </section>
 </template>

@@ -24,7 +24,7 @@
   > svg {
     @include transition(fill);
 
-    margin-bottom: var(--spacing-24);
+    margin-block-end: var(--spacing-24);
     fill: var(--accent-color);
   }
 

@@ -25,6 +25,9 @@
 }
 
 .btn {
+  --icon-shift: 0.5rem;
+  --icon-drop: 2.5rem;
+
   @include typo($weight: 500, $line-height: var(--line-height-snug));
   @include transition(background-color, color);
 
@@ -63,14 +66,15 @@
   }
 
   p + & {
-    margin-top: var(--spacing-16);
+    margin-block-start: var(--spacing-16);
   }
 
   .lead + & {
-    margin-top: var(--spacing-32);
+    margin-block-start: var(--spacing-32);
   }
 
-  &:is(:hover, :focus-visible) {
+  &:is(:hover, :focus-visible),
+  .card-more:is(:hover, :focus-visible) & {
     background-color: var(--accent-color);
     color: var(--text-color-on-accent);
   }
@@ -106,12 +110,13 @@
     transform: rotate(180deg);
   }
 
-  &:is(:hover, :focus-visible) svg {
-    transform: translateX(0.5rem);
+  &:is(:hover, :focus-visible) svg,
+  .card-more:is(:hover, :focus-visible) & svg {
+    transform: translateX(var(--icon-shift));
     color: var(--text-color-on-accent);
 
     :root[dir='rtl'] &.next {
-      transform: translateX(-0.5rem) rotate(180deg);
+      transform: translateX(calc(var(--icon-shift) * -1)) rotate(180deg);
     }
   }
 
@@ -120,15 +125,20 @@
   }
 
   &-back:is(:hover, :focus-visible) svg {
-    transform: translateX(-0.5rem);
+    transform: translateX(calc(var(--icon-shift) * -1));
 
     :root[dir='rtl'] & {
-      transform: translateX(0.5rem) rotate(180deg);
+      transform: translateX(var(--icon-shift)) rotate(180deg);
     }
   }
 
   &-icon:is(:hover, :focus-visible) svg {
-    transform: translateY(2.5rem);
+    transform: translateY(var(--icon-drop));
+  }
+
+  @include reduced-motion {
+    --icon-shift: 0rem;
+    --icon-drop: 0rem;
   }
 }
 
@@ -143,5 +153,9 @@
 
   &:focus-visible {
     transform: translateY(0);
+  }
+
+  @include reduced-motion {
+    transition-property: background-color, color;
   }
 }
