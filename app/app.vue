@@ -5,24 +5,18 @@ const { t, locale, finalizePendingLocaleChange } = useI18n()
 const { baseUrl } = useUrl()
 const config = useRuntimeConfig()
 
-const { data: contact } = useAsyncData(
-  () => `organization-${locale.value}`,
-  () => queryCollection(`contact_${locale.value}`)
-    .select('address', 'platforms')
-    .first(),
-  { watch: [locale] },
-)
+const { data: contact } = useContact()
 
 useSchemaOrg([
-  defineOrganization({
-    name: () => t('site.name'),
+  defineOrganization(computed(() => ({
+    name: t('site.name'),
     url: baseUrl('/'),
     logo: baseUrl('/favicon.svg'),
-    image: () => baseUrl(`/images/univerweb${locale.value === 'ar' ? '-ar' : ''}.png`),
+    image: baseUrl(`/images/univerweb${locale.value === 'ar' ? '-ar' : ''}.png`),
     email: config.public.baseEmail,
     telephone: config.public.baseMobile,
-    sameAs: () => contact.value?.platforms?.map(p => p.url) ?? [],
-    address: () => contact.value?.address
+    sameAs: contact.value?.platforms?.map(p => p.url) ?? [],
+    address: contact.value?.address
       ? {
           streetAddress: contact.value.address.streetAddress,
           postalCode: contact.value.address.postalCode,
@@ -32,14 +26,14 @@ useSchemaOrg([
         }
       : undefined,
     founder: {
-      '@type': 'Person',
+      '@type': 'Person' as const,
       '@id': baseUrl('/#founder'),
       'name': founder.name,
       'alternateName': founder.alternateName,
-      'jobTitle': () => t('site.founderJobTitle'),
+      'jobTitle': t('site.founderJobTitle'),
       'sameAs': founder.sameAs,
     },
-  }),
+  }))),
 ])
 
 const fonts = computed(() => locale.value === 'ar' ? ['AlexandriaArabic', 'AlexandriaLatin'] : ['Outfit'])

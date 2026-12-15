@@ -11,8 +11,10 @@ const props = defineProps<{
 
 const { locale, t } = useI18n()
 
+const { active, goTo } = useSlider()
+
 const { data: items } = await useAsyncData(
-  () => `testimonials-${locale.value}`,
+  () => `testimonials-${locale.value}-${props.limit || 'all'}-${props.order || 'desc'}`,
   async () => {
     const projects = await queryCollection(`project_${locale.value}`)
       .select('path', 'title', 'testimonial')
@@ -33,16 +35,15 @@ const { data: items } = await useAsyncData(
 
 <template>
   <section v-if="items?.length" id="testimonials" class="container testimonials" aria-labelledby="testimonials-title">
-    <div class="columns-1">
-      <component :is="headlineTag || 'h1'" id="testimonials-title" class="h1">
-        {{ testimonials.headline }}
-      </component>
-      <p class="lead">
-        {{ testimonials.lead }}
-      </p>
-    </div>
+    <SectionHeader
+      id="testimonials-title"
+      :tag="headlineTag || 'h1'"
+      :headline="testimonials.headline"
+      :lead="testimonials.lead"
+      large
+    />
 
-    <ul class="card-group card-group-wide card-group-3">
+    <ul ref="list" class="card-group card-group-scroll card-group-wide card-group-3">
       <li v-for="item in items" :key="item.path" class="card-testimonial">
         <TestimonialQuote :testimonial="item.testimonial" :company="item.title" short />
         <NuxtLink :to="item.path" class="btn" :aria-label="t('ariaLabels.viewProject', { client: item.title })">
@@ -51,5 +52,6 @@ const { data: items } = await useAsyncData(
         </NuxtLink>
       </li>
     </ul>
+    <AppSliderDots :count="items.length" :active @select="goTo" />
   </section>
 </template>

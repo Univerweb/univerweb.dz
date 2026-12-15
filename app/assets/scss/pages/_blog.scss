@@ -5,11 +5,11 @@
   .tags {
     @include typo($weight: 500);
 
-    margin-bottom: var(--spacing-4);
+    margin-block-end: var(--spacing-4);
   }
 
   .content.container {
-    padding-bottom: calc(var(--spacing-responsive) * 2);
+    padding-block-end: calc(var(--spacing-responsive) * 2);
   }
 
   .meta {
@@ -108,7 +108,7 @@
 
         background-color: var(--surface-color);
         color: var(--text-color-heading);
-        border-bottom: 0.0625rem solid var(--border-color);
+        border-block-end: 0.0625rem solid var(--border-color);
       }
 
       th,
@@ -125,7 +125,7 @@
       tbody tr {
         @include transition(border-color);
 
-        border-bottom: 0.0625rem solid var(--border-color);
+        border-block-end: 0.0625rem solid var(--border-color);
       }
     }
   }
@@ -168,20 +168,21 @@
         width: max-content;
         color: var(--text-color-on-accent);
         background-color: var(--success-color);
-        padding: 0 var(--spacing-8);
+        padding: var(--spacing-4) var(--spacing-8);
         border-radius: var(--radius-pill);
         position: absolute;
         inset-inline-end: 2.125rem;
+        align-self: center;
+      }
 
-        &-enter-active,
-        &-leave-active {
-          @include transition(opacity);
-        }
+      &-text-enter-active,
+      &-text-leave-active {
+        @include transition(opacity);
+      }
 
-        &-enter-from,
-        &-leave-to {
-          opacity: 0;
-        }
+      &-text-enter-from,
+      &-text-leave-to {
+        opacity: 0;
       }
     }
 

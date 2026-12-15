@@ -1,4 +1,5 @@
 @use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
 
 :root {
   --night: oklch(18% 0.05 250deg);
@@ -59,6 +60,7 @@
   --spacing-96: 6rem;
   --spacing-144: 9rem;
 
+  --bp-md: #{$bp-md};
   --header-height: 4.5rem;
   --container-width: 100%;
   --container-width-narrow: 34rem;
@@ -73,6 +75,9 @@
   --duration-base: 0.24s;
   --duration-slow: 0.48s;
   --duration-stagger: 0.02s;
+  --duration-reveal: 3s;
+  --duration-reveal-stagger: 0.15s;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
   --transform-origin-start: 0%;
   --transform-origin-end: 100%;
 
@@ -121,5 +126,11 @@
 
   @media (min-width: $bp-xl) {
     --container-width: 75rem;
+  }
+
+  @include reduced-motion {
+    --duration-stagger: 0s;
+    --duration-reveal: 0.5s;
+    --duration-reveal-stagger: 0s;
   }
 }

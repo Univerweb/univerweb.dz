@@ -19,7 +19,7 @@ navigation:
 ariaLabels:
   langSwitch: اختر اللغة العربية
   scrollToProjects: Go to the projects section
-  viewProject: View the {client} project
+  viewProject: 'View project: {client}'
   theme:
     light: Switch to light mode
     dark: Switch to dark mode
@@ -35,6 +35,7 @@ ariaLabels:
   x: Share This Article on X
   linkedIn: Share This Article on LinkedIn
   directions: Get Directions (opens in a new tab)
+  slide: Show card {index} of {count}
 
 actions:
   skipLink:

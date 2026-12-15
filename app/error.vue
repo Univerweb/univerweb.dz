@@ -3,20 +3,15 @@ const props = defineProps<{
   error: { status: number }
 }>()
 
-const collectionKeys = {
-  404: { fr: 'error_404_fr', en: 'error_404_en', ar: 'error_404_ar' },
-  500: { fr: 'error_500_fr', en: 'error_500_en', ar: 'error_500_ar' },
-} as const
-
 const head = useLocaleHead()
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 
-const key = collectionKeys[props.error.status as 404 | 500][locale.value as 'fr' | 'en' | 'ar']
+const status = computed(() => props.error.status === 404 ? 404 : 500)
 
 const { data: errorPage } = await useAsyncData(
-  () => `error-${props.error.status}-${locale.value}`,
-  () => queryCollection(key)
+  () => `error-${status.value}-${locale.value}`,
+  () => queryCollection(`error_${status.value}_${locale.value}`)
     .select('title', 'description', 'headline', 'lead', 'cta')
     .first(),
   { watch: [locale] },
@@ -24,14 +19,14 @@ const { data: errorPage } = await useAsyncData(
 
 useHead({
   htmlAttrs: {
-    lang: head.value.htmlAttrs!.lang,
-    dir: head.value.htmlAttrs!.dir as 'ltr' | 'rtl',
+    lang: () => head.value.htmlAttrs!.lang,
+    dir: () => head.value.htmlAttrs!.dir as 'ltr' | 'rtl',
   },
 })
 
 useSeoMeta({
-  title: `${errorPage.value!.title} | ${t('site.name')}`,
-  description: errorPage.value!.description,
+  title: () => `${errorPage.value?.title} | ${t('site.name')}`,
+  description: () => errorPage.value?.description,
   robots: { noindex: true },
 })
 
@@ -40,17 +35,13 @@ const handleError = () => clearError({ redirect: localePath('/') })
 
 <template>
   <NuxtLayout>
-    <main v-if="errorPage" class="container error columns-1">
-      <h1>
-        {{ errorPage.headline }}
-      </h1>
-      <p class="lead">
-        {{ errorPage.lead }}
-      </p>
-      <button class="btn" @click="handleError">
-        {{ errorPage.cta }}
-        <IconNext />
-      </button>
+    <main v-if="errorPage" class="error">
+      <PageHero :headline="errorPage.headline" :lead="errorPage.lead" full>
+        <button class="btn" @click="handleError">
+          {{ errorPage.cta }}
+          <IconNext />
+        </button>
+      </PageHero>
     </main>
   </NuxtLayout>
 </template>

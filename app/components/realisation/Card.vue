@@ -3,7 +3,7 @@ import type { Collections } from '@nuxt/content'
 
 defineProps<{
   card: {
-    translated: Pick<Collections['project_fr' | 'project_en' | 'project_ar'], 'path' | 'title' | 'description' | 'createdAt' | 'updatedAt'>
+    translated: Pick<Collections['project_fr' | 'project_en' | 'project_ar'], 'path' | 'title'>
     common: Pick<Collections['project'], 'category' | 'tags'>
   }
   titleTag: string
@@ -20,7 +20,7 @@ const titleId = useId()
     class="card"
     :aria-labelledby="titleId"
   >
-    <AppPicture :picture="card.translated" alt="" :priority />
+    <AppPicture :picture="card.translated" :priority />
 
     <div class="inner">
       <span class="label">

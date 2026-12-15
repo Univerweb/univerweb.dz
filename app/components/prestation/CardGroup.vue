@@ -2,38 +2,31 @@
 defineProps<{
   headlineTag?: string
   titleTag?: string
-  columns?: 3 | 4
+  wide?: boolean
+  slider?: boolean
   prestations: {
     headline: string
     lead: string
   }
 }>()
 
-const { path } = useRoute()
-const { locale } = useI18n()
-
-const { data: services } = await useAsyncData(
-  `services-${path}`,
-  () => queryCollection(`service_${locale.value}`)
-    .select('icon', 'title', 'description', 'cta', 'path')
-    .all(),
-  { watch: [locale] },
-)
+const { data: services } = await useServices()
+const { active, goTo } = useSlider()
 </script>
 
 <template>
   <section id="prestations" class="container" aria-labelledby="prestations-title">
-    <div class="columns-1">
-      <component :is="headlineTag || 'h1'" id="prestations-title" class="h1">
-        {{ prestations.headline }}
-      </component>
-      <p class="lead">
-        {{ prestations.lead }}
-      </p>
-    </div>
+    <SectionHeader
+      id="prestations-title"
+      :tag="headlineTag || 'h1'"
+      :headline="prestations.headline"
+      :lead="prestations.lead"
+      large
+    />
 
-    <div :class="['card-group', 'card-group-wide', `card-group-${columns || 4}`]">
+    <div ref="list" :class="['card-group', { 'card-group-wide card-group-4': wide, 'card-group-scroll': slider }]">
       <PrestationCard v-for="card in services" :key="card.path" :title-tag="titleTag || 'h2'" :card />
     </div>
+    <AppSliderDots v-if="slider && services?.length" :count="services.length" :active @select="goTo" />
   </section>
 </template>

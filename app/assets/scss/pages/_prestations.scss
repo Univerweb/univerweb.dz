@@ -20,7 +20,7 @@
     @include transition(border-color);
 
     padding-block: var(--spacing-24) var(--spacing-12);
-    border-bottom: 0.0625rem solid var(--border-color);
+    border-block-end: 0.0625rem solid var(--border-color);
 
     button {
       @include typo($weight: inherit);
@@ -31,34 +31,6 @@
       text-align: start;
       column-gap: var(--spacing-24);
       width: 100%;
-
-      .icon {
-        position: relative;
-        width: 1.25rem;
-        height: 1.25rem;
-
-        span {
-          @include transition(transform);
-
-          position: absolute;
-          left: 50%;
-          top: 50%;
-          background-color: currentcolor;
-          width: 1rem;
-          height: 0.125rem;
-          border-radius: var(--radius-pill);
-          transform: translate(-50%, -50%);
-
-          &:last-child {
-            transform: translate(-50%, -50%) rotate(90deg);
-          }
-
-          &.expanded,
-          &.expanded + span {
-            transform: translate(-50%, -50%) rotate(180deg);
-          }
-        }
-      }
     }
 
     .columns-1 {
@@ -67,7 +39,42 @@
       align-content: start;
 
       p {
-        margin-bottom: var(--spacing-12);
+        margin-block-end: var(--spacing-12);
+      }
+
+      @include reduced-motion {
+        transition-duration: 0s;
+      }
+    }
+  }
+
+  .faq .icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 1.25rem;
+    height: 1.25rem;
+
+    span {
+      @include transition(transform);
+
+      grid-area: 1 / 1;
+      background-color: currentcolor;
+      width: 1rem;
+      height: 0.125rem;
+      border-radius: var(--radius-pill);
+
+      &:last-child {
+        transform: rotate(90deg);
+      }
+
+      &.expanded,
+      &.expanded + span {
+        transform: rotate(180deg);
+      }
+
+      @include reduced-motion {
+        transition-duration: 0s;
       }
     }
   }

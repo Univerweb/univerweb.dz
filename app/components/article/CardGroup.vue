@@ -4,6 +4,7 @@ const props = defineProps<{
   headlineTag?: string
   titleTag?: string
   priority?: boolean
+  slider?: boolean
   blog: {
     headline: string
     lead: string
@@ -14,32 +15,22 @@ const props = defineProps<{
   }
 }>()
 
-const { path } = useRoute()
-const { locale } = useI18n()
-
-const { data: articles } = await useAsyncData(
-  `articles-${path}`,
-  () => queryCollection(`article_${locale.value}`)
-    .select('path', 'stem', 'title', 'description', 'createdAt', 'updatedAt', 'alt', 'tags', 'author')
-    .order('stem', 'DESC')
-    .limit(props.limit || 0)
-    .all(),
-  { watch: [locale] },
-)
+const { data: articles } = await useArticles(props.limit)
+const { active, goTo } = useSlider()
+const slides = computed(() => (articles.value?.length || 0) + (props.slider && props.blog.cta ? 1 : 0))
 </script>
 
 <template>
   <section id="blog" class="container" aria-labelledby="blog-title">
-    <div class="columns-1">
-      <component :is="headlineTag || 'h1'" id="blog-title" class="h1">
-        {{ blog.headline }}
-      </component>
-      <p class="lead">
-        {{ blog.lead }}
-      </p>
-    </div>
+    <SectionHeader
+      id="blog-title"
+      :tag="headlineTag || 'h1'"
+      :headline="blog.headline"
+      :lead="blog.lead"
+      large
+    />
 
-    <div class="card-group">
+    <div ref="list" :class="['card-group', { 'card-group-scroll': slider }]">
       <ArticleCard
         v-for="(card, index) in articles"
         :key="card.path"
@@ -47,7 +38,9 @@ const { data: articles } = await useAsyncData(
         :title-tag="titleTag || 'h2'"
         :priority="priority && index === 0"
       />
+      <AppMoreCard v-if="slider && blog.cta" :path="blog.cta.path" :label="blog.cta.label" />
     </div>
+    <AppSliderDots v-if="slider && slides" :count="slides" :active @select="goTo" />
 
     <LazyAppMore v-if="blog.cta" :path="blog.cta.path" :label="blog.cta.label" />
   </section>

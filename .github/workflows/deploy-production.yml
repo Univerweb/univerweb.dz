@@ -30,7 +30,7 @@ jobs:
       - name: 🔑 Clé du cache des images
         id: ipx
         run: |
-          deps=$(ls -d node_modules/.pnpm/{ipx,sharp}@* | sha256sum)
+          deps=$( (ls -d node_modules/.pnpm/{ipx,sharp}@*; cat server/utils/ipxCache.ts) | sha256sum)
           images=$(find public/images -type f | sort | xargs sha256sum | sha256sum)
           echo "deps=${deps:0:16}" >> "$GITHUB_OUTPUT"
           echo "images=${images:0:16}" >> "$GITHUB_OUTPUT"
@@ -84,6 +84,7 @@ jobs:
           STAGING: /var/www/vhosts/univerweb.dz/deploy-staging
 
       - name: 🔄 Mise en ligne sans coupure
+        id: live
         uses: appleboy/ssh-action@v1
         with:
           host: ${{ secrets.PROD_HOST }}
@@ -94,10 +95,13 @@ jobs:
             set -e
             STAGING=/var/www/vhosts/univerweb.dz/deploy-staging
             WEBROOT=/var/www/vhosts/univerweb.dz/httpdocs
+            PREVIOUS=/var/www/vhosts/univerweb.dz/deploy-previous
             if [ -z "$(ls -A "$STAGING")" ]; then
               echo "❌ Le dossier de transit est vide. Mise en ligne annulée."
               exit 1
             fi
+            rm -rf "$PREVIOUS"
+            cp -al "$WEBROOT" "$PREVIOUS"
             if command -v rsync > /dev/null; then
               rsync -a --exclude='*.html' "$STAGING/" "$WEBROOT/"
               rsync -a --delete-after --filter='P /.*' "$STAGING/" "$WEBROOT/"
@@ -106,6 +110,54 @@ jobs:
               rm -rf "$WEBROOT"/*
               cp -a "$STAGING/." "$WEBROOT/"
             fi
+
+      - name: 🩺 Contrôle du site en ligne
+        run: |
+          build=$(grep -o '_payload.json?_b=[a-z0-9-]*' .output/public/index.html | head -1 | cut -d= -f2)
+          check() {
+            for attempt in 1 2 3 4 5; do
+              code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE_URL$1")
+              [ "$code" = "$2" ] && return 0
+              sleep 5
+            done
+            echo "❌ $1 : $code au lieu de $2"
+            return 1
+          }
+          failed=0
+          for path in / /realisations /prestations /blog /agence /contact /en /ar; do
+            check "$path" 200 || failed=1
+          done
+          check /page-inexistante-controle 404 || failed=1
+          home=$(curl -s "$BASE_URL/")
+          if ! grep -q "_b=$build" <<< "$home"; then
+            echo "❌ L’accueil en ligne n’est pas la version générée ($build)."
+            failed=1
+          fi
+          asset=$(grep -o '/_nuxt/[A-Za-z0-9_-]*\.js' <<< "$home" | head -1)
+          check "$asset" 200 || failed=1
+          [ "$failed" = 0 ] || exit 1
+          echo "✅ Site en ligne : pages, 404, version $build et assets vérifiés."
+        env:
+          BASE_URL: ${{ secrets.PROD_BASE_URL }}
+
+      - name: ⏪ Retour à la version précédente
+        if: failure() && steps.live.outcome == 'success'
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.PROD_HOST }}
+          username: ${{ secrets.PROD_USER }}
+          key: ${{ secrets.PROD_SSH_KEY }}
+          port: 22
+          script: |
+            set -e
+            WEBROOT=/var/www/vhosts/univerweb.dz/httpdocs
+            PREVIOUS=/var/www/vhosts/univerweb.dz/deploy-previous
+            if [ -z "$(ls -A "$PREVIOUS" 2>/dev/null)" ]; then
+              echo "❌ Aucune version précédente disponible."
+              exit 1
+            fi
+            rsync -a --delete --filter='P /.*' "$PREVIOUS/" "$WEBROOT/"
+            echo "⏪ Version précédente remise en ligne."
 
       - name: ✅ Déploiement terminé avec succès
         run: echo "🚀 Le site a été déployé avec succès sur univerweb.dz"

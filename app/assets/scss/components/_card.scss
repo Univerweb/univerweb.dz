@@ -9,6 +9,29 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  &-scroll {
+    @media (width < $bp-md) {
+      grid-auto-flow: column;
+      grid-auto-columns: 95%;
+      overflow-x: auto;
+      overscroll-behavior-inline: contain;
+      scroll-snap-type: inline mandatory;
+      scroll-padding-inline: var(--gutter);
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      margin: calc(var(--spacing-8) * -1) calc(var(--gutter) * -1);
+      padding: var(--spacing-8) var(--gutter);
+
+      > * {
+        scroll-snap-align: start;
+      }
+    }
+
+    @include reduced-motion {
+      scroll-behavior: auto;
+    }
+  }
+
   &-wide {
     @media (min-width: $bp-xxl) {
       margin-inline: calc(50% - var(--container-width-wide) / 2);
@@ -67,6 +90,14 @@
   }
 }
 
+.card-more {
+  place-content: center;
+
+  @media (min-width: $bp-md) {
+    display: none;
+  }
+}
+
 .card-prestation {
   position: relative;
   grid-auto-rows: auto auto 1fr;
@@ -85,7 +116,7 @@
   }
 
   .h3 {
-    margin-top: var(--spacing-32);
+    margin-block-start: var(--spacing-32);
   }
 
   p {
@@ -93,7 +124,7 @@
   }
 
   .more {
-    padding-top: var(--spacing-32);
+    padding-block-start: var(--spacing-32);
   }
 
   a::before {

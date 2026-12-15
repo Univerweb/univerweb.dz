@@ -13,6 +13,10 @@ main {
   &:is(.page-enter-from, .page-leave-to) {
     opacity: 0;
   }
+
+  @include reduced-motion {
+    transition-property: none;
+  }
 }
 
 .hero {
@@ -37,6 +41,10 @@ main {
       display: flex;
     }
   }
+
+  @include reduced-motion {
+    transition-duration: 0s;
+  }
 }
 
 .hero-actions {
@@ -50,6 +58,8 @@ main {
 .error {
   --header-height: 0;
 
-  padding-block: 0;
-  min-height: 100svh;
+  .hero {
+    padding-block: 0;
+    min-height: 100svh;
+  }
 }

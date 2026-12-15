@@ -25,7 +25,7 @@
   }
 
   footer & {
-    max-width: 34rem;
+    max-width: var(--container-width-narrow);
 
     @media (min-width: $bp-md) {
       @include typo(var(--font-size-20));
@@ -75,4 +75,8 @@
     content: '·';
     margin-inline-start: var(--spacing-8);
   }
+}
+
+.icon-accent {
+  fill: var(--accent-color);
 }

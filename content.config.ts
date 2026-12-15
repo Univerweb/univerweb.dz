@@ -2,10 +2,10 @@ import { defineContentConfig, defineCollection, z } from '@nuxt/content'
 
 const Link = z.object({
   label: z.string(),
-  path: z.string().url(),
+  path: z.string(),
 })
 
-const Date = z.object({
+const Dated = z.object({
   createdAt: z.date(),
   updatedAt: z.date(),
 })
@@ -49,7 +49,7 @@ const Testimonial = z.object({
   role: z.string(),
 })
 
-const Project = Date.extend({
+const Project = Dated.extend({
   seoTitle: z.string(),
   about: z.string(),
   challenge: z.string().optional(),
@@ -59,7 +59,7 @@ const Project = Date.extend({
   testimonial: Testimonial.optional(),
 })
 
-const Service = Date.extend({
+const Service = Dated.extend({
   icon: z.string(),
   cta: z.string(),
   alt: z.string(),
@@ -123,7 +123,7 @@ const Contact = Page.extend({
   ),
 })
 
-const Article = Date.extend({
+const Article = Dated.extend({
   alt: z.string(),
   tags: z.array(z.string()),
   author: z.object({
@@ -132,7 +132,7 @@ const Article = Date.extend({
   }).optional(),
 })
 
-const Error = z.object({
+const ErrorPage = z.object({
   headline: z.string(),
   lead: z.string(),
   cta: z.string(),
@@ -281,66 +281,66 @@ export default defineContentConfig({
 
     article_fr: defineCollection({
       type: 'page',
-      source: { include: 'fr/blog/*.md', exclude: ['fr/blog/index.yaml'], prefix: 'blog' },
+      source: { include: 'fr/blog/*.md', prefix: 'blog' },
       schema: Article,
     }),
     article_en: defineCollection({
       type: 'page',
-      source: { include: 'en/blog/*.md', exclude: ['en/blog/index.yaml'] },
+      source: { include: 'en/blog/*.md' },
       schema: Article,
     }),
     article_ar: defineCollection({
       type: 'page',
-      source: { include: 'ar/blog/*.md', exclude: ['ar/blog/index.yaml'] },
+      source: { include: 'ar/blog/*.md' },
       schema: Article,
     }),
 
     legal_fr: defineCollection({
       type: 'page',
       source: { include: 'fr/*.md', prefix: '/' },
-      schema: Date,
+      schema: Dated,
     }),
     legal_en: defineCollection({
       type: 'page',
       source: 'en/*.md',
-      schema: Date,
+      schema: Dated,
     }),
     legal_ar: defineCollection({
       type: 'page',
       source: 'ar/*.md',
-      schema: Date,
+      schema: Dated,
     }),
 
     error_404_fr: defineCollection({
       type: 'page',
       source: 'fr/errors/404.yaml',
-      schema: Error,
+      schema: ErrorPage,
     }),
     error_404_en: defineCollection({
       type: 'page',
       source: 'en/errors/404.yaml',
-      schema: Error,
+      schema: ErrorPage,
     }),
     error_404_ar: defineCollection({
       type: 'page',
       source: 'ar/errors/404.yaml',
-      schema: Error,
+      schema: ErrorPage,
     }),
 
     error_500_fr: defineCollection({
       type: 'page',
       source: 'fr/errors/500.yaml',
-      schema: Error,
+      schema: ErrorPage,
     }),
     error_500_en: defineCollection({
       type: 'page',
       source: 'en/errors/500.yaml',
-      schema: Error,
+      schema: ErrorPage,
     }),
     error_500_ar: defineCollection({
       type: 'page',
       source: 'ar/errors/500.yaml',
-      schema: Error,
+      schema: ErrorPage,
     }),
   },
 })

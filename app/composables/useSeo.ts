@@ -81,13 +81,7 @@ export function useSeo(options: Options) {
     ogImageType,
     twitterCard: 'summary_large_image',
     twitterSite: '@Univerweb',
-    twitterTitle: ogTitle,
-    twitterDescription: description,
-    twitterImage: ogImage,
     twitterImageAlt: ogImageAlt,
-    twitterImageWidth: options.ogImageWidth || defaultOgImageWidth,
-    twitterImageHeight: options.ogImageHeight || defaultOgImageHeight,
-    twitterImageType: ogImageType,
     colorScheme: 'light dark',
     themeColor: computed(() => mode.value === 'dark' ? '#001226' : '#fff'),
     appleMobileWebAppTitle: ogSiteName,
@@ -110,30 +104,32 @@ export function useSeo(options: Options) {
     ],
   })
 
+  const breadcrumbItems = () => {
+    const home = { name: ogSiteName.value, item: localeBaseUrl.value }
+
+    if (pageName === 'home') {
+      return [home]
+    }
+
+    if (pageName === 'legal') {
+      return [home, { name: title(), item: ogUrl }]
+    }
+
+    return [
+      home,
+      { name: t(`navigation.menu.${pageName}`), item: baseUrl(localePath(pageName)) },
+      ...(pageSlug ? [{ name: breadcrumbTitle(), item: ogUrl }] : []),
+    ]
+  }
+
   useSchemaOrg([
     defineWebPage({
       primaryImageOfPage: ogImage,
     }),
 
-    defineBreadcrumb({
-      itemListElement: computed(() => {
-        const home = { name: ogSiteName.value, item: localeBaseUrl.value }
-
-        if (pageName === 'home') {
-          return [home]
-        }
-
-        if (pageName === 'legal') {
-          return [home, { name: title(), item: ogUrl }]
-        }
-
-        return [
-          home,
-          { name: t(`navigation.menu.${pageName}`), item: baseUrl(localePath(pageName)) },
-          ...(pageSlug ? [{ name: breadcrumbTitle(), item: ogUrl }] : []),
-        ]
-      }),
-    }),
+    defineBreadcrumb(computed(() => ({
+      itemListElement: breadcrumbItems(),
+    }))),
   ])
 
   return { ogImage }

@@ -27,21 +27,10 @@ useSchemaOrg([
 
 <template>
   <main v-if="agence">
-    <section class="container columns-1" aria-labelledby="intro-title">
-      <h1 id="intro-title">
-        {{ agence.headline }}
-      </h1>
-      <p class="lead">
-        {{ agence.lead }}
-      </p>
-    </section>
+    <PageHero :headline="agence.headline" :lead="agence.lead" />
 
     <section class="container" aria-labelledby="method-title">
-      <div class="columns-1">
-        <h2 id="method-title">
-          {{ agence.method.headline }}
-        </h2>
-      </div>
+      <SectionHeader id="method-title" :headline="agence.method.headline" />
       <ol class="columns-4">
         <li v-for="(method, index) in agence.method.list" :key="index" class="big-count">
           <h3>{{ method.title }}</h3>
@@ -53,14 +42,10 @@ useSchemaOrg([
     </section>
 
     <section class="container" aria-labelledby="choose-title">
-      <div class="columns-1">
-        <h2 id="choose-title">
-          {{ agence.choose.headline }}
-        </h2>
-      </div>
+      <SectionHeader id="choose-title" :headline="agence.choose.headline" />
       <div class="columns-2">
         <div v-for="(choose, index) in agence.choose.list" :key="index">
-          <component :is="choose.icon" fill="var(--accent-color)" />
+          <component :is="choose.icon" class="icon-accent" />
           <h3>{{ choose.title }}</h3>
           <p>
             {{ withYears(choose.description) }}

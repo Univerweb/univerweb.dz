@@ -24,15 +24,18 @@ const { copy, copied } = useClipboard()
               </span>
             </Transition>
             <IconShare />
+            <span class="visually-hidden" aria-live="polite">
+              {{ copied ? t('actions.copy') : '' }}
+            </span>
           </button>
         </li>
         <li>
-          <a :href="`https://x.com/intent/tweet?text=${encodeURIComponent(title)}%20${path}`" rel="noopener noreferrer" target="_blank" :aria-label="t('ariaLabels.x')">
+          <a :href="`https://x.com/intent/tweet?text=${encodeURIComponent(title)}%20${encodeURIComponent(path)}`" rel="noopener noreferrer" target="_blank" :aria-label="t('ariaLabels.x')">
             <IconX />
           </a>
         </li>
         <li>
-          <a :href="`https://www.linkedin.com/sharing/share-offsite/?url=${path}`" rel="noopener noreferrer" target="_blank" :aria-label="t('ariaLabels.linkedIn')">
+          <a :href="`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(path)}`" rel="noopener noreferrer" target="_blank" :aria-label="t('ariaLabels.linkedIn')">
             <IconLinkedIn />
           </a>
         </li>

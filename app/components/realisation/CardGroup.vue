@@ -4,6 +4,7 @@ const props = defineProps<{
   headlineTag?: string
   titleTag?: string
   priority?: boolean
+  slider?: boolean
   realisations: {
     headline: string
     lead: string
@@ -14,53 +15,22 @@ const props = defineProps<{
   }
 }>()
 
-const { path } = useRoute()
-const { locale } = useI18n()
-
-const { data: projects } = await useAsyncData(
-  `projects-${path}`,
-  async () => {
-    const [translated, common] = await Promise.all([
-      queryCollection(`project_${locale.value}`)
-        .select('path', 'stem', 'title', 'description', 'createdAt', 'updatedAt')
-        .order('stem', 'DESC')
-        .limit(props.limit || 0)
-        .all(),
-      queryCollection('project')
-        .select('path', 'category', 'tags')
-        .all(),
-    ])
-
-    const commonMap = new Map(common.map(item => [item.path.split('/').pop(), item]))
-
-    const filteredTranslated = translated.filter((translatedData) => {
-      const slug = translatedData.path.split('/').pop()
-      return commonMap.has(slug)
-    })
-
-    return filteredTranslated.map((translatedData) => {
-      const slug = translatedData.path.split('/').pop()
-      const commonData = commonMap.get(slug)!
-
-      return { translated: translatedData, common: commonData }
-    })
-  },
-  { watch: [locale] },
-)
+const { data: projects } = await useProjects(props.limit)
+const { active, goTo } = useSlider()
+const slides = computed(() => (projects.value?.length || 0) + (props.slider && props.realisations.cta ? 1 : 0))
 </script>
 
 <template>
   <section id="realisations" class="container" aria-labelledby="realisations-title">
-    <div class="columns-1">
-      <component :is="headlineTag || 'h1'" id="realisations-title" class="h1">
-        {{ realisations.headline }}
-      </component>
-      <p class="lead">
-        {{ realisations.lead }}
-      </p>
-    </div>
+    <SectionHeader
+      id="realisations-title"
+      :tag="headlineTag || 'h1'"
+      :headline="realisations.headline"
+      :lead="realisations.lead"
+      large
+    />
 
-    <div class="card-group">
+    <div ref="list" :class="['card-group', { 'card-group-scroll': slider }]">
       <RealisationCard
         v-for="(card, index) in projects"
         :key="card.translated.path"
@@ -68,7 +38,9 @@ const { data: projects } = await useAsyncData(
         :title-tag="titleTag || 'h2'"
         :priority="priority && index === 0"
       />
+      <AppMoreCard v-if="slider && realisations.cta" :path="realisations.cta.path" :label="realisations.cta.label" />
     </div>
+    <AppSliderDots v-if="slider && slides" :count="slides" :active @select="goTo" />
 
     <LazyAppMore v-if="realisations.cta" :path="realisations.cta.path" :label="realisations.cta.label" />
   </section>
