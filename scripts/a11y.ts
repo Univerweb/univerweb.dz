@@ -87,6 +87,8 @@ for (const scheme of schemes) {
     for (let path = queue.shift(); path; path = queue.shift()) {
       await page.goto(base + path, { waitUntil: 'networkidle' })
       await page.waitForTimeout(300)
+      await page.waitForFunction(scheme => document.documentElement.classList.contains(scheme), scheme)
+      await page.evaluate(() => Promise.allSettled(document.getAnimations().map(animation => animation.finished)))
       const { violations } = await new AxeBuilder({ page }).withTags(tags).analyze()
       for (const violation of violations) {
         const nodes = violation.nodes.filter(node => !(violation.id === cardLinksNamedByTitle.rule && cardLinksNamedByTitle.html.test(node.html)))
