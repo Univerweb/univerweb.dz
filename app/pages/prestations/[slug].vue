@@ -4,7 +4,7 @@ const { locale, t } = useI18n()
 const localePath = useLocalePath()
 const { baseUrl } = useUrl()
 
-const [{ data: service }, { data: related }] = await Promise.all([
+const [{ data: service }, { data: services }] = await Promise.all([
   useAsyncData(
     () => `service-${locale.value}-${slug}`,
     () => queryCollection(`service_${locale.value}`)
@@ -14,15 +14,10 @@ const [{ data: service }, { data: related }] = await Promise.all([
     { watch: [locale] },
   ),
 
-  useAsyncData(
-    () => `service-related-${locale.value}-${slug}`,
-    () => queryCollection(`service_${locale.value}`)
-      .select('icon', 'title', 'description', 'cta', 'path')
-      .where('path', '<>', path)
-      .all(),
-    { watch: [locale] },
-  ),
+  useServices(),
 ])
+
+const related = computed(() => services.value?.filter(item => item.path !== path))
 
 if (!service.value) {
   throw createError({

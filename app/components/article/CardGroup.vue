@@ -14,17 +14,7 @@ const props = defineProps<{
   }
 }>()
 
-const { locale } = useI18n()
-
-const { data: articles } = await useAsyncData(
-  () => `articles-${locale.value}-${props.limit || 'all'}`,
-  () => queryCollection(`article_${locale.value}`)
-    .select('path', 'stem', 'title', 'description', 'createdAt', 'updatedAt', 'alt', 'tags', 'author')
-    .order('stem', 'DESC')
-    .limit(props.limit || 0)
-    .all(),
-  { watch: [locale] },
-)
+const { data: articles } = await useArticles(props.limit)
 </script>
 
 <template>
