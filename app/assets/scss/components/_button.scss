@@ -63,11 +63,11 @@
   }
 
   p + & {
-    margin-top: var(--spacing-16);
+    margin-block-start: var(--spacing-16);
   }
 
   .lead + & {
-    margin-top: var(--spacing-32);
+    margin-block-start: var(--spacing-32);
   }
 
   &:is(:hover, :focus-visible) {

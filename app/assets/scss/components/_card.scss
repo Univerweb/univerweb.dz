@@ -85,7 +85,7 @@
   }
 
   .h3 {
-    margin-top: var(--spacing-32);
+    margin-block-start: var(--spacing-32);
   }
 
   p {
@@ -93,7 +93,7 @@
   }
 
   .more {
-    padding-top: var(--spacing-32);
+    padding-block-start: var(--spacing-32);
   }
 
   a::before {

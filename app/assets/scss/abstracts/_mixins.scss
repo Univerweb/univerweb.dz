@@ -25,11 +25,11 @@
   }
 
   @if $margin-top {
-    margin-top: $margin-top;
+    margin-block-start: $margin-top;
   }
 
   @if $margin-bottom {
-    margin-bottom: $margin-bottom;
+    margin-block-end: $margin-bottom;
   }
 }
 
@@ -55,7 +55,7 @@
 @mixin link-line {
   @include transition(background-size);
 
-  padding-bottom: var(--link-line-thickness);
+  padding-block-end: var(--link-line-thickness);
   background-image: linear-gradient(var(--accent-color), var(--accent-color));
   background-repeat: no-repeat;
   background-position: var(--transform-origin-start) 100%;
@@ -72,7 +72,7 @@
 
   content: '';
   position: absolute;
-  top: 50%;
+  inset-block-start: 50%;
   width: 0.0625rem;
   height: 0.625rem;
   background-color: var(--border-color);
