@@ -14,26 +14,7 @@ const props = defineProps<{
   }
 }>()
 
-const { locale } = useI18n()
-
-const { data: projects } = await useAsyncData(
-  () => `projects-${locale.value}-${props.limit || 'all'}`,
-  async () => {
-    const [translated, common] = await Promise.all([
-      queryCollection(`project_${locale.value}`)
-        .select('path', 'stem', 'title', 'description', 'createdAt', 'updatedAt')
-        .order('stem', 'DESC')
-        .limit(props.limit || 0)
-        .all(),
-      queryCollection('project')
-        .select('path', 'category', 'tags')
-        .all(),
-    ])
-
-    return mergeProjects(translated, common)
-  },
-  { watch: [locale] },
-)
+const { data: projects } = await useProjects(props.limit)
 </script>
 
 <template>

@@ -3,7 +3,7 @@ import type { Collections } from '@nuxt/content'
 
 defineProps<{
   card: {
-    translated: Pick<Collections['project_fr' | 'project_en' | 'project_ar'], 'path' | 'title' | 'description' | 'createdAt' | 'updatedAt'>
+    translated: Pick<Collections['project_fr' | 'project_en' | 'project_ar'], 'path' | 'title'>
     common: Pick<Collections['project'], 'category' | 'tags'>
   }
   titleTag: string

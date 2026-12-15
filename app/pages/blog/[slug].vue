@@ -3,7 +3,6 @@ const { path, params: { slug } } = useRoute()
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
 const { baseUrl } = useUrl()
-const head = useLocaleHead()
 
 const [{ data: article }, { data: surround }] = await Promise.all([
   useAsyncData(
@@ -77,27 +76,9 @@ useSchemaOrg([
         </template>
 
         <dl class="meta">
-          <div>
-            <dt>{{ t('blog.createdAt') }}&nbsp;</dt>
-            <dd>
-              <NuxtTime
-                :datetime="article.createdAt"
-                :locale="head.htmlAttrs.lang"
-                :date-style="locale === 'ar' ? 'long' : 'medium'"
-              />
-            </dd>
-          </div>
+          <AppDate :label="t('blog.createdAt')" :date="article.createdAt" />
 
-          <div v-if="article.createdAt !== article.updatedAt">
-            <dt>{{ t('blog.updatedAt') }}&nbsp;</dt>
-            <dd>
-              <NuxtTime
-                :datetime="article.updatedAt"
-                :locale="head.htmlAttrs.lang"
-                :date-style="locale === 'ar' ? 'long' : 'medium'"
-              />
-            </dd>
-          </div>
+          <AppDate v-if="article.createdAt !== article.updatedAt" :label="t('blog.updatedAt')" :date="article.updatedAt" />
 
           <div>
             <dt>{{ t('blog.author') }}&nbsp;</dt>

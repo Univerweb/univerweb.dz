@@ -5,13 +5,7 @@ const { t, locale, finalizePendingLocaleChange } = useI18n()
 const { baseUrl } = useUrl()
 const config = useRuntimeConfig()
 
-const { data: contact } = useAsyncData(
-  () => `organization-${locale.value}`,
-  () => queryCollection(`contact_${locale.value}`)
-    .select('address', 'platforms')
-    .first(),
-  { watch: [locale] },
-)
+const { data: contact } = useContact()
 
 useSchemaOrg([
   defineOrganization(computed(() => ({

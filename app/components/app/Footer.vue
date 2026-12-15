@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const { t, locale } = useI18n()
+const { t } = useI18n()
 const config = useRuntimeConfig()
 const year = ref(new Date().getFullYear())
 
@@ -7,13 +7,7 @@ onMounted(() => {
   year.value = new Date().getFullYear()
 })
 
-const { data: contact } = await useAsyncData(
-  () => `footer-${locale.value}`,
-  () => queryCollection(`contact_${locale.value}`)
-    .select('footer', 'address', 'platforms')
-    .first(),
-  { watch: [locale] },
-)
+const { data: contact } = await useContact()
 </script>
 
 <template>
