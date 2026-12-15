@@ -1,7 +1,5 @@
 <script setup lang="ts">
 const { locale } = useI18n()
-const { baseUrl } = useUrl()
-const { path } = useRoute()
 
 const { data: prestations } = await useAsyncData(
   () => `prestations-${locale.value}`,
@@ -17,27 +15,9 @@ useSeo({
   description: () => prestations.value!.description,
 })
 
-const { data: items } = await useAsyncData(
-  () => `prestations-items-${locale.value}`,
-  () => queryCollection(`service_${locale.value}`)
-    .select('path', 'title')
-    .all(),
-  { watch: [locale] },
-)
+const { data: services } = await useServices()
 
-useSchemaOrg([
-  defineWebPage({
-    '@type': 'CollectionPage',
-    'mainEntity': { '@id': `${baseUrl(path)}#itemlist` },
-  }),
-  defineItemList(computed(() => ({
-    '@id': `${baseUrl(path)}#itemlist`,
-    'itemListElement': (items.value ?? []).map(item => ({
-      name: item.title,
-      url: baseUrl(item.path),
-    })),
-  }))),
-])
+useItemList(services)
 </script>
 
 <template>

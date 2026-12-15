@@ -1,4 +1,5 @@
 @use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
 
 :root {
   --night: oklch(18% 0.05 250deg);
@@ -59,6 +60,7 @@
   --spacing-96: 6rem;
   --spacing-144: 9rem;
 
+  --bp-md: #{$bp-md};
   --header-height: 4.5rem;
   --container-width: 100%;
   --container-width-narrow: 34rem;
@@ -121,5 +123,9 @@
 
   @media (min-width: $bp-xl) {
     --container-width: 75rem;
+  }
+
+  @include reduced-motion {
+    --duration-stagger: 0s;
   }
 }

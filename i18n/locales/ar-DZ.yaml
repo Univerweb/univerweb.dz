@@ -19,7 +19,7 @@ navigation:
 ariaLabels:
   langSwitch: Choisir le français
   scrollToProjects: الانتقال إلى قسم المشاريع
-  viewProject: عرض مشروع {client}
+  viewProject: 'عرض المشروع: {client}'
   theme:
     light: تفعيل الوضع الفاتح
     dark: تفعيل الوضع الداكن

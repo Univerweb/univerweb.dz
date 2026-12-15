@@ -33,7 +33,7 @@
 @keyframes tooltip-lang {
   0% {
     opacity: 0;
-    transform: translateX(20%);
+    transform: translateX(var(--tooltip-shift));
   }
 
   30%,
@@ -44,7 +44,7 @@
 
   100% {
     opacity: 0;
-    transform: translateX(-20%);
+    transform: translateX(calc(var(--tooltip-shift) * -1));
   }
 }
 

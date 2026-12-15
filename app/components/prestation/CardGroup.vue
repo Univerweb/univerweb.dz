@@ -9,15 +9,7 @@ defineProps<{
   }
 }>()
 
-const { locale } = useI18n()
-
-const { data: services } = await useAsyncData(
-  () => `services-${locale.value}`,
-  () => queryCollection(`service_${locale.value}`)
-    .select('icon', 'title', 'description', 'cta', 'path')
-    .all(),
-  { watch: [locale] },
-)
+const { data: services } = await useServices()
 </script>
 
 <template>

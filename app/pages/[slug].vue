@@ -2,13 +2,12 @@
 const { path, params: { slug } } = useRoute()
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
-const head = useLocaleHead()
 
 const { data: legal } = await useAsyncData(
   () => `legal-${locale.value}-${slug}`,
   () => queryCollection(`legal_${locale.value}`)
     .select('title', 'description', 'createdAt', 'updatedAt', 'body')
-    .path(computed(() => localePath(path)).value)
+    .path(localePath(path))
     .first(),
   { watch: [locale] },
 )
@@ -47,27 +46,9 @@ useSchemaOrg([
         </h1>
 
         <dl class="meta">
-          <div v-if="legal.createdAt === legal.updatedAt">
-            <dt>{{ t('blog.createdAt') }}&nbsp;</dt>
-            <dd>
-              <NuxtTime
-                :datetime="legal.createdAt"
-                :locale="head.htmlAttrs.lang"
-                :date-style="locale === 'ar' ? 'long' : 'medium'"
-              />
-            </dd>
-          </div>
+          <AppDate v-if="legal.createdAt === legal.updatedAt" :label="t('blog.createdAt')" :date="legal.createdAt" />
 
-          <div v-else>
-            <dt>{{ t('blog.updatedAt') }}&nbsp;</dt>
-            <dd>
-              <NuxtTime
-                :datetime="legal.updatedAt"
-                :locale="head.htmlAttrs.lang"
-                :date-style="locale === 'ar' ? 'long' : 'medium'"
-              />
-            </dd>
-          </div>
+          <AppDate v-else :label="t('blog.updatedAt')" :date="legal.updatedAt" />
         </dl>
       </header>
 

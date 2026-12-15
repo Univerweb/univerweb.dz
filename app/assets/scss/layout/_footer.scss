@@ -23,6 +23,10 @@ footer {
   a:not(.link):is(:hover, :focus-visible) {
     text-decoration: underline;
   }
+
+  @include reduced-motion {
+    transition-duration: 0s;
+  }
 }
 
 .mobile {

@@ -20,7 +20,7 @@
 
     position: relative;
     width: fit-content;
-    padding-bottom: 0;
+    padding-block-end: 0;
     background-image: none;
 
     > span {
@@ -57,7 +57,7 @@
       position: absolute;
       color: var(--text-color-muted);
       inset-block-start: -1.125rem;
-      padding-bottom: var(--spacing-4);
+      padding-block-end: var(--spacing-4);
       width: max-content;
     }
 

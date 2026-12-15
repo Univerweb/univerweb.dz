@@ -8,7 +8,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-12);
-    margin-top: var(--spacing-12);
+    margin-block-start: var(--spacing-12);
     color: var(--text-color-heading);
 
     li {
@@ -29,57 +29,37 @@
       @include transition(color);
 
       display: flex;
-      margin-bottom: var(--spacing-32);
+      margin-block-end: var(--spacing-32);
       color: var(--text-color-heading);
 
       path {
         @include transition(fill);
       }
-
-      :root.dark & svg:not(.brand-colors) {
-        path:not([fill^='url'], [fill='#fff']) {
-          fill: currentcolor;
-        }
-      }
-
-      :root.dark & .logo-clinique-aya path[fill^='url'] {
-        fill: transparent;
-      }
-
-      :root.dark & svg.logo-ets-ouar {
-        path[fill='#fff'] {
-          fill: var(--background-color);
-        }
-
-        path[fill='#fab900'] {
-          fill: #fab900;
-        }
-      }
     }
 
     section + section {
-      margin-top: var(--spacing-48);
+      margin-block-start: var(--spacing-48);
     }
 
     > .link {
       display: inline-block;
-      margin-top: var(--spacing-32);
+      margin-block-start: var(--spacing-32);
     }
 
     > .offline {
-      margin-top: var(--spacing-32);
+      margin-block-start: var(--spacing-32);
     }
   }
 
   @media (min-width: $bp-lg) {
     article .inner:not(.story) {
       position: sticky;
-      top: var(--spacing-responsive);
+      inset-block-start: var(--spacing-responsive);
     }
 
     .columns-split:has(.story) .preview {
       position: sticky;
-      top: var(--spacing-responsive);
+      inset-block-start: var(--spacing-responsive);
       align-self: start;
       height: calc(
         100svh - var(--header-height) - var(--spacing-responsive) * 2
@@ -123,5 +103,25 @@
     @include transition(box-shadow);
 
     box-shadow: 0 0 2.5rem 0 var(--shadow-color);
+  }
+}
+
+:root.dark .realisations .story .client-logo {
+  svg:not(.brand-colors) path:not([fill^='url'], [fill='#fff']) {
+    fill: currentcolor;
+  }
+
+  .logo-clinique-aya path[fill^='url'] {
+    fill: transparent;
+  }
+
+  svg.logo-ets-ouar {
+    path[fill='#fff'] {
+      fill: var(--background-color);
+    }
+
+    path[fill='#fab900'] {
+      fill: #fab900;
+    }
   }
 }

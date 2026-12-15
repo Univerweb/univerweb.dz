@@ -12,7 +12,7 @@ const props = defineProps<{
 const { locale, t } = useI18n()
 
 const { data: items } = await useAsyncData(
-  () => `testimonials-${locale.value}`,
+  () => `testimonials-${locale.value}-${props.limit || 'all'}-${props.order || 'desc'}`,
   async () => {
     const projects = await queryCollection(`project_${locale.value}`)
       .select('path', 'title', 'testimonial')

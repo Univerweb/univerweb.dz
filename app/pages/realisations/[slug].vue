@@ -36,7 +36,6 @@ if (!project.value) {
 }
 
 const hasStory = computed(() => Boolean(project.value!.challenge && project.value!.solution?.length))
-const onlineFrom = computed(() => new Date(project.value!.createdAt).getUTCFullYear())
 
 const { yearsSince } = useYears()
 const online = useState(`online-${slug}`, () => yearsSince(project.value!.createdAt))
@@ -80,7 +79,7 @@ const { data: related } = await useAsyncData(
   async () => {
     const [translated, common] = await Promise.all([
       queryCollection(`project_${locale.value}`)
-        .select('path', 'title', 'description', 'createdAt', 'updatedAt')
+        .select('path', 'title')
         .where('path', '<>', path)
         .all(),
       queryCollection('project')
@@ -171,20 +170,10 @@ const { data: surround } = await useAsyncData(
                 {{ result }}
               </p>
             </SectionLabeled>
-            <a v-if="project.website" :href="project.website" class="link">
-              {{ t('actions.visit') }}
-            </a>
-            <p v-else-if="project.offline" class="label offline">
-              {{ t('realisation.offline', { from: onlineFrom, to: project.offline }) }}
-            </p>
+            <RealisationWebsite :website="project.website" :offline="project.offline" :created-at="project.createdAt" />
           </div>
           <SectionLabeled v-else id="about-company" class="inner" :label="t('headings.about', { client: project.title })" :text="project.about">
-            <a v-if="project.website" :href="project.website" class="link">
-              {{ t('actions.visit') }}
-            </a>
-            <p v-else-if="project.offline" class="label offline">
-              {{ t('realisation.offline', { from: onlineFrom, to: project.offline }) }}
-            </p>
+            <RealisationWebsite :website="project.website" :offline="project.offline" :created-at="project.createdAt" />
           </SectionLabeled>
         </div>
         <AppPicture
@@ -193,6 +182,9 @@ const { data: surround } = await useAsyncData(
           :alt="t('alt.preview', { client: project.title })"
           sizes="304px xs:354px sm:697px md:921px lg:522px xl:687px"
           class="preview"
+          tabindex="0"
+          role="region"
+          :aria-label="t('alt.preview', { client: project.title })"
         />
       </div>
 
