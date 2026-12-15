@@ -4,10 +4,6 @@
 main {
   @include transition(transform);
 
-  @include reduced-motion {
-    transition-property: none;
-  }
-
   transform: translateY(var(--header-height));
 
   &:is(.page-enter-active, .page-leave-active) {
@@ -17,14 +13,14 @@ main {
   &:is(.page-enter-from, .page-leave-to) {
     opacity: 0;
   }
-}
-
-.hero {
-  @include transition(min-height);
 
   @include reduced-motion {
     transition-property: none;
   }
+}
+
+.hero {
+  @include transition(min-height);
 
   padding-block-end: 0;
   display: grid;
@@ -44,6 +40,10 @@ main {
     @media (min-width: $bp-md) {
       display: flex;
     }
+  }
+
+  @include reduced-motion {
+    transition-duration: 0s;
   }
 }
 

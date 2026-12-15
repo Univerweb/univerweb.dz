@@ -116,10 +116,6 @@ header:has(nav) {
     opacity: 0;
     transform: translateY(-0.5rem);
 
-    @include reduced-motion {
-      transform: none;
-    }
-
     .menu-open &,
     .menu-closing & {
       transition-property: visibility, opacity, transform, background-size;
@@ -157,6 +153,10 @@ header:has(nav) {
     &.active {
       background-size: 100% var(--link-line-thickness);
       animation: none;
+    }
+
+    @include reduced-motion {
+      transform: none;
     }
   }
 }
@@ -208,10 +208,6 @@ header:has(nav) {
 
   @include typo(var(--font-size-12), $line-height: var(--line-height-snug));
 
-  @include reduced-motion {
-    --tooltip-shift: 0%;
-  }
-
   position: absolute;
   inset-block-start: 50%;
   inset-inline-end: calc(100% + var(--spacing-8));
@@ -230,6 +226,10 @@ header:has(nav) {
         animation-direction: reverse;
       }
     }
+  }
+
+  @include reduced-motion {
+    --tooltip-shift: 0%;
   }
 }
 
@@ -253,10 +253,6 @@ header:has(nav) {
 
 .toggle-menu {
   --toggle-duration: var(--duration-slow);
-
-  @include reduced-motion {
-    --toggle-duration: 0s;
-  }
 
   display: grid;
   row-gap: 0.4063rem;
@@ -295,5 +291,9 @@ header:has(nav) {
     .menu-open & {
       animation: toggle-bottom-scale var(--toggle-duration) forwards;
     }
+  }
+
+  @include reduced-motion {
+    --toggle-duration: 0s;
   }
 }

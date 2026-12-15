@@ -26,13 +26,10 @@
 
 .btn {
   --icon-shift: 0.5rem;
+  --icon-drop: 2.5rem;
 
   @include typo($weight: 500, $line-height: var(--line-height-snug));
   @include transition(background-color, color);
-
-  @include reduced-motion {
-    --icon-shift: 0rem;
-  }
 
   display: flex;
   align-items: center;
@@ -134,16 +131,17 @@
   }
 
   &-icon:is(:hover, :focus-visible) svg {
-    transform: translateY(calc(var(--icon-shift) * 5));
+    transform: translateY(var(--icon-drop));
+  }
+
+  @include reduced-motion {
+    --icon-shift: 0rem;
+    --icon-drop: 0rem;
   }
 }
 
 .skip-link {
   @include transition(background-color, color, transform);
-
-  @include reduced-motion {
-    transition-property: background-color, color;
-  }
 
   position: absolute;
   inset-block-start: 0.8125rem;
@@ -153,5 +151,9 @@
 
   &:focus-visible {
     transform: translateY(0);
+  }
+
+  @include reduced-motion {
+    transition-property: background-color, color;
   }
 }
