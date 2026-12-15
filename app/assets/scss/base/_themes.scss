@@ -1,4 +1,5 @@
 @use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
 
 :root {
   --night: oklch(18% 0.05 250deg);
@@ -122,5 +123,9 @@
 
   @media (min-width: $bp-xl) {
     --container-width: 75rem;
+  }
+
+  @include reduced-motion {
+    --duration-stagger: 0s;
   }
 }

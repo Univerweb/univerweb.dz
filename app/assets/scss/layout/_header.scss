@@ -154,6 +154,10 @@ header:has(nav) {
       background-size: 100% var(--link-line-thickness);
       animation: none;
     }
+
+    @include reduced-motion {
+      transform: none;
+    }
   }
 }
 
@@ -200,6 +204,8 @@ header:has(nav) {
 }
 
 .tooltip-lang {
+  --tooltip-shift: 20%;
+
   @include typo(var(--font-size-12), $line-height: var(--line-height-snug));
 
   position: absolute;
@@ -221,6 +227,10 @@ header:has(nav) {
       }
     }
   }
+
+  @include reduced-motion {
+    --tooltip-shift: 0%;
+  }
 }
 
 .toggle-theme {
@@ -234,10 +244,16 @@ header:has(nav) {
   &-leave-to {
     transform: scaleY(0);
     opacity: 0;
+
+    @include reduced-motion {
+      transform: none;
+    }
   }
 }
 
 .toggle-menu {
+  --toggle-duration: var(--duration-slow);
+
   display: grid;
   row-gap: 0.4063rem;
   align-content: center;
@@ -253,27 +269,31 @@ header:has(nav) {
   }
 
   .top {
-    animation: toggle-top var(--duration-slow) forwards;
+    animation: toggle-top var(--toggle-duration) forwards;
 
     .menu-open & {
-      animation: toggle-top-scale var(--duration-slow) forwards;
+      animation: toggle-top-scale var(--toggle-duration) forwards;
     }
   }
 
   .middle {
-    animation: toggle-middle var(--duration-slow) forwards;
+    animation: toggle-middle var(--toggle-duration) forwards;
     transform-origin: var(--transform-origin-start);
 
     .menu-open & {
-      animation: toggle-middle-scale var(--duration-slow) forwards;
+      animation: toggle-middle-scale var(--toggle-duration) forwards;
     }
   }
 
   .bottom {
-    animation: toggle-bottom var(--duration-slow) forwards;
+    animation: toggle-bottom var(--toggle-duration) forwards;
 
     .menu-open & {
-      animation: toggle-bottom-scale var(--duration-slow) forwards;
+      animation: toggle-bottom-scale var(--toggle-duration) forwards;
     }
+  }
+
+  @include reduced-motion {
+    --toggle-duration: 0s;
   }
 }

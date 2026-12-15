@@ -13,6 +13,10 @@ main {
   &:is(.page-enter-from, .page-leave-to) {
     opacity: 0;
   }
+
+  @include reduced-motion {
+    transition-property: none;
+  }
 }
 
 .hero {
@@ -36,6 +40,10 @@ main {
     @media (min-width: $bp-md) {
       display: flex;
     }
+  }
+
+  @include reduced-motion {
+    transition-duration: 0s;
   }
 }
 

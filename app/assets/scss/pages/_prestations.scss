@@ -41,6 +41,10 @@
       p {
         margin-block-end: var(--spacing-12);
       }
+
+      @include reduced-motion {
+        transition-duration: 0s;
+      }
     }
   }
 
@@ -67,6 +71,10 @@
       &.expanded,
       &.expanded + span {
         transform: rotate(180deg);
+      }
+
+      @include reduced-motion {
+        transition-duration: 0s;
       }
     }
   }
