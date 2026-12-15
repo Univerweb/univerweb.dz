@@ -73,7 +73,8 @@
     margin-block-start: var(--spacing-32);
   }
 
-  &:is(:hover, :focus-visible) {
+  &:is(:hover, :focus-visible),
+  .card-more:is(:hover, :focus-visible) & {
     background-color: var(--accent-color);
     color: var(--text-color-on-accent);
   }
@@ -109,7 +110,8 @@
     transform: rotate(180deg);
   }
 
-  &:is(:hover, :focus-visible) svg {
+  &:is(:hover, :focus-visible) svg,
+  .card-more:is(:hover, :focus-visible) & svg {
     transform: translateX(var(--icon-shift));
     color: var(--text-color-on-accent);
 

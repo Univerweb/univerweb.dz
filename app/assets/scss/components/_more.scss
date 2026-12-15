@@ -1,4 +1,12 @@
+@use '../abstracts/variables' as *;
+
 .more {
   display: grid;
   padding-block-start: var(--spacing-16);
+}
+
+.card-group-scroll ~ .more {
+  @media (width < $bp-md) {
+    display: none;
+  }
 }
