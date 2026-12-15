@@ -64,3 +64,26 @@ choose:
       description:
         'We build our sites with proven, well-supported tools and update them
         regularly: they stay secure and fast for years after launch.'
+
+founder:
+  headline: The Founder
+  bio:
+    - 'I was still a marketing student at the University of Algiers when I
+      co-founded a communications agency. I initially built its website, my very
+      first, with Corel R.A.V.E., an animation program that was never meant for
+      it. Its limits led me to Adobe Flash, and that is where my love of the web
+      was born.'
+    - 'In 2011, I founded Univerweb to have the freedom to do only what I love.
+      I could have started yet another agency that does everything. But the web
+      was all I cared about. Since then, Flash has given way to HTML and CSS,
+      then to Drupal and Nuxt. The tools change, the passion stays.'
+    - 'I refuse to compromise, down to the smallest detail: the text that
+      describes each image to blind or visually impaired people, the animation
+      of the menu icon on phones. Nor do I take the easy way: no two of our
+      websites look alike; what I learn on a new project sometimes benefits
+      websites already online.'
+    - 'Away from the screen, I play guitar, take photos, and never miss a
+      Formula 1 Grand Prix. But typography never leaves me: I sometimes watch an
+      ad just for its fonts.'
+  name: Houssem Nedjar
+  role: Founder

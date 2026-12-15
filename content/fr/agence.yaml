@@ -65,3 +65,26 @@ choose:
         'Nous construisons nos sites avec des outils éprouvés et suivis, et les
         mettons à jour régulièrement : ils restent sûrs et rapides des années
         après leur mise en ligne.'
+
+founder:
+  headline: Le fondateur
+  bio:
+    - 'J’étais encore étudiant en marketing à l’Université d’Alger quand j’ai
+      cofondé une agence de communication. Son site, mon tout premier, je l’ai
+      d’abord réalisé avec Corel R.A.V.E., un logiciel d’animation qui n’avait
+      jamais été pensé pour ça. Ses limites m’ont mené vers Adobe Flash, et
+      c’est là qu’est né mon goût pour le web.'
+    - 'En 2011, j’ai fondé Univerweb pour avoir la liberté de ne faire que ce
+      que j’aime. J’aurais pu créer une agence de plus, qui fait de tout. Mais
+      seul le web m’intéressait. Depuis, Flash a laissé place au HTML et au CSS,
+      puis à Drupal et à Nuxt. Les outils changent, la passion reste.'
+    - 'Je refuse le compromis, même sur le moindre détail : le texte qui décrit
+      chaque image aux personnes aveugles ou malvoyantes, l’animation de l’icône
+      du menu sur téléphone. Je ne cherche pas non plus la facilité : aucun de
+      nos sites ne ressemble à un autre ; ce que j’apprends sur un nouveau
+      projet profite parfois aux sites déjà en ligne.'
+    - 'Loin des écrans, je joue de la guitare, je fais de la photo et je ne
+      manque pas un Grand Prix de Formule 1. Mais la typographie ne me quitte
+      jamais : il m’arrive de regarder une publicité pour ses seules polices.'
+  name: Houssem Nedjar
+  role: Fondateur
