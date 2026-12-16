@@ -126,6 +126,7 @@ services:
     name: Hébergement web
 
 alt:
+  founder: Portrait de Houssem Nedjar, fondateur d’Univerweb.
   banner:
     Bannière du site web de {client}, montrant notamment son logo et son menu de
     navigation.
