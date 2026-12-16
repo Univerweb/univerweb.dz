@@ -69,7 +69,7 @@ useSchemaOrg([
             {{ agence.founder.name }}
           </span>
           <span>
-            {{ t('testimonial.byline', { role: agence.founder.role, company: t('site.name') }) }}
+            {{ t('site.byline', { role: agence.founder.role, company: t('site.name') }) }}
           </span>
         </p>
       </div>

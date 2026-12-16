@@ -5,6 +5,7 @@ site:
   name: '@:nuxtSiteConfig.name'
   logo: 'شعار @:nuxtSiteConfig.name'
   founderJobTitle: المؤسس والمدير
+  byline: '{role}، {company}'
 
 navigation:
   menu:
@@ -134,9 +135,6 @@ blog:
   createdAt: نُشر في
   updatedAt: آخر تحديث في
   author: بقلم
-
-testimonial:
-  byline: '{role}، {company}'
 
 realisation:
   offline: كان الموقع متاحًا على الإنترنت من {from} إلى {to}
