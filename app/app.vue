@@ -3,9 +3,14 @@ const head = useLocaleHead()
 const { y } = useWindowScroll()
 const { t, locale, finalizePendingLocaleChange } = useI18n()
 const { baseUrl } = useUrl()
+const img = useImage()
 const config = useRuntimeConfig()
 
 const { data: contact } = useContact()
+
+const founderImage = img(founder.image, { format: 'jpg', width: 864, height: 1152 })
+
+prerenderRoutes(founderImage)
 
 useSchemaOrg([
   defineOrganization(computed(() => ({
@@ -31,6 +36,7 @@ useSchemaOrg([
       'name': founder.name,
       'alternateName': founder.alternateName,
       'jobTitle': t('site.founderJobTitle'),
+      'image': baseUrl(founderImage),
       'sameAs': founder.sameAs,
     },
   }))),

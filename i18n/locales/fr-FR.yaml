@@ -5,6 +5,7 @@ site:
   name: '@:nuxtSiteConfig.name'
   logo: 'Logo d’@:nuxtSiteConfig.name'
   founderJobTitle: Fondateur et gérant
+  byline: '{role}, {company}'
 
 navigation:
   menu:
@@ -138,9 +139,6 @@ blog:
   createdAt: Publié le
   updatedAt: Modifié le
   author: Par
-
-testimonial:
-  byline: '{role}, {company}'
 
 realisation:
   offline: Site en ligne de {from} à {to}
