@@ -5,6 +5,7 @@ site:
   name: '@:nuxtSiteConfig.name'
   logo: 'شعار @:nuxtSiteConfig.name'
   founderJobTitle: المؤسس والمدير
+  byline: '{role}، {company}'
 
 navigation:
   menu:
@@ -126,6 +127,7 @@ services:
     name: استضافة الموقع
 
 alt:
+  founder: صورة حسام نجار، مؤسس يونيفارواب.
   banner: لافتة موقع الويب ل{client}، تعرض بشكل خاص شعاره وقائمة التنقل.
   preview: لقطة شاشة كاملة لصفحة من موقع الويب ل{client}، تعرض هيكلها ومحتواها.
 
@@ -133,9 +135,6 @@ blog:
   createdAt: نُشر في
   updatedAt: آخر تحديث في
   author: بقلم
-
-testimonial:
-  byline: '{role}، {company}'
 
 realisation:
   offline: كان الموقع متاحًا على الإنترنت من {from} إلى {to}

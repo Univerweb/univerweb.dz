@@ -98,6 +98,12 @@ const Agence = z.object({
     headline: z.string(),
     list: List,
   }),
+  founder: z.object({
+    headline: z.string(),
+    bio: z.array(z.string()),
+    name: z.string(),
+    role: z.string(),
+  }),
 })
 
 const Contact = Page.extend({

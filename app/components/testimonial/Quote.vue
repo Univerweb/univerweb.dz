@@ -26,7 +26,7 @@ const { t } = useI18n()
         {{ testimonial.name }}
       </span>
       <span>
-        {{ t('testimonial.byline', { role: testimonial.role, company }) }}
+        {{ t('site.byline', { role: testimonial.role, company }) }}
       </span>
     </figcaption>
   </figure>

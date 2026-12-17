@@ -1,0 +1,39 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.founder {
+  picture {
+    overflow: hidden;
+    align-self: start;
+    max-inline-size: 16rem;
+    border-radius: var(--radius-32);
+
+    @media (min-width: $bp-lg) {
+      position: relative;
+      align-self: stretch;
+      max-inline-size: none;
+    }
+
+    img {
+      @media (min-width: $bp-lg) {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+      }
+    }
+  }
+
+  > div {
+    max-inline-size: var(--container-width-narrow);
+  }
+
+  .signature {
+    @include typo(var(--font-size-14), $line-height: var(--line-height-snug));
+    @include transition(color);
+
+    display: grid;
+    gap: var(--spacing-4);
+    color: var(--text-color-muted);
+    margin-block-start: var(--spacing-24);
+  }
+}

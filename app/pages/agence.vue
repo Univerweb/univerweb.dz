@@ -1,12 +1,12 @@
 <script setup lang="ts">
-const { locale } = useI18n()
+const { locale, t } = useI18n()
 const { baseUrl } = useUrl()
 const { withYears } = useYears()
 
 const { data: agence } = await useAsyncData(
   () => `agence-${locale.value}`,
   () => queryCollection(`agence_${locale.value}`)
-    .select('title', 'description', 'headline', 'lead', 'method', 'choose')
+    .select('title', 'description', 'headline', 'lead', 'method', 'choose', 'founder')
     .first(),
   { watch: [locale] },
 )
@@ -21,6 +21,7 @@ useSchemaOrg([
   defineWebPage({
     '@type': 'AboutPage',
     'about': { '@id': baseUrl('/#identity') },
+    'mentions': { '@id': baseUrl('/#founder') },
   }),
 ])
 </script>
@@ -51,6 +52,26 @@ useSchemaOrg([
             {{ withYears(choose.description) }}
           </p>
         </div>
+      </div>
+    </section>
+
+    <section class="container columns-split founder" aria-labelledby="founder-title">
+      <AppPicture :picture="{ path: '/agence/houssem-nedjar', alt: t('alt.founder') }" sizes="256px lg:512px" />
+      <div>
+        <h2 id="founder-title">
+          {{ agence.founder.headline }}
+        </h2>
+        <p v-for="(paragraph, index) in agence.founder.bio" :key="index">
+          {{ paragraph }}
+        </p>
+        <p class="signature">
+          <span>
+            {{ agence.founder.name }}
+          </span>
+          <span>
+            {{ t('site.byline', { role: agence.founder.role, company: t('site.name') }) }}
+          </span>
+        </p>
       </div>
     </section>
 

@@ -1,75 +1,31 @@
 # univerweb.dz
 
-The [Univerweb](https://univerweb.dz/) website, look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Code source du site d’[Univerweb](https://univerweb.dz/), agence web à Alger :
+Nuxt 4, Vue 3 et TypeScript, contenu en YAML et Markdown via `@nuxt/content`,
+en français, anglais et arabe. Le site est généré en statique et déployé par
+GitHub Actions.
 
-## Setup
+## Prérequis
 
-Make sure to install dependencies:
+- Node 26
+- pnpm, seul gestionnaire de paquets du projet (ni npm, ni yarn)
+- un fichier `.env` avec les variables lues dans `runtimeConfig.public` de
+  `nuxt.config.ts` (`BASE_URL`…)
 
-```bash
-# npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+## Commandes
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
+pnpm install       # dépendances
+pnpm dev           # serveur de développement (http://localhost:3000)
+pnpm generate      # build statique de production, dans .output/public
+pnpm lint          # ESLint
+pnpm lint:css      # Stylelint (SCSS)
+pnpm format:check  # Prettier (SCSS)
+pnpm test:a11y     # accessibilité (axe) sur le site généré
 ```
 
-## Production
+## Contribuer
 
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Les conventions du projet (code, styles, contenu, traductions, versions et
+déploiement) sont décrites dans [`CLAUDE.md`](CLAUDE.md). Chaque PR vers `main`
+passe le contrôle « Vérifications » : lint, types, génération et accessibilité.

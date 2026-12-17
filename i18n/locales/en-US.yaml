@@ -5,6 +5,7 @@ site:
   name: '@:nuxtSiteConfig.name'
   logo: "@:{'nuxtSiteConfig.name'}’s logo"
   founderJobTitle: Founder and Manager
+  byline: '{role}, {company}'
 
 navigation:
   menu:
@@ -126,6 +127,7 @@ services:
     name: Web Hosting
 
 alt:
+  founder: Portrait of Houssem Nedjar, founder of Univerweb.
   banner:
     Website banner for {client}, notably showing its logo and navigation menu.
   preview:
@@ -136,9 +138,6 @@ blog:
   createdAt: Published on
   updatedAt: Updated on
   author: By
-
-testimonial:
-  byline: '{role}, {company}'
 
 realisation:
   offline: Website online from {from} to {to}
