@@ -117,12 +117,11 @@
         @include typo(var(--font-size-16));
       }
 
-      thead tr {
-        @include transition(background-color, color, border-color);
+      th {
+        @include typo($weight: 500);
+        @include transition(color);
 
-        background-color: var(--surface-color);
-        color: var(--text-color-heading);
-        border-block-end: 0.0625rem solid var(--border-color);
+        color: var(--text-color-muted);
       }
 
       th,
@@ -131,15 +130,19 @@
         text-align: start;
         vertical-align: top;
 
-        @media (min-width: $bp-md) {
-          padding: var(--spacing-16);
+        &:first-child {
+          padding-inline-start: 0;
+        }
+
+        &:last-child {
+          padding-inline-end: 0;
         }
       }
 
       tbody tr {
         @include transition(border-color);
 
-        border-block-end: 0.0625rem solid var(--border-color);
+        border-block-start: 0.0625rem solid var(--border-color);
       }
     }
   }
