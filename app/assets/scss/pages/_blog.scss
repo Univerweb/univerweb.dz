@@ -87,6 +87,16 @@
       border-radius: var(--radius-4);
     }
 
+    picture {
+      overflow: hidden;
+      margin-block: var(--spacing-32);
+      border-radius: calc(var(--radius-32) - var(--spacing-16));
+    }
+
+    img {
+      aspect-ratio: 3 / 2;
+    }
+
     .table-wrapper {
       margin-block: var(--spacing-32);
       overflow-x: auto;
