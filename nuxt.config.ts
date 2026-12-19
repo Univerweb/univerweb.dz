@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs'
 import { mkdir, rm, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
-import { ipxCacheDir, ipxCachePath, ipxOptions, ipxSource } from './server/utils/ipxCache'
+import { ipxCacheDir, ipxCachePath, ipxOptions, ipxSource } from './server/utils/ipxCache.ts'
 
 export default defineNuxtConfig({
   modules: [
@@ -14,7 +14,7 @@ export default defineNuxtConfig({
     'nuxt-schema-org',
   ],
 
-  app: { rootId: 'app' },
+  app: { rootAttrs: { id: 'app' } },
 
   css: ['@/assets/scss/main.scss'],
 
@@ -43,6 +43,8 @@ export default defineNuxtConfig({
       gmapsId: process.env.GMAPS_ID,
     },
   },
+
+  experimental: { typedPages: false },
 
   compatibilityDate: '2025-08-08',
 
