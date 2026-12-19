@@ -91,6 +91,10 @@
       overflow: hidden;
       margin-block: var(--spacing-32);
       border-radius: calc(var(--radius-32) - var(--spacing-16));
+
+      @media (min-width: $bp-lg) {
+        margin-inline: calc(var(--container-width-narrow) / -4);
+      }
     }
 
     img {

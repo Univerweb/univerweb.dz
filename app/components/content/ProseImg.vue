@@ -9,7 +9,7 @@ defineProps<{
   <NuxtPicture
     :src
     :alt="alt ?? ''"
-    sizes="310px xs:360px sm:735px md:544px"
+    sizes="310px xs:360px sm:735px md:544px lg:816px"
     format="avif,webp"
     legacy-format="webp"
     loading="lazy"
