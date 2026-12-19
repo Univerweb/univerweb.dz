@@ -104,7 +104,7 @@
       }
 
       th {
-        @include typo($weight: 600);
+        @include typo($weight: 500);
         @include transition(color);
 
         color: var(--text-color-muted);
@@ -115,6 +115,14 @@
         padding: var(--spacing-12) var(--spacing-8);
         text-align: start;
         vertical-align: top;
+
+        &:first-child {
+          padding-inline-start: 0;
+        }
+
+        &:last-child {
+          padding-inline-end: 0;
+        }
       }
 
       tbody tr {
