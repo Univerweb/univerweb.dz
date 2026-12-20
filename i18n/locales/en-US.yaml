@@ -86,7 +86,7 @@ services:
     icon:
       - IconIllustrator
   charter:
-    name: Graphic Charter
+    name: Brand Guidelines
     icon:
       - IconIllustrator
       - IconInDesign
