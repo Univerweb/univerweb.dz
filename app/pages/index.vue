@@ -36,7 +36,6 @@ useSchemaOrg([
         </NuxtLinkLocale>
         <NuxtLinkLocale :to="home.hero.link.path" class="btn btn-outline">
           {{ home.hero.link.label }}
-          <IconNext />
         </NuxtLinkLocale>
       </div>
       <template #after>
