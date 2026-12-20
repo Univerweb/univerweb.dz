@@ -46,7 +46,6 @@
   &-outline {
     background-color: transparent;
     color: var(--action-color-outline);
-    padding-inline: var(--spacing-24);
     border: 0.0625rem solid currentcolor;
   }
 
@@ -93,6 +92,11 @@
     }
   }
 
+  &-outline svg {
+    background-color: transparent;
+    color: var(--action-color-outline);
+  }
+
   :root[dir='rtl'] &-back svg {
     transform: rotate(180deg);
   }
@@ -106,6 +110,10 @@
     :root[dir='rtl'] &.next {
       transform: translateX(calc(var(--icon-shift) * -1)) rotate(180deg);
     }
+  }
+
+  &-outline:is(:hover, :focus-visible) svg {
+    color: var(--text-color-heading);
   }
 
   &-back:is(:hover, :focus-visible) svg {
