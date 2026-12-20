@@ -38,16 +38,16 @@
   max-width: 100%;
   min-height: 2.875em;
   column-gap: var(--spacing-12);
-  background-color: var(--surface-color);
-  color: var(--text-color-heading);
+  background-color: var(--action-color);
+  color: var(--text-color-on-action);
   padding-inline: var(--spacing-24) var(--spacing-8);
   border-radius: var(--radius-pill);
 
   &-outline {
-    @include transition(background-color, color, border-color);
-
     background-color: transparent;
-    border: 0.0625rem solid var(--border-color);
+    color: var(--action-color-outline);
+    padding-inline: var(--spacing-24);
+    border: 0.0625rem solid currentcolor;
   }
 
   &-back {
@@ -73,23 +73,15 @@
     margin-block-start: var(--spacing-32);
   }
 
-  &:is(:hover, :focus-visible),
-  .card-more:is(:hover, :focus-visible) & {
-    background-color: var(--accent-color);
-    color: var(--text-color-on-accent);
-  }
-
   &-outline:is(:hover, :focus-visible) {
-    background-color: transparent;
     color: var(--text-color-heading);
-    border-color: var(--text-color-heading);
   }
 
   svg {
-    @include transition(color, transform);
+    @include transition(background-color, color, transform);
 
-    background-color: var(--accent-color);
-    color: var(--background-color);
+    background-color: var(--text-color-on-action);
+    color: var(--action-color);
     border-radius: var(--radius-pill);
     padding: 0.25rem;
     width: 2rem;
@@ -101,11 +93,6 @@
     }
   }
 
-  &-outline svg {
-    background-color: transparent;
-    color: var(--text-color-heading);
-  }
-
   :root[dir='rtl'] &-back svg {
     transform: rotate(180deg);
   }
@@ -113,15 +100,12 @@
   &:is(:hover, :focus-visible) svg,
   .card-more:is(:hover, :focus-visible) & svg {
     transform: translateX(var(--icon-shift));
-    color: var(--text-color-on-accent);
+    background-color: transparent;
+    color: var(--text-color-on-action);
 
     :root[dir='rtl'] &.next {
       transform: translateX(calc(var(--icon-shift) * -1)) rotate(180deg);
     }
-  }
-
-  &-outline:is(:hover, :focus-visible) svg {
-    color: var(--text-color-heading);
   }
 
   &-back:is(:hover, :focus-visible) svg {

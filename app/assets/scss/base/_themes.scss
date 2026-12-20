@@ -11,6 +11,7 @@
   --ivory: oklch(98% 0.004 250deg);
   --snow: oklch(100% 0 250deg);
   --blue: oklch(66% 0.185 250deg);
+  --cobalt: oklch(54% 0.206 258.7deg);
   --green: oklch(76% 0.18 157deg);
 
   --background-color: var(--snow);
@@ -20,11 +21,14 @@
   --text-color-body: var(--slate);
   --text-color-muted: var(--steel);
   --text-color-on-accent: var(--night);
+  --text-color-on-action: var(--snow);
 
   --border-color: oklch(from var(--night) l c h / 12%);
   --shadow-color: var(--border-color);
 
   --accent-color: var(--blue);
+  --action-color: var(--cobalt);
+  --action-color-outline: var(--cobalt);
   --success-color: var(--green);
 
   --font-family: 'Outfit', 'Outfit fallback';
@@ -92,6 +96,8 @@
     --text-color-muted: var(--pearl);
 
     --border-color: oklch(from var(--snow) l c h / 12%);
+
+    --action-color-outline: var(--blue);
 
     color-scheme: dark;
   }
