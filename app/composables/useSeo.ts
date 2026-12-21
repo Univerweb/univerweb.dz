@@ -83,7 +83,7 @@ export function useSeo(options: Options) {
     twitterSite: '@Univerweb',
     twitterImageAlt: ogImageAlt,
     colorScheme: 'light dark',
-    themeColor: computed(() => mode.value === 'dark' ? '#001226' : '#fff'),
+    themeColor: computed(() => mode.value === 'dark' ? '#00142e' : '#fff'),
     appleMobileWebAppTitle: ogSiteName,
   })
 

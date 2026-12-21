@@ -78,5 +78,7 @@
 }
 
 .icon-accent {
+  @include transition(fill);
+
   fill: var(--accent-color);
 }

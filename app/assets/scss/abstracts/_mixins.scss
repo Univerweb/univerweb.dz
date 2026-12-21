@@ -34,7 +34,7 @@
 }
 
 @mixin focus-ring {
-  outline: 0.1875rem solid var(--text-color-heading);
+  outline: 0.1875rem solid var(--accent-color);
   outline-offset: var(--spacing-4);
 }
 
@@ -59,10 +59,15 @@
 }
 
 @mixin link-line {
-  @include transition(background-size);
+  --link-line-color: var(--accent-color);
+
+  @include transition(color, background-size, --link-line-color);
 
   padding-block-end: var(--link-line-thickness);
-  background-image: linear-gradient(var(--accent-color), var(--accent-color));
+  background-image: linear-gradient(
+    var(--link-line-color),
+    var(--link-line-color)
+  );
   background-repeat: no-repeat;
   background-position: var(--transform-origin-start) 100%;
   background-size: 0% var(--link-line-thickness);
@@ -90,22 +95,12 @@
 }
 
 @mixin text-link {
-  @include transition(color, background-size);
-
-  background-image:
-    linear-gradient(var(--accent-color), var(--accent-color)),
-    linear-gradient(currentcolor, currentcolor);
-  background-repeat: no-repeat;
-  background-position: 0 100%;
-  background-size:
-    100% 0%,
-    100% 0.0625rem;
+  text-decoration: underline;
+  text-decoration-thickness: 0.0625rem;
+  text-underline-offset: 0.2em;
 
   &:is(:hover, :focus-visible) {
-    color: var(--text-color-on-accent);
-    background-size:
-      100% 100%,
-      100% 0.0625rem;
+    color: var(--accent-color);
   }
 
   &:focus-visible {

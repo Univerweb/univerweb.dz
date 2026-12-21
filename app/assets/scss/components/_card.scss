@@ -108,7 +108,7 @@
   }
 
   > svg {
-    @include transition(scale);
+    @include transition(scale, fill);
   }
 
   &:is(:hover, :has(a:focus-visible)) > svg {

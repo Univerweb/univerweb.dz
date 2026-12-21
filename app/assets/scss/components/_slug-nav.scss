@@ -25,6 +25,8 @@
 
     > span {
       @include link-line;
+
+      transition-property: background-size, --link-line-color;
     }
 
     &:is(:hover, :focus-visible) {
