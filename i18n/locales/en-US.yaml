@@ -31,7 +31,6 @@ ariaLabels:
   email: Email
   joinUs: Join us on
   projectNavigation: Project Navigation
-  articleNavigation: Article Navigation
   copy: Copy Article Link
   x: Share This Article on X
   linkedIn: Share This Article on LinkedIn
@@ -68,6 +67,7 @@ headings:
   manager: Manager
   support: Technical Support
   shareArticle: Share the Article
+  relatedArticles: Read Next
 
 category:
   showcaseWebsite: Showcase Website

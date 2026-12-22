@@ -31,7 +31,6 @@ ariaLabels:
   email: E-mail
   joinUs: Rejoignez-nous sur
   projectNavigation: Navigation entre les projets
-  articleNavigation: Navigation entre les articles
   copy: Copier le lien de l’article
   x: Partager cet article sur X
   linkedIn: Partager cet article sur LinkedIn
@@ -68,6 +67,7 @@ headings:
   manager: Gérant
   support: Soutien technique
   shareArticle: Partager l’article
+  relatedArticles: À lire aussi
 
 category:
   showcaseWebsite: Site vitrine
