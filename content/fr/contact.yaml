@@ -15,9 +15,10 @@ footer:
     'Écrivez-nous pour un nouveau projet comme pour une simple question : le
     premier échange ne vous engage à rien.'
 address:
-  streetAddress: 62 Coop. El Mebnia, Birkhadem
-  postalCode: 16 029
-  addressLocality: Alger
+  streetAddress: 62 Coop. El Mebnia
+  postalCode: 16 029
+  addressLocality: Birkhadem
+  addressRegion: Alger
 
 map:
   headline: Ce n’est pas la carte que vous cherchez…

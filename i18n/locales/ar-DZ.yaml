@@ -142,5 +142,6 @@ realisation:
 footer:
   copy: حقوق النشر © {year} @:site.name{'.'} جميع الحقوق محفوظة.
   address: العنوان البريدي
+  city: '{addressLocality} {postalCode}، {addressRegion}'
   legal: المعلومات القانونية
   privacy: سياسة الخصوصية

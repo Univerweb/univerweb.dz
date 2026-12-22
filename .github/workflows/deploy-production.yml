@@ -102,13 +102,11 @@ jobs:
             fi
             rm -rf "$PREVIOUS"
             cp -al "$WEBROOT" "$PREVIOUS"
-            if command -v rsync > /dev/null; then
-              rsync -a --exclude='*.html' "$STAGING/" "$WEBROOT/"
-              rsync -a --delete-after --filter='P /.*' "$STAGING/" "$WEBROOT/"
-            else
-              echo "⚠️ rsync absent : remplacement par copie locale."
-              rm -rf "$WEBROOT"/*
-              cp -a "$STAGING/." "$WEBROOT/"
+            if ! { rsync -a --exclude='*.html' "$STAGING/" "$WEBROOT/" &&
+              rsync -a --delete-after --filter='P /.*' "$STAGING/" "$WEBROOT/"; }; then
+              rsync -a --delete --filter='P /.*' "$PREVIOUS/" "$WEBROOT/"
+              echo "❌ Mise en ligne interrompue, version précédente remise en ligne."
+              exit 1
             fi
 
       - name: 🩺 Contrôle du site en ligne
