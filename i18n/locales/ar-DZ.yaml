@@ -52,8 +52,6 @@ actions:
   directions: الحصول على الاتجاهات
 
 headings:
-  client: الزبون
-  category: الفئة
   services: الخدمات
   technologiesUsed: التقنيات المستخدمة
   about: نبذة عن {client}

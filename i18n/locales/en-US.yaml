@@ -52,8 +52,6 @@ actions:
   directions: Get Directions
 
 headings:
-  client: Client
-  category: Category
   services: Services
   technologiesUsed: Technologies Used
   about: About {client}

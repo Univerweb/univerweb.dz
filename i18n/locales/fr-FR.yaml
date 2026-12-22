@@ -52,8 +52,6 @@ actions:
   directions: Obtenir l’itinéraire
 
 headings:
-  client: Client
-  category: Catégorie
   services: Prestations
   technologiesUsed: Technologies utilisées
   about: À propos de {client}
