@@ -2,14 +2,15 @@
 defineProps<{
   path: string
   label: string
+  outline?: boolean
 }>()
 </script>
 
 <template>
   <div class="more">
-    <NuxtLinkLocale :to="path" class="btn">
+    <NuxtLinkLocale :to="path" :class="['btn', { 'btn-outline': outline }]">
       {{ label }}
-      <IconNext />
+      <IconNext v-if="!outline" />
     </NuxtLinkLocale>
   </div>
 </template>

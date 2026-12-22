@@ -46,9 +46,8 @@ const { data: items } = await useAsyncData(
     <ul ref="list" class="card-group card-group-scroll card-group-wide card-group-3">
       <li v-for="item in items" :key="item.path" class="card-testimonial">
         <TestimonialQuote :testimonial="item.testimonial" :company="item.title" short />
-        <NuxtLink :to="item.path" class="btn" :aria-label="t('ariaLabels.viewProject', { client: item.title })">
+        <NuxtLink :to="item.path" class="btn btn-outline" :aria-label="t('ariaLabels.viewProject', { client: item.title })">
           {{ t('actions.viewProject') }}
-          <IconNext />
         </NuxtLink>
       </li>
     </ul>

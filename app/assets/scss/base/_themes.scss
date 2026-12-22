@@ -14,7 +14,7 @@
   --pearl: oklch(70% 0.03 250deg);
   --mist: oklch(87% 0.015 250deg);
   --snow: oklch(100% 0 250deg);
-  --cobalt: oklch(54% 0.206 258.7deg);
+  --cobalt: oklch(54% 0.2062 258.7deg);
   --azure: oklch(66% 0.181 258.7deg);
   --green: oklch(76% 0.18 157deg);
 
@@ -91,7 +91,7 @@
 
   &.dark {
     --background-color: var(--night);
-    --surface-color: color-mix(in oklab, var(--cobalt) 6%, var(--night));
+    --surface-color: color-mix(in oklab, var(--cobalt) 8%, var(--night));
 
     --text-color-heading: var(--snow);
     --text-color-body: var(--mist);

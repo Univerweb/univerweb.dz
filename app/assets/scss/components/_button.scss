@@ -76,8 +76,8 @@
   }
 
   &-outline:is(:hover, :focus-visible) {
-    color: var(--text-color-heading);
-    border-color: var(--text-color-heading);
+    background-color: var(--accent-color);
+    color: var(--text-color-on-accent);
   }
 
   svg {
