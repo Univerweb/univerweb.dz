@@ -11,7 +11,7 @@ In accordance with applicable legislation regarding personal data protection, th
 
 ## Legal Framework
 
-In accordance with **Law No. 18-07 of June 10, 2018, relating to the protection of natural persons in the processing of personal data, as amended and supplemented by Law No. 25-11 of July 24, 2025**, Univerweb, headquartered at 62 Coop. El Mebnia, Birkhadem, Algiers, Algeria (contact@univerweb.dz), is committed as the data controller to ensuring the protection, confidentiality, and security of your data.
+In accordance with **Law No. 18-07 of June 10, 2018, relating to the protection of natural persons in the processing of personal data, as amended and supplemented by Law No. 25-11 of July 24, 2025**, Univerweb, headquartered at 62 Coop. El Mebnia, Birkhadem 16 029, Algiers, Algeria (contact@univerweb.dz), is committed as the data controller to ensuring the protection, confidentiality, and security of your data.
 
 ## Data Collected: The Bare Minimum
 
