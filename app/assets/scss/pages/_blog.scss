@@ -87,6 +87,18 @@
       border-radius: var(--radius-4);
     }
 
+    picture {
+      margin-block: var(--spacing-32);
+
+      @media (min-width: $bp-lg) {
+        margin-inline: calc(var(--container-width-narrow) / -4);
+      }
+    }
+
+    img {
+      aspect-ratio: 3 / 2;
+    }
+
     .table-wrapper {
       margin-block: var(--spacing-32);
       overflow-x: auto;
