@@ -24,9 +24,9 @@ useSchemaOrg([
     address: contact.value?.address
       ? {
           streetAddress: contact.value.address.streetAddress,
-          postalCode: contact.value.address.postalCode,
+          postalCode: contact.value.address.postalCode.replace(/\s/g, ''),
           addressLocality: contact.value.address.addressLocality,
-          addressRegion: contact.value.address.addressLocality,
+          addressRegion: contact.value.address.addressRegion,
           addressCountry: 'DZ',
         }
       : undefined,

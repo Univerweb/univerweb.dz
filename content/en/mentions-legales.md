@@ -17,7 +17,7 @@ The [univerweb.dz](https://univerweb.dz) website is published by:
 - Legal status: Single-Member Limited Liability Company (EURL)
 - Share capital: 400,000 DA
 - Manager and Publication Director: Hocem Nedjar
-- Head office: 62 Coop. El Mebnia, Birkhadem, Algiers, Algeria
+- Head office: 62 Coop. El Mebnia, Birkhadem 16 029, Algiers, Algeria
 - Commercial Register (RC): 11 B 0987186 - 16/00
 - Tax Identification Number (NIF): 0011 16 0987186 77
 - Tax Article (AI): 16 12 1632406

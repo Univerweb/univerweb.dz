@@ -114,6 +114,7 @@ const Contact = Page.extend({
     streetAddress: z.string(),
     postalCode: z.string(),
     addressLocality: z.string(),
+    addressRegion: z.string(),
   }),
   map: z.object({
     headline: z.string(),

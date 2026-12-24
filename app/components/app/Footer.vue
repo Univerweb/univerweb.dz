@@ -16,7 +16,7 @@ const { data: contact } = await useContact()
       <address class="address" :title="t('footer.address')">
         <strong>{{ t('site.name') }}</strong><br>
         {{ contact.address.streetAddress }}<br>
-        <span dir="ltr">{{ contact.address.postalCode }}</span> {{ contact.address.addressLocality }}<br>
+        {{ t('footer.city', contact.address) }}<br>
         <a
           :href="officeDirectionsUrl"
           target="_blank"
