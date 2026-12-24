@@ -19,8 +19,18 @@
     font-family: Outfit, 'Outfit fallback', sans-serif;
   }
 
-  &:is(:hover, :focus-visible) {
+  @include hover-focus {
     @include link-line-hover;
+  }
+}
+
+@mixin icon-hover {
+  transform: translateX(var(--icon-shift));
+  background-color: transparent;
+  color: var(--text-color-on-accent);
+
+  :root[dir='rtl'] &.next {
+    transform: translateX(calc(var(--icon-shift) * -1)) rotate(180deg);
   }
 }
 
@@ -70,9 +80,11 @@
     margin-block-start: var(--spacing-32);
   }
 
-  &-outline:is(:hover, :focus-visible) {
-    background-color: var(--accent-color);
-    color: var(--text-color-on-accent);
+  &-outline {
+    @include hover-focus {
+      background-color: var(--accent-color);
+      color: var(--text-color-on-accent);
+    }
   }
 
   svg {
@@ -91,19 +103,28 @@
     }
   }
 
-  &:is(:hover, :focus-visible) svg,
-  .card-more:is(:hover, :focus-visible) & svg {
-    transform: translateX(var(--icon-shift));
-    background-color: transparent;
-    color: var(--text-color-on-accent);
-
-    :root[dir='rtl'] &.next {
-      transform: translateX(calc(var(--icon-shift) * -1)) rotate(180deg);
+  @include hover-focus {
+    svg {
+      @include icon-hover;
     }
   }
 
-  &-icon:is(:hover, :focus-visible) svg {
-    transform: translateY(var(--icon-drop));
+  .card-more:focus-visible & svg {
+    @include icon-hover;
+  }
+
+  @media (hover: hover) {
+    .card-more:hover & svg {
+      @include icon-hover;
+    }
+  }
+
+  &-icon {
+    @include hover-focus {
+      svg {
+        transform: translateY(var(--icon-drop));
+      }
+    }
   }
 
   @include reduced-motion {

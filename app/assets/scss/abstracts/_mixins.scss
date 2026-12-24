@@ -58,6 +58,18 @@
   }
 }
 
+@mixin hover-focus {
+  &:focus-visible {
+    @content;
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      @content;
+    }
+  }
+}
+
 @mixin link-line {
   --link-line-color: var(--accent-color);
 
@@ -99,7 +111,7 @@
   text-decoration-thickness: 0.0625rem;
   text-underline-offset: 0.2em;
 
-  &:is(:hover, :focus-visible) {
+  @include hover-focus {
     color: var(--accent-color);
   }
 

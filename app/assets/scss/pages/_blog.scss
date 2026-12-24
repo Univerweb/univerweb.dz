@@ -201,9 +201,11 @@
       }
     }
 
-    a:is(:hover, :focus-visible),
-    .tooltip-clipboard:is(:hover, :focus-visible) {
-      color: var(--accent-color);
+    a,
+    .tooltip-clipboard {
+      @include hover-focus {
+        color: var(--accent-color);
+      }
     }
   }
 }
