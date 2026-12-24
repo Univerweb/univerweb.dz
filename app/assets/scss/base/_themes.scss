@@ -19,7 +19,7 @@
   --green: oklch(76% 0.18 157deg);
 
   --background-color: var(--snow);
-  --surface-color: color-mix(in oklab, var(--cobalt) 3%, var(--snow));
+  --surface-color: color-mix(in oklab, var(--mist) 25%, var(--snow));
 
   --text-color-heading: var(--night);
   --text-color-body: var(--slate);
@@ -91,7 +91,7 @@
 
   &.dark {
     --background-color: var(--night);
-    --surface-color: color-mix(in oklab, var(--cobalt) 8%, var(--night));
+    --surface-color: color-mix(in oklab, var(--mist) 10%, var(--night));
 
     --text-color-heading: var(--snow);
     --text-color-body: var(--mist);
