@@ -1,0 +1,33 @@
+articles:
+  - slug: pourquoi-votre-entreprise-a-besoin-d-un-site-web
+    related:
+      - creer-un-site-web-pour-votre-entreprise-les-etapes-cles
+      - site-web-sur-mesure-ou-template
+  - slug: tout-savoir-sur-le-domaine-dz
+    related:
+      - messagerie-professionnelle-consulter-vos-e-mails
+      - creer-un-site-web-pour-votre-entreprise-les-etapes-cles
+  - slug: creer-un-site-web-pour-votre-entreprise-les-etapes-cles
+    related:
+      - site-web-sur-mesure-ou-template
+      - logo-charte-graphique-identite-visuelle
+  - slug: site-web-sur-mesure-ou-template
+    related:
+      - intelligence-artificielle-et-site-web
+      - logo-charte-graphique-identite-visuelle
+  - slug: referencement-naturel-les-bases-pour-une-entreprise
+    related:
+      - intelligence-artificielle-et-site-web
+      - pourquoi-votre-entreprise-a-besoin-d-un-site-web
+  - slug: intelligence-artificielle-et-site-web
+    related:
+      - referencement-naturel-les-bases-pour-une-entreprise
+      - creer-un-site-web-pour-votre-entreprise-les-etapes-cles
+  - slug: messagerie-professionnelle-consulter-vos-e-mails
+    related:
+      - tout-savoir-sur-le-domaine-dz
+      - logo-charte-graphique-identite-visuelle
+  - slug: logo-charte-graphique-identite-visuelle
+    related:
+      - creer-un-site-web-pour-votre-entreprise-les-etapes-cles
+      - pourquoi-votre-entreprise-a-besoin-d-un-site-web
