@@ -114,6 +114,7 @@ const Contact = Page.extend({
     streetAddress: z.string(),
     postalCode: z.string(),
     addressLocality: z.string(),
+    addressRegion: z.string(),
   }),
   map: z.object({
     headline: z.string(),
@@ -136,6 +137,15 @@ const Article = Dated.extend({
     name: z.string(),
     url: z.string().url(),
   }).optional(),
+})
+
+const RelatedArticles = z.object({
+  articles: z.array(
+    z.object({
+      slug: z.string(),
+      related: z.array(z.string()),
+    }),
+  ),
 })
 
 const ErrorPage = z.object({
@@ -299,6 +309,12 @@ export default defineContentConfig({
       type: 'page',
       source: { include: 'ar/blog/*.md' },
       schema: Article,
+    }),
+
+    article_related: defineCollection({
+      type: 'data',
+      source: 'blog/related.yaml',
+      schema: RelatedArticles,
     }),
 
     legal_fr: defineCollection({

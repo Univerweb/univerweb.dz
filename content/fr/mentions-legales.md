@@ -17,7 +17,7 @@ Le site [univerweb.dz](https://univerweb.dz) est édité par :
 - Statut juridique : Entreprise unipersonnelle à responsabilité limitée (EURL)
 - Capital social : 400 000 DA
 - Gérant et directeur de la publication : Hocem Nedjar
-- Siège social : 62 Coop. El Mebnia, Birkhadem, Alger, Algérie
+- Siège social : 62 Coop. El Mebnia, Birkhadem 16 029, Alger, Algérie
 - Registre du commerce (RC) : 11 B 0987186 - 16/00
 - Numéro d’identification fiscale (NIF) : 0011 16 0987186 77
 - Article d’imposition (AI) : 16 12 1632406

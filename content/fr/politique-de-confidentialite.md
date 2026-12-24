@@ -11,7 +11,7 @@ Conformément à la législation en vigueur relative à la protection des donné
 
 ## Cadre légal
 
-Conformément à la **loi n° 18-07 du 10 juin 2018 relative à la protection des personnes physiques dans le traitement des données à caractère personnel, modifiée et complétée par la loi n° 25-11 du 24 juillet 2025**, Univerweb, dont le siège social est situé au 62 Coop. El Mebnia, Birkhadem, Alger, Algérie (contact@univerweb.dz), s’engage en qualité de responsable du traitement à assurer la protection, la confidentialité et la sécurité de vos données.
+Conformément à la **loi n° 18-07 du 10 juin 2018 relative à la protection des personnes physiques dans le traitement des données à caractère personnel, modifiée et complétée par la loi n° 25-11 du 24 juillet 2025**, Univerweb, dont le siège social est situé au 62 Coop. El Mebnia, Birkhadem 16 029, Alger, Algérie (contact@univerweb.dz), s’engage en qualité de responsable du traitement à assurer la protection, la confidentialité et la sécurité de vos données.
 
 ## Données collectées : le strict minimum
 

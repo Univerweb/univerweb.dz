@@ -4,7 +4,7 @@ const { locale, t } = useI18n()
 const localePath = useLocalePath()
 const { baseUrl } = useUrl()
 
-const [{ data: article }, { data: surround }] = await Promise.all([
+const [{ data: article }, { data: related, error: relatedError }] = await Promise.all([
   useAsyncData(
     () => `article-${locale.value}-${slug}`,
     () => queryCollection(`article_${locale.value}`)
@@ -14,11 +14,7 @@ const [{ data: article }, { data: surround }] = await Promise.all([
     { watch: [locale] },
   ),
 
-  useAsyncData(
-    () => `article-surround-${locale.value}-${slug}`,
-    () => queryCollectionItemSurroundings(`article_${locale.value}`, path),
-    { watch: [locale] },
-  ),
+  useRelatedArticles(String(slug)),
 ])
 
 if (!article.value) {
@@ -27,6 +23,10 @@ if (!article.value) {
     statusText: 'Page Not Found',
     fatal: true,
   })
+}
+
+if (relatedError.value) {
+  throw relatedError.value
 }
 
 useSeo({
@@ -112,7 +112,12 @@ useSchemaOrg([
 
     <LazyArticleShare :title="article.title" :path="baseUrl(path)" />
 
-    <LazyAppNav :prev="surround?.[0]" :next="surround?.[1]" :aria-label="t('ariaLabels.articleNavigation')" />
+    <aside v-if="related" class="container" aria-labelledby="related">
+      <SectionHeader id="related" :headline="t('headings.relatedArticles')" />
+      <div class="card-group">
+        <ArticleCard v-for="card in related" :key="card.path" :card title-tag="h3" />
+      </div>
+    </aside>
 
     <LazyAppRequest />
   </main>
