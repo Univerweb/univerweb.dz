@@ -25,14 +25,16 @@
 
     > span {
       @include link-line;
+
+      transition-property: background-size, --link-line-color;
     }
 
-    &:is(:hover, :focus-visible) {
+    @include hover-focus {
       animation: none;
-    }
 
-    &:is(:hover, :focus-visible) > span {
-      @include link-line-hover;
+      > span {
+        @include link-line-hover;
+      }
     }
 
     &.prev {

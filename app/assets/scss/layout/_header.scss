@@ -41,13 +41,13 @@ header:has(nav) {
 }
 
 .univerweb-logo path {
+  @include transition(fill);
+
   &:first-child {
-    fill: var(--blue);
+    fill: var(--accent-color);
   }
 
   &:last-child {
-    @include transition(fill);
-
     fill: var(--text-color-heading);
   }
 }
@@ -146,7 +146,7 @@ header:has(nav) {
       transform: none;
     }
 
-    &:is(:hover, :focus-visible) {
+    @include hover-focus {
       @include link-line-hover;
     }
 
@@ -175,13 +175,7 @@ header:has(nav) {
     height: 1.5rem;
     border-radius: var(--radius-pill);
 
-    @media (hover: hover) {
-      &:hover {
-        color: var(--accent-color);
-      }
-    }
-
-    &:focus-visible {
+    @include hover-focus {
       color: var(--accent-color);
     }
   }

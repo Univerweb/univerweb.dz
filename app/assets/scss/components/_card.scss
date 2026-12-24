@@ -75,8 +75,10 @@
     aspect-ratio: 4 / 3;
   }
 
-  &:is(:hover, :focus-visible) img {
-    scale: 1.05;
+  @include hover-focus {
+    img {
+      scale: 1.05;
+    }
   }
 
   .inner {
@@ -108,11 +110,17 @@
   }
 
   > svg {
-    @include transition(scale);
+    @include transition(scale, fill);
   }
 
-  &:is(:hover, :has(a:focus-visible)) > svg {
+  &:has(a:focus-visible) > svg {
     scale: 1.05;
+  }
+
+  @media (hover: hover) {
+    &:hover > svg {
+      scale: 1.05;
+    }
   }
 
   .h3 {

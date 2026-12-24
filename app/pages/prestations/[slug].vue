@@ -64,8 +64,6 @@ useSchemaOrg([
       <PageHeader
         id="service-title"
         :title="service.title"
-        back-path="prestations"
-        :back-label="t('navigation.menu.prestations')"
       />
 
       <AppPicture

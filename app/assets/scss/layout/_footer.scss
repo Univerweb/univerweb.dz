@@ -20,8 +20,10 @@ footer {
     justify-content: space-between;
   }
 
-  a:not(.link):is(:hover, :focus-visible) {
-    text-decoration: underline;
+  a:not(.link) {
+    @include hover-focus {
+      text-decoration: underline;
+    }
   }
 
   @include reduced-motion {
@@ -46,7 +48,7 @@ footer {
     display: grid;
     border-radius: var(--radius-pill);
 
-    &:is(:hover, :focus-visible) {
+    @include hover-focus {
       color: var(--accent-color);
     }
   }

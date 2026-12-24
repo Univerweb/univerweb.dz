@@ -181,7 +181,7 @@
         );
 
         width: max-content;
-        color: var(--text-color-on-accent);
+        color: var(--text-color-on-success);
         background-color: var(--success-color);
         padding: var(--spacing-4) var(--spacing-8);
         border-radius: var(--radius-pill);
@@ -201,9 +201,11 @@
       }
     }
 
-    a:is(:hover, :focus-visible),
-    .tooltip-clipboard:is(:hover, :focus-visible) {
-      color: var(--accent-color);
+    a,
+    .tooltip-clipboard {
+      @include hover-focus {
+        color: var(--accent-color);
+      }
     }
   }
 }

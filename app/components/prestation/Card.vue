@@ -19,6 +19,6 @@ defineProps<{
       {{ card.description }}
     </p>
 
-    <AppMore :path="card.path" :label="card.cta" />
+    <AppMore :path="card.path" :label="card.cta" outline />
   </div>
 </template>

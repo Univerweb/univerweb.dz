@@ -16,6 +16,14 @@
     }
   }
 
+  article .services {
+    @include typo(var(--font-size-20));
+    @include transition(color);
+
+    margin-block-start: var(--spacing-12);
+    color: var(--text-color-heading);
+  }
+
   article .columns-split > :first-child {
     padding-block-start: calc(var(--spacing-responsive) * 3);
 

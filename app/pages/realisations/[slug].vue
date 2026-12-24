@@ -106,9 +106,13 @@ const { data: surround } = await useAsyncData(
       <PageHeader
         id="project-title"
         :title="project.title"
-        back-path="realisations"
-        :back-label="t('navigation.menu.realisations')"
-      />
+      >
+        <template #before>
+          <p class="label">
+            {{ t(`category.${project.category}`) }}
+          </p>
+        </template>
+      </PageHeader>
 
       <AppPicture
         :picture="project"
@@ -120,10 +124,6 @@ const { data: surround } = await useAsyncData(
       />
 
       <div class="container columns-2">
-        <SectionLabeled id="client" :label="t('headings.client')" :text="project.title" />
-
-        <SectionLabeled id="category" :label="t('headings.category')" :text="t(`category.${project.category}`)" />
-
         <SectionLabeled id="services" :label="t('headings.services')">
           <ul class="services">
             <li v-for="tag in project.tags" :key="tag">

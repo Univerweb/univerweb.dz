@@ -64,8 +64,6 @@ useSchemaOrg([
       <PageHeader
         id="article-title"
         :title="article.title"
-        back-path="blog"
-        :back-label="t('navigation.menu.blog')"
       >
         <template #before>
           <ul class="tags">

@@ -19,8 +19,18 @@
     font-family: Outfit, 'Outfit fallback', sans-serif;
   }
 
-  &:is(:hover, :focus-visible) {
+  @include hover-focus {
     @include link-line-hover;
+  }
+}
+
+@mixin icon-hover {
+  transform: translateX(var(--icon-shift));
+  background-color: transparent;
+  color: var(--text-color-on-accent);
+
+  :root[dir='rtl'] &.next {
+    transform: translateX(calc(var(--icon-shift) * -1)) rotate(180deg);
   }
 }
 
@@ -38,8 +48,8 @@
   max-width: 100%;
   min-height: 2.875em;
   column-gap: var(--spacing-12);
-  background-color: var(--surface-color);
-  color: var(--text-color-heading);
+  background-color: var(--accent-color);
+  color: var(--text-color-on-accent);
   padding-inline: var(--spacing-24) var(--spacing-8);
   border-radius: var(--radius-pill);
 
@@ -47,13 +57,9 @@
     @include transition(background-color, color, border-color);
 
     background-color: transparent;
+    color: var(--accent-color);
     padding-inline: var(--spacing-24);
-    border: 0.0625rem solid var(--border-color);
-  }
-
-  &-back {
-    margin-block-end: var(--spacing-24);
-    padding-inline: var(--spacing-8) var(--spacing-24);
+    border: 0.0625rem solid var(--accent-color);
   }
 
   &-icon {
@@ -74,23 +80,18 @@
     margin-block-start: var(--spacing-32);
   }
 
-  &:is(:hover, :focus-visible),
-  .card-more:is(:hover, :focus-visible) & {
-    background-color: var(--accent-color);
-    color: var(--text-color-on-accent);
-  }
-
-  &-outline:is(:hover, :focus-visible) {
-    background-color: transparent;
-    color: var(--text-color-heading);
-    border-color: var(--text-color-heading);
+  &-outline {
+    @include hover-focus {
+      background-color: var(--accent-color);
+      color: var(--text-color-on-accent);
+    }
   }
 
   svg {
-    @include transition(color, transform);
+    @include transition(background-color, color, transform);
 
-    background-color: var(--accent-color);
-    color: var(--background-color);
+    background-color: var(--text-color-on-accent);
+    color: var(--accent-color);
     border-radius: var(--radius-pill);
     padding: 0.25rem;
     width: 2rem;
@@ -102,30 +103,28 @@
     }
   }
 
-  :root[dir='rtl'] &-back svg {
-    transform: rotate(180deg);
-  }
-
-  &:is(:hover, :focus-visible) svg,
-  .card-more:is(:hover, :focus-visible) & svg {
-    transform: translateX(var(--icon-shift));
-    color: var(--text-color-on-accent);
-
-    :root[dir='rtl'] &.next {
-      transform: translateX(calc(var(--icon-shift) * -1)) rotate(180deg);
+  @include hover-focus {
+    svg {
+      @include icon-hover;
     }
   }
 
-  &-back:is(:hover, :focus-visible) svg {
-    transform: translateX(calc(var(--icon-shift) * -1));
+  .card-more:focus-visible & svg {
+    @include icon-hover;
+  }
 
-    :root[dir='rtl'] & {
-      transform: translateX(var(--icon-shift)) rotate(180deg);
+  @media (hover: hover) {
+    .card-more:hover & svg {
+      @include icon-hover;
     }
   }
 
-  &-icon:is(:hover, :focus-visible) svg {
-    transform: translateY(var(--icon-drop));
+  &-icon {
+    @include hover-focus {
+      svg {
+        transform: translateY(var(--icon-drop));
+      }
+    }
   }
 
   @include reduced-motion {
