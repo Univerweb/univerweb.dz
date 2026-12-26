@@ -86,6 +86,7 @@ useSchemaOrg([
                 :href="article.author.url"
                 target="_blank"
                 rel="noopener noreferrer"
+                :aria-label="t('ariaLabels.author', { name: `@${article.author.name}` })"
               >
                 @{{ article.author.name }}
               </a>

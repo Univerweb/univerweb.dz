@@ -76,6 +76,10 @@
       @include reduced-motion {
         transition-duration: 0s;
       }
+
+      @include forced-colors {
+        background-color: ButtonText;
+      }
     }
   }
 }

@@ -131,6 +131,10 @@
     --icon-shift: 0rem;
     --icon-drop: 0rem;
   }
+
+  @include forced-colors {
+    border: 0.0625rem solid;
+  }
 }
 
 .skip-link {
@@ -141,6 +145,10 @@
   inset-inline-start: 1rem;
   padding-inline: var(--spacing-24);
   transform: translateY(calc(-100% - 0.8125rem));
+
+  .menu-open & {
+    visibility: hidden;
+  }
 
   &:focus-visible {
     transform: translateY(0);

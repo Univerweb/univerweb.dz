@@ -8,13 +8,20 @@ const { langNext, isLangNext, langTooltip } = useTooltip()
 
 const skipLinks = computed(() => Object.keys(tm('actions.skipLink')))
 const menu = computed(() => Object.keys(tm('navigation.menu')))
+
+function focusTarget(id: string) {
+  const target = document.getElementById(id)
+  target?.setAttribute('tabindex', '-1')
+  target?.focus()
+  target?.addEventListener('blur', () => target.removeAttribute('tabindex'), { once: true })
+}
 </script>
 
 <template>
   <header id="header">
-    <NuxtLinkLocale v-for="path in skipLinks" :key="path" :to="`${$route.path}#${path}`" class="btn skip-link">
+    <a v-for="path in skipLinks" :key="path" :href="`#${path}`" class="btn skip-link" @click="focusTarget(path)">
       {{ t(`actions.skipLink.${path}`) }}
-    </NuxtLinkLocale>
+    </a>
 
     <NuxtLinkLocale to="/" class="logo" :aria-label="t('site.name')">
       <AppLogo />
@@ -49,8 +56,7 @@ const menu = computed(() => Object.keys(tm('navigation.menu')))
           type="button"
           role="switch"
           :aria-checked="mode === 'dark'"
-          :aria-label="mode === 'dark' ? t('ariaLabels.theme.light') : t('ariaLabels.theme.dark')"
-          aria-live="polite"
+          :aria-label="t('ariaLabels.darkMode')"
           @click="mode = mode === 'dark' ? 'light' : 'dark'"
         >
           <Transition name="toggle-theme" mode="out-in">

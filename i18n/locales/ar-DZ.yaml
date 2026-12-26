@@ -21,9 +21,7 @@ ariaLabels:
   langSwitch: Choisir le français
   scrollToProjects: الانتقال إلى قسم المشاريع
   viewProject: 'عرض المشروع: {client}'
-  theme:
-    light: تفعيل الوضع الفاتح
-    dark: تفعيل الوضع الداكن
+  darkMode: الوضع الداكن
   menu:
     open: فتح القائمة
     close: إغلاق القائمة
@@ -32,14 +30,15 @@ ariaLabels:
   joinUs: انضموا إلينا على
   projectNavigation: التنقل بين المشاريع
   copy: نسخ رابط المقال
-  x: مشاركة هذا المقال على X
-  linkedIn: مشاركة هذا المقال على لينكد إن
+  x: مشاركة هذا المقال على X (علامة تبويب جديدة)
+  linkedIn: مشاركة هذا المقال على لينكد إن (علامة تبويب جديدة)
+  author: '{name} (علامة تبويب جديدة)'
   directions: الحصول على الاتجاهات (علامة تبويب جديدة)
   slide: عرض البطاقة {index} من {count}
+  table: جدول
 
 actions:
   skipLink:
-    header: الانتقال إلى الرأس
     main: الانتقال إلى المحتوى الرئيسي
     footer: الانتقال إلى التذييل
   requestMeeting:

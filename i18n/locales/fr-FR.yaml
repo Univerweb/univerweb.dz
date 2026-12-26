@@ -21,9 +21,7 @@ ariaLabels:
   langSwitch: Switch to English
   scrollToProjects: Aller à la section des projets
   viewProject: Voir la réalisation {client}
-  theme:
-    light: Passer au mode clair
-    dark: Passer au mode sombre
+  darkMode: Mode sombre
   menu:
     open: Ouvrir le menu
     close: Fermer le menu
@@ -32,14 +30,15 @@ ariaLabels:
   joinUs: Rejoignez-nous sur
   projectNavigation: Navigation entre les projets
   copy: Copier le lien de l’article
-  x: Partager cet article sur X
-  linkedIn: Partager cet article sur LinkedIn
+  x: Partager cet article sur X (nouvel onglet)
+  linkedIn: Partager cet article sur LinkedIn (nouvel onglet)
+  author: '{name} (nouvel onglet)'
   directions: Obtenir l’itinéraire (nouvel onglet)
   slide: Afficher la carte {index} sur {count}
+  table: Tableau
 
 actions:
   skipLink:
-    header: Aller à l’en-tête
     main: Aller au contenu principal
     footer: Aller au pied de page
   requestMeeting:
