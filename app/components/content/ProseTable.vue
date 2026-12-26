@@ -3,7 +3,7 @@ const { t } = useI18n()
 </script>
 
 <template>
-  <div class="table-wrapper" tabindex="0" role="region" :aria-label="t('ariaLabels.table')">
+  <div class="table-wrapper" tabindex="0" role="group" :aria-label="t('ariaLabels.table')">
     <table>
       <slot />
     </table>
