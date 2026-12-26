@@ -3,6 +3,13 @@ import { mkdir, rm, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { ipxCacheDir, ipxCachePath, ipxOptions, ipxSource } from './server/utils/ipxCache'
 
+const initialThemeScript = `{
+  let mode
+  try { mode = localStorage.getItem('vueuse-color-scheme') } catch {}
+  const dark = mode === 'dark' || (mode !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+  document.documentElement.classList.add(dark ? 'dark' : 'light')
+}`
+
 export default defineNuxtConfig({
   modules: [
     '@nuxtjs/i18n',
@@ -14,7 +21,12 @@ export default defineNuxtConfig({
     'nuxt-schema-org',
   ],
 
-  app: { rootId: 'app' },
+  app: {
+    rootId: 'app',
+    head: {
+      script: [{ innerHTML: initialThemeScript, tagPriority: 'critical' }],
+    },
+  },
 
   css: ['@/assets/scss/main.scss'],
 
@@ -43,6 +55,8 @@ export default defineNuxtConfig({
       gmapsId: process.env.GMAPS_ID,
     },
   },
+
+  features: { inlineStyles: true },
 
   compatibilityDate: '2025-08-08',
 
