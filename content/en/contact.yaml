@@ -28,6 +28,12 @@ map:
     IP address and may set its own cookies. We won’t do that without your
     consent.
   cta: Show the Map
+  failure:
+    headline: The Map Couldn’t Load.
+    text:
+      Google can’t be reached right now, or your browser is blocking the map.
+      Check your connection, then try again.
+    cta: Try Again
 
 platforms:
   - icon: IconX

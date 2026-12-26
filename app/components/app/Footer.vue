@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const { t } = useI18n()
 const config = useRuntimeConfig()
-const year = ref(new Date().getFullYear())
+const year = useState('year', () => new Date().getFullYear())
 
 onMounted(() => {
   year.value = new Date().getFullYear()
