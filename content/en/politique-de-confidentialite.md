@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: 'Privacy policy for the Univerweb website, web agency in Algiers: data collected, third-party providers, cookies, and your rights.'
 createdAt: 2026-11-08
-updatedAt: 2026-12-02
+updatedAt: 2026-12-26
 ---
 
 ::lead
@@ -41,7 +41,7 @@ The third-party services listed above, in particular Google Maps, may set their 
 
 In accordance with the Algerian legal framework (Law No. 18-07 and Law No. 25-11), every individual has the right to access, rectify, and object to the processing of their data, and may lodge a complaint with the **National Authority for the Protection of Personal Data (ANPDP)**.
 
-These rights can be exercised directly with the agency by email at contact@univerweb.dz. We commit to responding within 30 days.
+These rights can be exercised directly with the agency by email at contact@univerweb.dz. We commit to responding within 10 days.
 
 ## Contact
 

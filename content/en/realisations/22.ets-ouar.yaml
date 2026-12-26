@@ -14,8 +14,9 @@ challenge:
 solution:
   - 'The “Our Partners” page presents the 24 manufacturers, each with its logo
     and description.'
-  - 'The three stores, in Kouba, Les Sources and Bab Ezzouar, appear at the foot
-    of every page, and a contact form protected against bots relays inquiries.'
+  - 'The three stores, in Kouba, Les Sources, and Bab Ezzouar, appear at the
+    foot of every page, and a contact form protected against bots relays
+    inquiries.'
   - 'A custom Drupal theme keeps pages light, under 450 KB for the home page,
     and Drupal’s cache serves pages that are already built.'
 result: 'Lighthouse performance score out of 100, on desktop.'

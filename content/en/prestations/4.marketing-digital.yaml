@@ -1,14 +1,14 @@
 seo:
-  title: 'Digital Marketing: SEO, SEA & Social Media'
+  title: 'Digital Marketing: SEO, SEA, and Social Media'
   description:
-    Univerweb improves your ranking on Google, manages your advertising
-    campaigns, and runs your social media, from 60,000 DA excl. VAT per month.
+    'Google rankings, online advertising, and social media: Univerweb gets you
+    noticed. Social media package from 60,000 DA excl. VAT per month.'
 title: Digital Marketing
 description:
   Be found on Google and present on social media, with results you can measure.
 
 createdAt: 2025-04-29
-updatedAt: 2026-12-01
+updatedAt: 2026-12-26
 
 icon: IconDigitalMarketing
 cta: Get More Visibility
@@ -29,7 +29,7 @@ solutions:
     - title: Search Engine Optimization (SEO)
       description:
         Improve your ranking in search engine results (Google, etc.) to attract
-        qualified organic traffic to your website.
+        visitors interested in what you do.
 
     - title: Online Advertising (SEA/SEM)
       description:
@@ -47,6 +47,7 @@ features:
   title: Key Elements of Our Strategies
   tags:
     - Goals set with you
+    - Targeted campaigns
     - Multiple channels
     - Measured results
     - Regular reports
@@ -90,16 +91,15 @@ faq:
 
     - question: Why does my business need digital marketing?
       answer:
-        To effectively reach an audience largely present online, increase your
-        visibility against competitors, generate qualified traffic, interact
-        with your customers, and precisely measure the return on investment of
-        your marketing actions.
+        Because your customers search, compare, and ask their questions online.
+        Digital marketing makes you visible at that moment, lets you answer
+        them, and measures what each action brings in.
 
     - question: Is digital marketing suitable for my industry?
       answer:
-        In the vast majority of cases, yes. Regardless of your B2B or B2C
-        sector, your customers are online. It’s about adapting the strategy,
-        channels, and messages to your specific target.
+        In the vast majority of cases, yes. Whatever your industry, B2B or B2C,
+        your customers are online. It’s about adapting the strategy, channels,
+        and messages to your specific target.
 
     - question: What digital marketing services do you offer?
       answer:
@@ -114,14 +114,14 @@ faq:
 
     - question: How long does it take to see results?
       answer:
-        It depends on the levers activated. SEA can generate quick results,
-        while SEO requires more time (several months) to produce significant and
+        It depends on the channels used. SEA can generate quick results, while
+        SEO requires more time (several months) to produce significant and
         lasting effects.
 
     - question: How do you measure campaign success?
       answer:
-        We define key performance indicators (KPIs) upstream, aligned with your
-        objectives (traffic, conversions, engagement, ROI, etc.), and use
+        We define key performance indicators (KPIs) in advance, aligned with
+        your objectives (traffic, conversions, engagement, ROI, etc.), and use
         analysis tools (Google Analytics, etc.) to precisely track and evaluate
         results in transparent reports.
 
