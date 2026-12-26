@@ -6,6 +6,7 @@ footer {
 
   padding: var(--spacing-48) var(--gutter);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--spacing-48);
   transform: translateY(var(--header-height));
 
@@ -43,8 +44,11 @@ footer {
   grid-template-columns: repeat(4, auto);
   justify-content: space-between;
   width: 12.5rem;
+  max-width: 100%;
 
   a {
+    @include touch-area(-0.625rem);
+
     display: grid;
     border-radius: var(--radius-pill);
 
@@ -74,6 +78,10 @@ footer {
   ul {
     display: flex;
     column-gap: var(--spacing-16);
+
+    a {
+      @include touch-area;
+    }
 
     li:not(:first-child) {
       position: relative;

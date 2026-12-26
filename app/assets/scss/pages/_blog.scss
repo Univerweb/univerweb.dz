@@ -164,6 +164,8 @@
     }
 
     ul > li > :is(a, button) {
+      @include touch-area;
+
       display: grid;
       border-radius: var(--radius-pill);
     }

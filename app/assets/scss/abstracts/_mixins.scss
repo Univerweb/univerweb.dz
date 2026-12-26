@@ -76,6 +76,19 @@
   }
 }
 
+@mixin touch-area($inset-inline: calc(var(--spacing-8) * -1)) {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline: $inset-inline;
+    height: 2.75rem;
+    translate: 0 -50%;
+  }
+}
+
 @mixin link-line {
   --link-line-color: var(--accent-color);
 

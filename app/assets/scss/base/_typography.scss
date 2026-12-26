@@ -19,6 +19,7 @@ body {
   background-color: var(--background-color);
   color: var(--text-color-body);
   font-family: var(--font-family);
+  overflow-wrap: break-word;
 
   .menu-open & {
     height: 100%;
@@ -37,6 +38,7 @@ h3,
   @include transition(color);
 
   color: var(--text-color-heading);
+  overflow-wrap: anywhere;
   text-wrap: balance;
 }
 

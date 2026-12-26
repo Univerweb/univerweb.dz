@@ -68,12 +68,22 @@
 }
 
 .services {
-  li:not(:last-child)::after {
-    @include transition(color);
+  column-gap: var(--spacing-16);
+  overflow-x: clip;
 
-    color: var(--text-color-muted);
-    content: '·';
-    margin-inline-start: var(--spacing-8);
+  li {
+    position: relative;
+
+    &::before {
+      @include transition(color);
+
+      content: '·';
+      position: absolute;
+      inset-inline-end: 100%;
+      width: var(--spacing-16);
+      color: var(--text-color-muted);
+      text-align: center;
+    }
   }
 }
 
