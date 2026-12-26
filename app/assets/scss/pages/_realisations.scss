@@ -85,9 +85,17 @@
   }
 
   .preview {
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 3 / 4;
     padding: var(--spacing-responsive);
-    overflow-y: scroll;
+    overflow: hidden;
+
+    @media (min-width: $bp-md) {
+      aspect-ratio: 1 / 1;
+    }
+
+    @media (min-width: $bp-lg) {
+      overflow-y: scroll;
+    }
 
     @supports not selector(::-webkit-scrollbar) {
       scrollbar-color: var(--accent-color) transparent;

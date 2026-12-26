@@ -3,6 +3,10 @@
 .more {
   display: grid;
   padding-block-start: var(--spacing-16);
+
+  .card-group ~ & {
+    padding-block-start: var(--spacing-32);
+  }
 }
 
 .card-group-scroll ~ .more {

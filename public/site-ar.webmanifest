@@ -8,7 +8,6 @@
   "start_url": "/ar",
   "theme_color": "#fff",
   "background_color": "#fff",
-  "orientation": "portrait",
   "display_override": ["window-controls-overlay", "minimal-ui"],
   "display": "standalone",
   "icons": [

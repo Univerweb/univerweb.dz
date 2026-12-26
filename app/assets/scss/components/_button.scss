@@ -4,6 +4,8 @@
 .link {
   @include link-line;
 
+  overflow-wrap: anywhere;
+
   :where(&) {
     @include typo(var(--font-size-20), $weight: 500);
 

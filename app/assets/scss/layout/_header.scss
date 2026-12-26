@@ -6,9 +6,10 @@ header:has(nav) {
 
   position: fixed;
   display: grid;
-  grid-template-columns: repeat(2, auto);
+  grid-template-columns: minmax(0, auto) auto;
   justify-content: space-between;
   align-items: center;
+  column-gap: var(--spacing-12);
   width: 100%;
   height: var(--header-height);
   padding-inline: max(var(--spacing-24), var(--gutter));
@@ -37,6 +38,11 @@ header:has(nav) {
 
   .menu-closing & {
     transition-delay: var(--duration-base);
+  }
+
+  svg {
+    max-width: 100%;
+    height: auto;
   }
 }
 
@@ -168,6 +174,7 @@ header:has(nav) {
   column-gap: var(--spacing-16);
 
   > * {
+    @include touch-area;
     @include transition(color);
 
     color: var(--text-color-heading);
