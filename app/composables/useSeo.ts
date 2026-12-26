@@ -23,6 +23,7 @@ export function useSeo(options: Options) {
   const pageSlug = typeof options.page === 'object' && options.page.slug === true
 
   const locales = { fr: 'fr_FR', en: 'en_US', ar: 'ar_DZ' }
+  const themeColors = { light: '#fff', dark: '#00142e' }
 
   const defaultOgImage = computed(() => baseUrl(`/images/univerweb${locale.value === 'ar' ? '-ar' : ''}.png`))
   const defaultOgImageWidth = 2400
@@ -83,7 +84,10 @@ export function useSeo(options: Options) {
     twitterSite: '@Univerweb',
     twitterImageAlt: ogImageAlt,
     colorScheme: 'light dark',
-    themeColor: computed(() => mode.value === 'dark' ? '#00142e' : '#fff'),
+    themeColor: computed(() => (['light', 'dark'] as const).map(scheme => ({
+      media: `(prefers-color-scheme: ${scheme})`,
+      content: themeColors[mode.store.value === 'auto' ? scheme : mode.store.value],
+    }))),
     appleMobileWebAppTitle: ogSiteName,
   })
 

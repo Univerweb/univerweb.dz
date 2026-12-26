@@ -27,11 +27,19 @@
       height: var(--spacing-8);
       border-radius: var(--radius-pill);
       background-color: var(--text-color-muted);
+
+      @include forced-colors {
+        background-color: ButtonText;
+      }
     }
 
     &[aria-current='true']::before {
       width: var(--spacing-16);
       background-color: var(--text-color-heading);
+
+      @include forced-colors {
+        background-color: Highlight;
+      }
     }
 
     @media (hover: hover) {

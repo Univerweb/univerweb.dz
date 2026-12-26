@@ -85,8 +85,11 @@
   }
 
   .preview {
+    @include transition(background-color);
+
     aspect-ratio: 3 / 4;
     padding: var(--spacing-responsive);
+    background-color: var(--surface-color);
     overflow: hidden;
 
     @media (min-width: $bp-md) {

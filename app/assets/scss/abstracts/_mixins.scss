@@ -52,6 +52,12 @@
   transition: $transitions;
 }
 
+@mixin forced-colors {
+  @media (forced-colors: active) {
+    @content;
+  }
+}
+
 @mixin reduced-motion {
   @media (prefers-reduced-motion: reduce) {
     @content;

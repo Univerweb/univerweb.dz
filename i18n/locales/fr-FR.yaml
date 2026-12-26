@@ -21,9 +21,7 @@ ariaLabels:
   langSwitch: Switch to English
   scrollToProjects: Aller à la section des projets
   viewProject: Voir la réalisation {client}
-  theme:
-    light: Passer au mode clair
-    dark: Passer au mode sombre
+  darkMode: Mode sombre
   menu:
     open: Ouvrir le menu
     close: Fermer le menu
@@ -32,14 +30,15 @@ ariaLabels:
   joinUs: Rejoignez-nous sur
   projectNavigation: Navigation entre les projets
   copy: Copier le lien de l’article
-  x: Partager cet article sur X
-  linkedIn: Partager cet article sur LinkedIn
+  x: Partager cet article sur X (nouvel onglet)
+  linkedIn: Partager cet article sur LinkedIn (nouvel onglet)
+  author: '{name} (nouvel onglet)'
   directions: Obtenir l’itinéraire (nouvel onglet)
   slide: Afficher la carte {index} sur {count}
+  table: Tableau
 
 actions:
   skipLink:
-    header: Aller à l’en-tête
     main: Aller au contenu principal
     footer: Aller au pied de page
   requestMeeting:
@@ -54,14 +53,14 @@ headings:
   services: Prestations
   technologiesUsed: Technologies utilisées
   about: À propos de {client}
-  otherSimilar: Autres projets similaires
+  otherSimilar: Réalisations similaires
   challenge: La demande du client
   solution: La solution
   result: Le résultat
   testimonial: Le mot du client
   otherTurnkey: Nos autres prestations
   mapLocation: Où nous trouver
-  otherContact: Autres moyens pour nous contacter
+  otherContact: Autres moyens de nous contacter
   manager: Gérant
   support: Support technique
   shareArticle: Partager l’article
@@ -94,7 +93,7 @@ services:
       - IconIllustrator
       - IconInDesign
   webdesign:
-    name: WebDesign
+    name: Webdesign
   uxui:
     name: UX/UI Design
     icon:
@@ -127,11 +126,10 @@ services:
 alt:
   founder: Portrait de Houssem Nedjar, fondateur d’Univerweb.
   banner:
-    Bannière du site web de {client}, montrant notamment son logo et son menu de
-    navigation.
+    '{client} : bannière du site web, avec son logo et son menu de navigation.'
   preview:
-    Capture d’écran complète d’une page du site web de {client}, montrant sa
-    structure et son contenu.
+    '{client} : capture d’écran complète d’une page du site web, avec sa
+    structure et son contenu.'
 
 blog:
   createdAt: Publié le

@@ -7,7 +7,7 @@ createdAt: 2017-07-03
 updatedAt: 2026-12-08
 about:
   'Based in Algiers, Corim is a real estate agency that sells and rents
-  apartments, villas, buildings, land, commercial premises and warehouses.'
+  apartments, villas, buildings, land, commercial premises, and warehouses.'
 challenge:
   'Corim’s request came down to three points: create its visual identity;
   publish detailed listings of its properties for sale and for rent; help
@@ -18,7 +18,7 @@ solution:
     across the 57 municipalities of Algiers; its title was generated
     automatically, such as “66 m² Apartment for Sale in El Achour”; the agency
     also recorded its clients’ requests there, from property type to budget.'
-  - 'Photos, a map and features accompanied each property, and a search by
+  - 'Photos, a map, and features accompanied each property, and a search by
     criteria led to the right one.'
 result:
   'Fields to describe a property, of which only those relevant to its type were

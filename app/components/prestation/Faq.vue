@@ -45,6 +45,7 @@ const leave = (el: Element) => nextTick(() => setHeight(el, '0', 'hidden'))
         <div
           v-show="activeIndex === index"
           :id="`faq-panel-${index + 1}`"
+          role="region"
           :aria-labelledby="`faq-header-${index + 1}`"
           :aria-hidden="activeIndex !== index"
           class="columns-1"

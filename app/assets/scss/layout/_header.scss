@@ -131,6 +131,7 @@ header:has(nav) {
       visibility: visible;
       opacity: 1;
       transform: translateY(0);
+      transition-property: opacity, transform, background-size;
       transition-delay: calc(
         var(--duration-base) + var(--item-number) * var(--duration-stagger)
       );
@@ -267,6 +268,10 @@ header:has(nav) {
   span {
     background-color: currentcolor;
     height: 0.0938rem;
+
+    @include forced-colors {
+      background-color: ButtonText;
+    }
   }
 
   .top {

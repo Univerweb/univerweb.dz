@@ -4,6 +4,9 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 concurrency:
   group: ci-${{ github.event.pull_request.number }}
   cancel-in-progress: true
@@ -25,9 +28,7 @@ jobs:
           node-version: 26
 
       - name: 📦 Configuration de pnpm
-        uses: pnpm/action-setup@v6
-        with:
-          version: 12
+        run: npm install --global pnpm@12
 
       - name: 📥 Installation des dépendances
         run: pnpm install --frozen-lockfile

@@ -2,7 +2,7 @@
 title: Legal Notice
 description: 'Legal notice for the Univerweb website, web agency in Algiers: publisher, hosting, intellectual property, and applicable law.'
 createdAt: 2026-11-08
-updatedAt: 2026-12-02
+updatedAt: 2026-12-26
 ---
 
 ::lead
@@ -14,13 +14,13 @@ In accordance with the provisions of applicable legislation, here is the legal i
 The [univerweb.dz](https://univerweb.dz) website is published by:
 
 - Company name: Univerweb
-- Legal status: Single-Member Limited Liability Company (EURL)
-- Share capital: 400,000 DA
+- Legal form: Single-Member Limited Liability Company (EURL)
+- Share capital: 400,000 DA
 - Manager and Publication Director: Hocem Nedjar
 - Head office: 62 Coop. El Mebnia, Birkhadem 16 029, Algiers, Algeria
 - Commercial Register (RC): 11 B 0987186 - 16/00
-- Tax Identification Number (NIF): 0011 16 0987186 77
-- Tax Article (AI): 16 12 1632406
+- Tax Identification Number (NIF): 0 011 1609 87186 77
+- Tax Article (AI): 1612 1632406
 - Contact: contact@univerweb.dz
 - Activity: Web agency, custom website design, hosting, and maintenance.
 
