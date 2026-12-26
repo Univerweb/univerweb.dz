@@ -2,7 +2,7 @@
 title: Politique de confidentialité
 description: 'Politique de confidentialité du site d’Univerweb, agence web à Alger : données collectées, prestataires tiers, cookies et vos droits.'
 createdAt: 2026-11-08
-updatedAt: 2026-12-02
+updatedAt: 2026-12-26
 ---
 
 ::lead
@@ -11,7 +11,7 @@ Conformément à la législation en vigueur relative à la protection des donné
 
 ## Cadre légal
 
-Conformément à la **loi n° 18-07 du 10 juin 2018 relative à la protection des personnes physiques dans le traitement des données à caractère personnel, modifiée et complétée par la loi n° 25-11 du 24 juillet 2025**, Univerweb, dont le siège social est situé au 62 Coop. El Mebnia, Birkhadem 16 029, Alger, Algérie (contact@univerweb.dz), s’engage en qualité de responsable du traitement à assurer la protection, la confidentialité et la sécurité de vos données.
+Conformément à la **loi n° 18-07 du 10 juin 2018 relative à la protection des personnes physiques dans le traitement des données à caractère personnel, modifiée et complétée par la loi n° 25-11 du 24 juillet 2025**, Univerweb, dont le siège social est situé au 62 Coop. El Mebnia, Birkhadem 16 029, Alger, Algérie (contact@univerweb.dz), s’engage en qualité de responsable du traitement à assurer la protection, la confidentialité et la sécurité de vos données.
 
 ## Données collectées : le strict minimum
 
@@ -39,9 +39,9 @@ Les services tiers cités ci-dessus, en particulier Google Maps, peuvent dépose
 
 ## Droits des utilisateurs
 
-Conformément au cadre légal algérien (loi n° 18-07 et loi n° 25-11), toute personne dispose d’un droit d’accès, de rectification et d’opposition au traitement de ses données, et peut introduire une réclamation auprès de l’**Autorité nationale de protection des données à caractère personnel (ANPDP)**.
+Conformément au cadre légal algérien (loi n° 18-07 et loi n° 25-11), toute personne dispose d’un droit d’accès, de rectification et d’opposition au traitement de ses données, et peut introduire une réclamation auprès de l’**Autorité nationale de protection des données à caractère personnel (ANPDP)**.
 
-Ces droits s’exercent directement auprès de l’agence par e-mail à contact@univerweb.dz. Nous nous engageons à répondre dans un délai de 30 jours.
+Ces droits s’exercent directement auprès de l’agence par e-mail à contact@univerweb.dz. Nous nous engageons à répondre dans un délai de 10 jours.
 
 ## Contact
 

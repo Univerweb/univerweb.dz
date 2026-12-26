@@ -2,14 +2,14 @@ seo:
   title: Web Hosting, .dz Domain Names, and Email
   description:
     Univerweb hosts your website with a .dz domain name, professional email
-    addresses, and an SSL certificate, from 5,000 to 58,000 DA excl. VAT per
+    addresses, and an SSL certificate, from 5,000 to 58,000 DA excl. VAT per
     year.
 title: Web Hosting
 description:
   Your website, domain name, and email in one place, with one point of contact.
 
 createdAt: 2025-04-29
-updatedAt: 2026-12-01
+updatedAt: 2026-12-26
 
 icon: IconWebHosting
 cta: Host Your Website
@@ -39,7 +39,7 @@ solutions:
         secure hosting, adapted to your projects (static sites, CMS, web
         applications, etc.), with varied plans to meet your resource needs.
 
-    - title: Professional Messaging
+    - title: Business Email
       description:
         Create personalized email addresses with your domain name
         (contact@yourdomain.dz). Communicate professionally and strengthen your
@@ -47,19 +47,19 @@ solutions:
 
     - title: SSL Certificate
       description:
-        Secure data exchanged with your website as well as connections to your
-        professional messaging associated with your domain name. Essential for
-        user confidence and the security of your communications.
+        Secure data exchanged with your website as well as connections to the
+        business email linked to your domain name. Essential for user confidence
+        and the security of your communications.
 
 features:
   title: Key Elements of Our Offer
   tags:
     - Optimal loading speed
     - HTTP/3 Support
-    - Adapted bandwidth
+    - Bandwidth that fits your needs
     - Enhanced security
     - Automatic backups
-    - Scalability (Resource evolution via plan change)
+    - Plans you can upgrade
     - Intuitive control panel
     - Responsive technical support
     - Scalable storage
@@ -69,15 +69,14 @@ process:
   steps:
     - title: Understand Your Needs
       description:
-        We analyze your needs to best adapt our hosting offer to your digital
-        project.
+        We start from your needs to choose the hosting plan that suits you.
 
     - title: Service Activation
       description:
         We proceed with the technical setup of your entire offer (domain name,
-        hosting, messaging, and SSL certificate).
+        hosting, email, and SSL certificate).
 
-    - title: Getting Started Assistance
+    - title: Help Getting Started
       description:
         We help you get started with the intuitive control panel to easily
         manage your services daily.
@@ -97,15 +96,13 @@ faq:
         there is a problem.
 
     - question: Do you only host websites that you create?
-      answer:
-        No, we offer hosting for the websites that we create, but also if you
-        already have an existing website (created by another agency).
+      answer: No, we also host websites created by other agencies.
 
     - question: Will my website and emails be secure with your offer?
       answer:
         Yes. Our offer includes comprehensive security measures. The SSL
-        certificate secures your website connection as well as that of your
-        professional messaging associated with your domain name.
+        certificate secures your website connection as well as that of the
+        business email linked to your domain name.
 
     - question: Is the SSL certificate included in the offer?
       answer:
@@ -114,8 +111,8 @@ faq:
 
     - question: Can I easily manage my hosting?
       answer:
-        Absolutely! We provide you with an intuitive control panel to manage
-        your files, databases, and hosting settings with ease.
+        Yes. A control panel lets you manage your files, databases, and hosting
+        settings yourself.
 
     - question: What does technical support cover?
       answer:
@@ -123,7 +120,7 @@ faq:
         management, SSL certificate activation, and the functioning of your
         professional email accounts.
 
-    - question: What are the costs associated with web hosting?
+    - question: How much does web hosting cost?
       answer:
         'Our hosting plans range from 5,000 to 58,000 DA excl. VAT per year. The
         price varies mainly based on the selected disk storage capacity and the

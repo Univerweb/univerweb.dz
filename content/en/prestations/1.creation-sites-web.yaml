@@ -9,7 +9,7 @@ description:
   evolving for years.
 
 createdAt: 2025-04-29
-updatedAt: 2026-12-02
+updatedAt: 2026-12-26
 
 icon: IconWebsiteCreation
 cta: Create Your Website
@@ -49,42 +49,35 @@ solutions:
 
     - title: Institutional Website
       description:
-        Develop a complete platform for an organization, an administration, or
-        an association. Share your missions and key information, and assert your
-        official image with a large-scale online presence.
+        'A complete website for an organization, a public body, or an
+        association: its missions, official information, and news, all easy to
+        find.'
 
     - title: News Website
       description:
-        Create a dynamic portal to publish and organize information, press
-        articles, or news on one or more subjects. Ideal for media outlets,
-        associations, or organizations wishing to regularly disseminate fresh
-        content.
+        A website to publish your articles and sort them by topic and date. It
+        suits media outlets, associations, and any organization that publishes
+        often.
 
     - title: E-catalog Website
       description:
-        Present your entire range of products or services online in a structured
-        and aesthetic manner. An interactive digital tool to inform your
-        customers in detail, without the direct transactional aspect of an
-        online store.
+        'Your products or services, sorted and presented in detail: customers
+        browse them, then contact you. No online payment.'
 
     - title: Blog
       description:
-        Share your expertise, publish articles, news, or guides in your field.
-        Engage your audience, demonstrate your know-how, and improve your
-        natural referencing (SEO) by becoming a recognized source of
-        information.
+        Articles and advice about your field. They show your expertise and help
+        future customers find you on Google.
 
     - title: Showcase Website
       description:
-        Create an essential online presence to present your activity, your
-        services, and your contact information. Ideal for establishing your
-        credibility and being easily found by your potential customers online.
+        'The essentials of your business in a few pages: what you do, your
+        services, your contact details. Enough to be found and to inspire trust.'
 
     - title: One-Page Website
       description:
-        Concentrate your essential message on a single impactful page. Ideal for
-        an event, a specific product, a portfolio, or a concise presentation
-        that captures attention and encourages quick action.
+        Your whole message on a single page, clear and quick to read. Ideal for
+        an event, a product, or a portfolio.
 
 features:
   title: Key Elements of Your Website
@@ -96,9 +89,9 @@ features:
     - Fluid and intuitive UX
     - Responsive design
     - Web accessibility
-    - SEO Optimization
+    - Search engine optimization
     - Structured data
-    - Integration of analytical tools
+    - Analytics integration
 
 process:
   title: Our Creation Process
@@ -106,7 +99,7 @@ process:
     - title: Project Definition & Briefing
       description: Understanding your needs, objectives, and vision.
 
-    - title: Design & UX/UI Design
+    - title: UX/UI Design
       description:
         Structuring information and creating an optimal user experience.
 
@@ -125,16 +118,14 @@ faq:
   questions:
     - question: Do you need my content to create my website?
       answer:
-        Yes, content (texts, images, videos) is a crucial element for creating
-        your website. Ideally, we need the final content as early as possible to
-        design and develop the pages efficiently and optimally. We can assist
-        you in structuring your content.
+        'Yes: your text, photos, and videos make up a large part of the website.
+        The sooner we have them, the better we can design the pages. We can help
+        you organize them.'
 
-    - question: Do you offer help with writing content for my website?
+    - question: Can you help me write the text for my website?
       answer:
-        Yes, in addition to creating your site, we can offer you help with
-        writing your texts or guide you towards specialized partners to create
-        impactful content optimized for the web.
+        Yes. We can help you write your text or put you in touch with
+        specialized writers.
 
     - question: How long does it take to create a website?
       answer:
@@ -144,12 +135,10 @@ faq:
 
     - question: Will my site be adapted for mobile phones and tablets?
       answer:
-        Absolutely! Responsive design (adaptation to all screen types) is
-        essential today. All the websites we create are natively designed to
-        offer an optimal user experience on smartphones, tablets, and desktop
-        computers.
+        'Yes. All our websites adapt to the screen size: they read just as well
+        on a phone or tablet as on a computer.'
 
-    - question: Will my site be optimized for search engine optimization (SEO)?
+    - question: Will my site be optimized for search engines (SEO)?
       answer:
         Yes, all our websites are optimized for SEO. We ensure your site has a
         suitable structure, fast loading times, and optimized content to improve
@@ -173,8 +162,8 @@ faq:
     - question: Do you offer website maintenance services after its launch?
       answer:
         Yes, we offer maintenance packages to ensure the security, regular
-        updates (CMS, plugins), and continuous performance of your site after
-        its launch, allowing you to focus on your main activity.
+        updates (CMS and modules), and continuous performance of your site after
+        its launch, so you can focus on your core business.
 
     - question: What is the cost of a website?
       answer:
