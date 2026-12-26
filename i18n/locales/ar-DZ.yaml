@@ -4,16 +4,16 @@ nuxtSiteConfig:
 site:
   name: '@:nuxtSiteConfig.name'
   logo: 'شعار @:nuxtSiteConfig.name'
-  founderJobTitle: المؤسس والمدير
+  founderJobTitle: المؤسس والمسيّر
   byline: '{role}، {company}'
 
 navigation:
   menu:
-    realisations: آخر الأعمال
+    realisations: أعمالنا
     prestations: الخدمات
     agence: الوكالة
     contact: التواصل معنا
-    blog: مدوّنة
+    blog: المدوّنة
   previous: ⇢ السابق
   next: التالي ⇠
 
@@ -27,9 +27,9 @@ ariaLabels:
   menu:
     open: فتح القائمة
     close: إغلاق القائمة
-  mobile: جوال
+  mobile: الهاتف المحمول
   email: البريد الإلكتروني
-  joinUs: انضم إلينا على
+  joinUs: انضموا إلينا على
   projectNavigation: التنقل بين المشاريع
   copy: نسخ رابط المقال
   x: مشاركة هذا المقال على X
@@ -47,7 +47,7 @@ actions:
     text: لنتحدث عنه
   visit: زيارة الموقع
   viewProject: عرض المشروع
-  copy: نسخ!
+  copy: تم النسخ!
   directions: الحصول على الاتجاهات
 
 headings:
@@ -62,8 +62,8 @@ headings:
   otherTurnkey: خدماتنا الأخرى
   mapLocation: أين تجدوننا
   otherContact: طرق أخرى للتواصل معنا
-  manager: مسيّر
-  support: دعم تقني
+  manager: المسيّر
+  support: الدعم التقني
   shareArticle: مشاركة المقال
   relatedArticles: اقرأ أيضًا
 
@@ -84,7 +84,7 @@ services:
     icon:
       - IconIllustrator
   charter:
-    name: تصميم الهوية البصرية
+    name: الميثاق الجرافيكي
     icon:
       - IconIllustrator
       - IconInDesign
@@ -126,8 +126,8 @@ services:
 
 alt:
   founder: صورة حسام نجار، مؤسس يونيفارواب.
-  banner: لافتة موقع الويب ل{client}، تعرض بشكل خاص شعاره وقائمة التنقل.
-  preview: لقطة شاشة كاملة لصفحة من موقع الويب ل{client}، تعرض هيكلها ومحتواها.
+  banner: لافتة موقع الويب لـ{client}، ويظهر فيها شعاره وقائمة التنقل.
+  preview: لقطة شاشة كاملة لصفحة من موقع الويب لـ{client}، تُظهر هيكلها ومحتواها.
 
 blog:
   createdAt: نُشر في
