@@ -5,8 +5,7 @@ seo:
     professionnelles et certificat SSL, de 5 000 à 58 000 DA HT par an.'
 title: Hébergement web
 description:
-  Votre site, votre nom de domaine et vos e-mails au même endroit, avec un seul
-  interlocuteur.
+  Votre site, votre nom de domaine et vos e-mails réunis au même endroit.
 
 createdAt: 2025-04-29
 updatedAt: 2026-12-26
@@ -23,8 +22,8 @@ intro:
     d’adresses e-mail à votre nom.
 
   - Nous réunissons ces quatre services, en complément de la création de votre
-    site ou pour un site existant. Vous n’avez qu’un interlocuteur, qui sait où
-    intervenir en cas de problème.
+    site ou pour un site existant. En cas de problème, vous n’avez pas à
+    chercher qui appeler.
 
 solutions:
   title: Nos solutions d’hébergement web
@@ -96,9 +95,9 @@ faq:
   questions:
     - question: Pourquoi choisir notre offre intégrée pour votre site web ?
       answer:
-        Parce que vous n’avez qu’un interlocuteur pour le site, l’hébergement,
-        le nom de domaine et les e-mails. Comme nous connaissons votre site,
-        nous savons où intervenir en cas de problème.
+        Parce que le site, l’hébergement, le nom de domaine et les e-mails sont
+        gérés ensemble. Comme nous connaissons votre site, nous savons où
+        intervenir en cas de problème.
 
     - question: Hébergez-vous uniquement les sites que vous créez ?
       answer: Non, nous hébergeons aussi les sites créés par d’autres agences.

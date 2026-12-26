@@ -5,8 +5,7 @@ seo:
     addresses, and an SSL certificate, from 5,000 to 58,000 DA excl. VAT per
     year.
 title: Web Hosting
-description:
-  Your website, domain name, and email in one place, with one point of contact.
+description: Your website, domain name, and email, all in one place.
 
 createdAt: 2025-04-29
 updatedAt: 2026-12-26
@@ -21,8 +20,8 @@ intro:
   - To be online, a website needs hosting, a domain name so people can find it,
     an SSL certificate to secure exchanges, and email addresses in your name.
   - We bring these four services together, alongside the creation of your
-    website or for an existing site. You have just one point of contact, who
-    knows where to step in if there is a problem.
+    website or for an existing site. If something goes wrong, you don’t have to
+    wonder whom to call.
 
 solutions:
   title: Our Web Hosting Solutions
@@ -91,9 +90,9 @@ faq:
   questions:
     - question: Why choose our integrated offer for your website?
       answer:
-        Because you have one point of contact for the website, hosting, domain
-        name, and email. Since we know your site, we know where to step in if
-        there is a problem.
+        Because the website, hosting, domain name, and email are managed
+        together. Since we know your site, we know where to step in if there is
+        a problem.
 
     - question: Do you only host websites that you create?
       answer: No, we also host websites created by other agencies.
