@@ -5,10 +5,18 @@ on:
   schedule:
     - cron: '0 6 23 2 *'
 
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
 jobs:
   generate-and-deploy:
     runs-on: ubuntu-latest
     environment: production
+    timeout-minutes: 30
 
     steps:
       - name: 📦 Récupération du dépôt
@@ -20,9 +28,7 @@ jobs:
           node-version: 26
 
       - name: 📦 Configuration de pnpm
-        uses: pnpm/action-setup@v6
-        with:
-          version: 12
+        run: npm install --global pnpm@12
 
       - name: 📥 Installation des dépendances
         run: pnpm install
@@ -53,109 +59,116 @@ jobs:
           GMAPS_KEY: ${{ secrets.PROD_GMAPS_KEY }}
           GMAPS_ID: ${{ secrets.PROD_GMAPS_ID }}
 
-      - name: 🔍 Vérification des fichiers générés
-        run: ls -la .output/public
-
-      - name: ❌ Échec si .output/public est vide
+      - name: 🔍 Contrôle des fichiers générés
+        id: generated
         run: |
-          if [ -z "$(ls -A .output/public)" ]; then
-            echo "❌ Le dossier .output/public est vide. La génération a échoué."
+          build=$(grep -o '_payload.json?_b=[a-z0-9-]*' .output/public/index.html | head -1 | cut -d= -f2)
+          asset=$(grep -o '/_nuxt/[A-Za-z0-9_-]*\.js' .output/public/index.html | head -1)
+          if [ -z "$build" ] || [ -z "$asset" ]; then
+            echo "❌ Accueil absent, ou sans numéro de version ni script. Déploiement annulé."
             exit 1
           fi
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+          echo "asset=$asset" >> "$GITHUB_OUTPUT"
 
       - name: 🔐 Configuration de la connexion SSH
         run: |
           install -m 700 -d ~/.ssh
+          install -m 600 /dev/null ~/.ssh/deploy
           printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy
-          chmod 600 ~/.ssh/deploy
-          ssh-keyscan -H "$SSH_HOST" >> ~/.ssh/known_hosts
+          echo "production $SSH_HOST_KEY" > ~/.ssh/known_hosts
+          cat > ~/.ssh/config <<EOF
+          Host production
+            HostName $SSH_HOST
+            HostKeyAlias production
+            User $SSH_USER
+            IdentityFile ~/.ssh/deploy
+            IdentitiesOnly yes
+            StrictHostKeyChecking yes
+            ConnectTimeout 15
+            ConnectionAttempts 3
+            ServerAliveInterval 15
+          EOF
         env:
           SSH_KEY: ${{ secrets.PROD_SSH_KEY }}
           SSH_HOST: ${{ secrets.PROD_HOST }}
+          SSH_USER: ${{ secrets.PROD_USER }}
+          SSH_HOST_KEY: ${{ secrets.PROD_HOST_KEY }}
 
       - name: 📤 Envoi des fichiers modifiés dans le dossier de transit
+        timeout-minutes: 10
         run: |
           rsync -rlz --checksum --delete --mkpath --stats \
-            -e "ssh -i $HOME/.ssh/deploy" \
-            .output/public/ "$SSH_USER@$SSH_HOST:$STAGING/"
-        env:
-          SSH_HOST: ${{ secrets.PROD_HOST }}
-          SSH_USER: ${{ secrets.PROD_USER }}
-          STAGING: /var/www/vhosts/univerweb.dz/deploy-staging
+            .output/public/ production:/var/www/vhosts/univerweb.dz/deploy-staging/
 
       - name: 🔄 Mise en ligne sans coupure
         id: live
-        uses: appleboy/ssh-action@v1
-        with:
-          host: ${{ secrets.PROD_HOST }}
-          username: ${{ secrets.PROD_USER }}
-          key: ${{ secrets.PROD_SSH_KEY }}
-          port: 22
-          script: |
-            set -e
-            STAGING=/var/www/vhosts/univerweb.dz/deploy-staging
-            WEBROOT=/var/www/vhosts/univerweb.dz/httpdocs
-            PREVIOUS=/var/www/vhosts/univerweb.dz/deploy-previous
-            if [ -z "$(ls -A "$STAGING")" ]; then
-              echo "❌ Le dossier de transit est vide. Mise en ligne annulée."
-              exit 1
-            fi
-            rm -rf "$PREVIOUS"
-            cp -al "$WEBROOT" "$PREVIOUS"
-            if ! { rsync -a --exclude='*.html' "$STAGING/" "$WEBROOT/" &&
-              rsync -a --delete-after --filter='P /.*' "$STAGING/" "$WEBROOT/"; }; then
-              rsync -a --delete --filter='P /.*' "$PREVIOUS/" "$WEBROOT/"
-              echo "❌ Mise en ligne interrompue, version précédente remise en ligne."
-              exit 1
-            fi
+        timeout-minutes: 5
+        run: |
+          ssh production bash -s "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" <<'EOF'
+          set -e
+          cd /var/www/vhosts/univerweb.dz
+          exec 9> deploy.lock
+          flock -w 120 9
+          if [ ! -f deploy-staging/index.html ]; then
+            echo "❌ Le dossier de transit est vide. Mise en ligne annulée."
+            exit 1
+          fi
+          rm -rf deploy-previous
+          cp -al httpdocs deploy-previous
+          echo "$1" > deploy-run
+          if ! { rsync -a --exclude='*.html' deploy-staging/ httpdocs/ &&
+            rsync -a --delete-after --filter='P /.*' deploy-staging/ httpdocs/; }; then
+            rsync -a --delete --filter='P /.*' deploy-previous/ httpdocs/
+            echo "❌ Mise en ligne interrompue, version précédente remise en ligne."
+            exit 1
+          fi
+          EOF
 
       - name: 🩺 Contrôle du site en ligne
+        timeout-minutes: 5
         run: |
-          build=$(grep -o '_payload.json?_b=[a-z0-9-]*' .output/public/index.html | head -1 | cut -d= -f2)
-          check() {
+          retry() {
             for attempt in 1 2 3 4 5; do
-              code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE_URL$1")
-              [ "$code" = "$2" ] && return 0
+              "$@" && return 0
               sleep 5
             done
-            echo "❌ $1 : $code au lieu de $2"
+            echo "❌ Contrôle en échec : $*"
             return 1
           }
-          failed=0
-          for path in / /realisations /prestations /blog /agence /contact /en /ar; do
-            check "$path" 200 || failed=1
+          version() {
+            curl -s -m 10 "$BASE_URL/" | grep -q "_b=$BUILD"
+          }
+          status() {
+            [ "$(curl -s -m 10 -o /dev/null -w '%{http_code}' "$BASE_URL$2")" = "$1" ]
+          }
+          retry version
+          for path in /realisations /prestations /blog /agence /contact /en /ar "$ASSET"; do
+            retry status 200 "$path"
           done
-          check /page-inexistante-controle 404 || failed=1
-          home=$(curl -s "$BASE_URL/")
-          if ! grep -q "_b=$build" <<< "$home"; then
-            echo "❌ L’accueil en ligne n’est pas la version générée ($build)."
-            failed=1
-          fi
-          asset=$(grep -o '/_nuxt/[A-Za-z0-9_-]*\.js' <<< "$home" | head -1)
-          check "$asset" 200 || failed=1
-          [ "$failed" = 0 ] || exit 1
-          echo "✅ Site en ligne : pages, 404, version $build et assets vérifiés."
+          retry status 404 /page-inexistante-controle
+          echo "✅ Site en ligne : version $BUILD, pages, script et 404 vérifiés."
         env:
           BASE_URL: ${{ secrets.PROD_BASE_URL }}
+          BUILD: ${{ steps.generated.outputs.build }}
+          ASSET: ${{ steps.generated.outputs.asset }}
 
       - name: ⏪ Retour à la version précédente
-        if: failure() && steps.live.outcome == 'success'
-        uses: appleboy/ssh-action@v1
-        with:
-          host: ${{ secrets.PROD_HOST }}
-          username: ${{ secrets.PROD_USER }}
-          key: ${{ secrets.PROD_SSH_KEY }}
-          port: 22
-          script: |
-            set -e
-            WEBROOT=/var/www/vhosts/univerweb.dz/httpdocs
-            PREVIOUS=/var/www/vhosts/univerweb.dz/deploy-previous
-            if [ -z "$(ls -A "$PREVIOUS" 2>/dev/null)" ]; then
-              echo "❌ Aucune version précédente disponible."
-              exit 1
-            fi
-            rsync -a --delete --filter='P /.*' "$PREVIOUS/" "$WEBROOT/"
-            echo "⏪ Version précédente remise en ligne."
+        if: ${{ !success() && steps.live.outcome != 'skipped' }}
+        timeout-minutes: 5
+        run: |
+          ssh production bash -s "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" <<'EOF'
+          set -e
+          cd /var/www/vhosts/univerweb.dz
+          exec 9> deploy.lock
+          flock -w 120 9
+          if [ "$(cat deploy-run 2> /dev/null)" != "$1" ]; then
+            echo "La mise en ligne n’avait pas commencé : le site n’a pas changé."
+            exit 0
+          fi
+          rsync -a --delete --filter='P /.*' deploy-previous/ httpdocs/
+          echo "⏪ Version précédente remise en ligne."
+          EOF
 
       - name: ✅ Déploiement terminé avec succès
         run: echo "🚀 Le site a été déployé avec succès sur univerweb.dz"
