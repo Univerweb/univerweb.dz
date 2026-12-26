@@ -140,13 +140,13 @@
 
 @keyframes reveal {
   from {
-    opacity: 0;
+    opacity: var(--reveal-from, 0.001);
     translate: 0 var(--spacing-12);
   }
 }
 
 @keyframes reveal-fade {
   from {
-    opacity: 0;
+    opacity: var(--reveal-from, 0.001);
   }
 }

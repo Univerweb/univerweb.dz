@@ -6,6 +6,8 @@ const { baseUrl } = useUrl()
 const img = useImage()
 const config = useRuntimeConfig()
 
+const { reveal } = useReveal()
+
 const { data: contact } = useContact()
 
 const founderImage = img(founder.image, { format: 'jpg', width: 864, height: 1152 })
@@ -69,7 +71,7 @@ const onBeforeEnter = async () => {
   <NuxtLoadingIndicator color="repeating-linear-gradient(to right, var(--accent-color) 0%, var(--text-color-heading) 50%, var(--accent-color) 100%)" />
   <NuxtLayout>
     <AppHeader />
-    <NuxtPage id="main" :transition="{ name: 'page', mode: 'out-in', onBeforeEnter }" />
+    <NuxtPage id="main" :transition="{ name: 'page', mode: 'out-in', onBeforeEnter, onAfterEnter: reveal }" />
     <LazyAppFooter />
   </NuxtLayout>
 </template>

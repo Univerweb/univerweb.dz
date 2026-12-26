@@ -64,6 +64,25 @@
   }
 }
 
+@mixin reveal {
+  animation: reveal var(--duration-reveal) var(--ease-reveal) backwards;
+  animation-delay: calc(
+    var(--reveal-index, 0) * var(--duration-reveal-stagger)
+  );
+
+  @include reduced-motion {
+    animation-name: reveal-fade;
+  }
+}
+
+@mixin reveal-row($columns) {
+  @for $index from 1 through $columns {
+    > :nth-child(#{$columns}n + #{$index}) {
+      --reveal-index: #{$index - 1};
+    }
+  }
+}
+
 @mixin hover-focus {
   &:focus-visible {
     @content;
