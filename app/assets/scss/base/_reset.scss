@@ -10,6 +10,16 @@
   @include focus-ring;
 }
 
+[tabindex='-1']:focus-visible {
+  outline: none;
+}
+
+a,
+button,
+[tabindex] {
+  scroll-margin-block-start: calc(var(--header-height) + var(--spacing-16));
+}
+
 ::selection {
   color: var(--text-color-on-accent);
   background-color: var(--accent-color);

@@ -21,25 +21,24 @@ ariaLabels:
   langSwitch: اختر اللغة العربية
   scrollToProjects: Go to the projects section
   viewProject: 'View project: {client}'
-  theme:
-    light: Switch to light mode
-    dark: Switch to dark mode
+  darkMode: Dark mode
   menu:
     open: Open menu
     close: Close menu
   mobile: Mobile
   email: Email
   joinUs: Join us on
-  projectNavigation: Project Navigation
-  copy: Copy Article Link
-  x: Share This Article on X
-  linkedIn: Share This Article on LinkedIn
-  directions: Get Directions (opens in a new tab)
+  projectNavigation: Project navigation
+  copy: Copy article link
+  x: Share this article on X (opens in a new tab)
+  linkedIn: Share this article on LinkedIn (opens in a new tab)
+  author: '{name} (opens in a new tab)'
+  directions: Get directions (opens in a new tab)
   slide: Show card {index} of {count}
+  table: Table
 
 actions:
   skipLink:
-    header: Skip to header
     main: Skip to main content
     footer: Skip to footer
   requestMeeting:

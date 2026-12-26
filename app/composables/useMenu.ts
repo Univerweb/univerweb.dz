@@ -1,4 +1,5 @@
 export function useMenu() {
+  const route = useRoute()
   const menuOpen = ref(false)
 
   function closeMenu() {
@@ -10,6 +11,10 @@ export function useMenu() {
     menuOpen.value = !menuOpen.value
     document.documentElement.classList.toggle('menu-open', menuOpen.value)
     document.documentElement.classList.toggle('menu-closing', !menuOpen.value)
+
+    if (menuOpen.value) {
+      document.querySelector<HTMLElement>('#main-navigation a')?.focus()
+    }
 
     setTimeout(() => {
       document.documentElement.classList.remove('menu-closing')
@@ -27,8 +32,17 @@ export function useMenu() {
   function handleEscapeKey(event: KeyboardEvent) {
     if (menuOpen.value && event.key === 'Escape') {
       closeMenu()
+      document.querySelector<HTMLElement>('.toggle-menu')?.focus()
     }
   }
+
+  watch(() => route.fullPath, closeMenu)
+
+  watch(menuOpen, (open) => {
+    document.querySelectorAll<HTMLElement>('#main, #footer').forEach((element) => {
+      element.inert = open
+    })
+  })
 
   onMounted(() => {
     const breakpoint = getComputedStyle(document.documentElement).getPropertyValue('--bp-md').trim()

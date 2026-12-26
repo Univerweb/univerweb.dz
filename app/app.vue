@@ -65,6 +65,7 @@ const onBeforeEnter = async () => {
 </script>
 
 <template>
+  <NuxtRouteAnnouncer />
   <NuxtLoadingIndicator color="repeating-linear-gradient(to right, var(--accent-color) 0%, var(--text-color-heading) 50%, var(--accent-color) 100%)" />
   <NuxtLayout>
     <AppHeader />
