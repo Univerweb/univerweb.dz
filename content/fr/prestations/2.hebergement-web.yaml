@@ -2,14 +2,14 @@ seo:
   title: Hébergement web, nom de domaine .dz et e-mails
   description:
     'Univerweb héberge votre site avec nom de domaine .dz, adresses e-mail
-    professionnelles et certificat SSL, de 5 000 à 58 000 DA HT par an.'
+    professionnelles et certificat SSL, de 5 000 à 58 000 DA HT par an.'
 title: Hébergement web
 description:
   Votre site, votre nom de domaine et vos e-mails au même endroit, avec un seul
   interlocuteur.
 
 createdAt: 2025-04-29
-updatedAt: 2026-12-01
+updatedAt: 2026-12-26
 
 icon: IconWebHosting
 cta: Héberger votre site
@@ -31,7 +31,7 @@ solutions:
   list:
     - title: Nom de domaine
       description:
-        Votre adresse unique sur internet (votresite.dz, .com, .net…). Nous vous
+        Votre adresse unique sur Internet (votresite.dz, .com, .net…). Nous vous
         aidons à trouver, enregistrer, transférer et gérer le nom de domaine
         idéal pour votre marque.
 
@@ -63,7 +63,7 @@ features:
     - Bande passante adaptée
     - Sécurité renforcée
     - Sauvegardes automatiques
-    - Évolutivité (Évolution des ressources via changement de plan)
+    - Formules évolutives
     - Panneau de contrôle intuitif
     - Support technique réactif
     - Stockage évolutif
@@ -73,8 +73,8 @@ process:
   steps:
     - title: Comprendre vos besoins
       description:
-        Nous analysons vos besoins pour adapter au mieux notre offre
-        d’hébergement à votre projet digital.
+        Nous partons de vos besoins pour choisir la formule d’hébergement qui
+        convient.
 
     - title: Activation des services
       description:
@@ -101,9 +101,7 @@ faq:
         nous savons où intervenir en cas de problème.
 
     - question: Hébergez-vous uniquement les sites que vous créez ?
-      answer:
-        Non, nous proposons l’hébergement pour les sites que nous créons, mais
-        aussi si vous avez déjà un site existant (créé par une autre agence).
+      answer: Non, nous hébergeons aussi les sites créés par d’autres agences.
 
     - question: Mon site et mes e-mails seront-ils sécurisés avec votre offre ?
       answer:
@@ -118,9 +116,8 @@ faq:
 
     - question: Puis-je facilement gérer mon hébergement ?
       answer:
-        Absolument ! Nous vous fournissons un panneau de contrôle intuitif pour
-        gérer vos fichiers, vos bases de données et vos paramètres d’hébergement
-        en toute simplicité.
+        Oui. Un panneau de contrôle vous permet de gérer vous-même vos fichiers,
+        vos bases de données et les réglages de votre hébergement.
 
     - question: Que couvre le support technique ?
       answer:
@@ -128,7 +125,7 @@ faq:
         la gestion de votre nom de domaine, à l’activation de votre certificat
         SSL et au fonctionnement de vos comptes e-mail professionnels.
 
-    - question: Quels sont les coûts associés à l’hébergement web ?
+    - question: Combien coûte l’hébergement web ?
       answer:
         'Nos offres d’hébergement vont de 5 000 à 58 000 DA HT par an. Le tarif
         varie principalement selon la capacité de stockage choisie et les
