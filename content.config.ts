@@ -120,6 +120,11 @@ const Contact = Page.extend({
     headline: z.string(),
     text: z.string(),
     cta: z.string(),
+    failure: z.object({
+      headline: z.string(),
+      text: z.string(),
+      cta: z.string(),
+    }),
   }),
   platforms: z.array(
     z.object({

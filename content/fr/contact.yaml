@@ -27,6 +27,12 @@ map:
     adresse IP et pourra déposer ses propres cookies. Nous ne le ferons pas sans
     votre accord.
   cta: Afficher la carte
+  failure:
+    headline: La carte n’a pas pu se charger.
+    text:
+      Google est injoignable pour le moment, ou votre navigateur bloque la
+      carte. Vérifiez votre connexion, puis réessayez.
+    cta: Réessayer
 
 platforms:
   - icon: IconX

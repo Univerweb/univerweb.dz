@@ -31,7 +31,7 @@ const leave = (el: Element) => nextTick(() => setHeight(el, '0', 'hidden'))
     <SectionHeader id="faq" :headline="faq.title" />
     <div v-for="(item, index) in faq.questions" :key="index" class="question">
       <h3>
-        <button :id="`faq-header-${index + 1}`" :aria-expanded="activeIndex === index" :aria-controls="`faq-panel-${index + 1}`" @click="toggle(index)">
+        <button :id="`faq-header-${index + 1}`" type="button" :aria-expanded="activeIndex === index" :aria-controls="`faq-panel-${index + 1}`" @click="toggle(index)">
           <span>
             {{ item.question }}
           </span>

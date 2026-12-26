@@ -38,7 +38,7 @@ const handleError = () => clearError({ redirect: localePath('/') })
     <AppHeader :skip-links="['main']" />
     <main v-if="errorPage" id="main" class="error">
       <PageHero :headline="errorPage.headline" :lead="errorPage.lead" full>
-        <button class="btn" @click="handleError">
+        <button type="button" class="btn" @click="handleError">
           {{ errorPage.cta }}
           <IconNext />
         </button>
