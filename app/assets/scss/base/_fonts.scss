@@ -52,8 +52,18 @@
 @font-face {
   font-family: 'Alexandria fallback';
   src: local('Arial');
-  size-adjust: 113.5009%;
-  ascent-override: 85.2857%;
-  descent-override: 22.1144%;
+  size-adjust: 105.3%;
+  ascent-override: 91.9279%;
+  descent-override: 23.8367%;
   line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Alexandria fallback';
+  src: local('Arial');
+  size-adjust: 139%;
+  ascent-override: 69.6403%;
+  descent-override: 18.0576%;
+  line-gap-override: 0%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC;
 }
