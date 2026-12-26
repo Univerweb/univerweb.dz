@@ -41,25 +41,25 @@ method:
 choose:
   headline: Ce qui fait notre différence.
   list:
-    - icon: IconSuccess
+    - icon: IconExpertise
       title: Un échange direct, du début à la fin
       description:
         'Celui qui vous écoute est celui qui conçoit et développe votre site :
         votre demande ne passe pas de main en main.'
 
-    - icon: IconExpertise
+    - icon: IconApproach
       title: Conçu, hébergé et maintenu par nous
       description:
         'Nous hébergeons les sites que nous créons et les tenons à jour : en cas
         de souci, vous n’avez qu’un numéro à appeler.'
 
-    - icon: IconApproach
+    - icon: IconSuccess
       title: Des clients fidèles depuis 2011
       description:
         Nos premiers clients nous font toujours confiance, comme ceux qui nous
         ont rejoints depuis.
 
-    - icon: IconExperience
+    - icon: IconDurability
       title: Des sites qui durent
       description:
         'Nous construisons nos sites avec des outils éprouvés et suivis, et les

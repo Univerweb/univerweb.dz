@@ -1,7 +1,7 @@
 <script setup lang="ts">
 defineProps<{
   tag?: string
-  linkClass?: string
+  titleClass?: string
 }>()
 
 const { t } = useI18n()
@@ -9,11 +9,12 @@ const { t } = useI18n()
 
 <template>
   <component :is="tag || 'aside'" class="container request" aria-labelledby="request-title">
-    <h2 id="request-title" class="label">
+    <h2 id="request-title" :class="titleClass">
       {{ t('actions.requestMeeting.headline') }}
     </h2>
-    <NuxtLinkLocale to="contact" :class="`${linkClass || 'h2'} link`">
+    <NuxtLinkLocale to="contact" class="btn">
       {{ t('actions.requestMeeting.text') }}
+      <IconNext />
     </NuxtLinkLocale>
   </component>
 </template>

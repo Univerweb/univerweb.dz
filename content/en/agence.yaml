@@ -42,24 +42,24 @@ method:
 choose:
   headline: What Sets Us Apart.
   list:
-    - icon: IconSuccess
+    - icon: IconExpertise
       title: Direct Contact, from Start to Finish
       description:
         'The person who listens to you is the person who designs and builds your
         site: your request never gets passed from hand to hand.'
 
-    - icon: IconExpertise
+    - icon: IconApproach
       title: Designed, Hosted, and Maintained by Us
       description:
         'We host the sites we create and keep them up to date: if something goes
         wrong, you only have one number to call.'
 
-    - icon: IconApproach
+    - icon: IconSuccess
       title: Loyal Clients since 2011
       description:
         Our first clients still trust us, as do those who have joined us since.
 
-    - icon: IconExperience
+    - icon: IconDurability
       title: Websites That Last
       description:
         'We build our sites with proven, well-supported tools and update them

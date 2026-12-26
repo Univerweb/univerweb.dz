@@ -18,7 +18,7 @@ navigation:
   next: التالي ⇠
 
 ariaLabels:
-  langSwitch: Choisir le français
+  language: اللغة
   scrollToProjects: الانتقال إلى قسم المشاريع
   viewProject: 'عرض المشروع: {client}'
   darkMode: الوضع الداكن
@@ -43,7 +43,7 @@ actions:
     footer: الانتقال إلى التذييل
   requestMeeting:
     headline: هل لديكم مشروع؟
-    text: لنتحدث عنه
+    text: لنتحدث عن مشروعكم
   visit: زيارة الموقع
   viewProject: عرض المشروع
   copy: تم النسخ!

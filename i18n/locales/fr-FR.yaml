@@ -18,7 +18,7 @@ navigation:
   next: Suivant ⇢
 
 ariaLabels:
-  langSwitch: Switch to English
+  language: Langue
   scrollToProjects: Aller à la section des projets
   viewProject: Voir la réalisation {client}
   darkMode: Mode sombre
@@ -43,7 +43,7 @@ actions:
     footer: Aller au pied de page
   requestMeeting:
     headline: Un projet en tête ?
-    text: Parlons-en
+    text: Parlons de votre projet
   visit: Visiter le site web
   viewProject: Voir la réalisation
   copy: Copié !

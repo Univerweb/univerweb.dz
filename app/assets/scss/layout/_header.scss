@@ -174,7 +174,7 @@ header:has(nav) {
   align-items: center;
   column-gap: var(--spacing-16);
 
-  > * {
+  button {
     @include touch-area;
     @include transition(color);
 
@@ -205,33 +205,49 @@ header:has(nav) {
   }
 }
 
-.tooltip-lang {
-  --tooltip-shift: 20%;
+.lang {
+  position: relative;
+  display: grid;
+}
 
-  @include typo(var(--font-size-12), $line-height: var(--line-height-snug));
+.lang-menu {
+  @include transition(background-color, border-color, visibility, opacity);
 
   position: absolute;
-  inset-block-start: 50%;
-  inset-inline-end: calc(100% + var(--spacing-8));
-  width: max-content;
-  translate: 0 -50%;
-  opacity: 0;
+  inset-block-start: calc(100% + var(--spacing-16));
+  inset-inline-end: calc(var(--spacing-16) * -1);
+  display: grid;
+  gap: var(--spacing-16);
+  min-width: 9rem;
+  padding: var(--spacing-16);
+  background-color: var(--background-color);
+  border: 0.0625rem solid var(--border-color);
+  border-radius: var(--radius-8);
+  box-shadow: 0 0 0.625rem var(--shadow-color);
   visibility: hidden;
+  opacity: 0;
 
-  @media (min-width: $bp-lg) {
-    &.active {
-      visibility: visible;
-      animation: tooltip-lang calc(var(--duration-base) * 10)
-        var(--duration-base) ease-in-out;
-
-      :root[dir='rtl'] & {
-        animation-direction: reverse;
-      }
-    }
+  &.open {
+    visibility: visible;
+    opacity: 1;
   }
 
-  @include reduced-motion {
-    --tooltip-shift: 0%;
+  a {
+    @include link-line;
+    @include touch-area;
+
+    display: block;
+    width: fit-content;
+    line-height: var(--line-height-snug);
+
+    @include hover-focus {
+      @include link-line-hover;
+    }
+
+    &.active {
+      background-size: 100% var(--link-line-thickness);
+      animation: none;
+    }
   }
 }
 

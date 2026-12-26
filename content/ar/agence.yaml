@@ -37,24 +37,24 @@ method:
 choose:
   headline: ما يميّزنا.
   list:
-    - icon: IconSuccess
+    - icon: IconExpertise
       title: تواصل مباشر من البداية إلى النهاية
       description:
         'من يصغي إليكم هو نفسه من يصمم موقعكم ويطوّره: طلبكم لا ينتقل من يد إلى
         يد.'
 
-    - icon: IconExpertise
+    - icon: IconApproach
       title: مصمَّم ومستضاف ومُصان من طرفنا
       description:
         'نستضيف المواقع التي ننشئها ونحدّثها باستمرار: عند أي مشكلة، رقم واحد فقط
         تتصلون به.'
 
-    - icon: IconApproach
+    - icon: IconSuccess
       title: عملاء أوفياء منذ 2011
       description:
         عملاؤنا الأوائل ما زالوا يثقون بنا، وكذلك من انضموا إلينا بعدهم.
 
-    - icon: IconExperience
+    - icon: IconDurability
       title: مواقع تدوم
       description:
         'نبني مواقعنا بأدوات مجرَّبة ومدعومة، ونحدّثها بانتظام: تبقى آمنة وسريعة

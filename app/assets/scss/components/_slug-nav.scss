@@ -16,6 +16,8 @@
   }
 
   .link {
+    --link-line-rest: 0%;
+
     @include typo($line-height: var(--line-height-snug));
 
     position: relative;

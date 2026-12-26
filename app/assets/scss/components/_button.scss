@@ -2,6 +2,8 @@
 @use '../abstracts/mixins' as *;
 
 .link {
+  --link-line-rest: clamp(1em, 25%, 2em);
+
   @include link-line;
 
   overflow-wrap: anywhere;
@@ -23,6 +25,10 @@
 
   @include hover-focus {
     @include link-line-hover;
+
+    @include reduced-motion {
+      color: var(--accent-color);
+    }
   }
 }
 

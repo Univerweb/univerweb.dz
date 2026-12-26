@@ -18,7 +18,7 @@ navigation:
   next: Next ⇢
 
 ariaLabels:
-  langSwitch: اختر اللغة العربية
+  language: Language
   scrollToProjects: Go to the projects section
   viewProject: 'View project: {client}'
   darkMode: Dark mode
@@ -43,7 +43,7 @@ actions:
     footer: Skip to footer
   requestMeeting:
     headline: Have a Project in Mind?
-    text: Let’s Talk
+    text: Let’s Talk about Your Project
   visit: Visit Website
   viewProject: View Project
   copy: Copied!
