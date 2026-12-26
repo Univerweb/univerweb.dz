@@ -1,12 +1,14 @@
 <script setup lang="ts">
+const props = defineProps<{
+  skipLinks?: string[]
+}>()
+
 const { t, tm } = useI18n()
 const localePath = useLocalePath()
-const switchLocalePath = useSwitchLocalePath()
 const { menuOpen, closeMenu, toggleMenu } = useMenu()
 const mode = useColorMode({ disableTransition: false })
-const { langNext, isLangNext, langTooltip } = useTooltip()
 
-const skipLinks = computed(() => Object.keys(tm('actions.skipLink')))
+const skipTargets = computed(() => props.skipLinks || Object.keys(tm('actions.skipLink')))
 const menu = computed(() => Object.keys(tm('navigation.menu')))
 
 function focusTarget(id: string) {
@@ -19,7 +21,7 @@ function focusTarget(id: string) {
 
 <template>
   <header id="header">
-    <a v-for="path in skipLinks" :key="path" :href="`#${path}`" class="btn skip-link" @click="focusTarget(path)">
+    <a v-for="path in skipTargets" :key="path" :href="`#${path}`" class="btn skip-link" @click="focusTarget(path)">
       {{ t(`actions.skipLink.${path}`) }}
     </a>
 
@@ -38,17 +40,7 @@ function focusTarget(id: string) {
     </nav>
 
     <div class="switchers">
-      <NuxtLink
-        :to="switchLocalePath(langNext[0])"
-        class="toggle-lang"
-        :aria-label="t('ariaLabels.langSwitch')"
-        @click="langTooltip"
-      >
-        <IconLangSwitch />
-        <span class="tooltip-lang" :class="{ active: isLangNext }">
-          {{ langNext[1] }}
-        </span>
-      </NuxtLink>
+      <AppLangMenu />
 
       <ClientOnly>
         <button

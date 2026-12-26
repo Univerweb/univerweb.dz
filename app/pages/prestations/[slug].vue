@@ -94,11 +94,11 @@ useSchemaOrg([
         </div>
       </section>
 
-      <section class="container columns-split tags-group" aria-labelledby="features">
+      <section class="container columns-split highlights" aria-labelledby="features">
         <h2 id="features">
           {{ service.features.title }}
         </h2>
-        <ul class="tags">
+        <ul>
           <li v-for="tag in service.features.tags" :key="tag">
             {{ tag }}
           </li>

@@ -1,7 +1,7 @@
 @keyframes move {
   0% {
     background-position-x: var(--transform-origin-start);
-    background-size: 0% var(--link-line-thickness);
+    background-size: var(--link-line-rest, 0%) var(--link-line-thickness);
   }
 
   30% {
@@ -27,24 +27,6 @@
   100% {
     background-position-x: var(--transform-origin-start);
     background-size: clamp(1em, 25%, 2em) var(--link-line-thickness);
-  }
-}
-
-@keyframes tooltip-lang {
-  0% {
-    opacity: 0;
-    transform: translateX(var(--tooltip-shift));
-  }
-
-  30%,
-  70% {
-    opacity: 1;
-    transform: translateX(0);
-  }
-
-  100% {
-    opacity: 0;
-    transform: translateX(calc(var(--tooltip-shift) * -1));
   }
 }
 

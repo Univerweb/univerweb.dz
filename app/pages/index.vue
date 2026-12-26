@@ -75,6 +75,6 @@ useSchemaOrg([
       :blog="home.sectionBlog"
     />
 
-    <LazyAppRequest tag="section" link-class="h1" />
+    <LazyAppRequest tag="section" title-class="h1" />
   </main>
 </template>
