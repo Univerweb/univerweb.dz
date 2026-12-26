@@ -1,0 +1,67 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+main
+  :is(
+    .container-narrow,
+    .container.columns-1,
+    .container > .columns-1,
+    .container > .more,
+    .hero > .btn-icon,
+    .banner,
+    .banner-framed,
+    .card-group:not(.card-group-scroll) > *,
+    .columns-2 > *,
+    .columns-4 > *,
+    .columns-split > *,
+    .question,
+    .map-consent
+  ) {
+  @include reveal;
+}
+
+main .card-group-scroll {
+  @media (width < $bp-md) {
+    @include reveal;
+  }
+
+  > * {
+    @media (min-width: $bp-md) {
+      @include reveal;
+    }
+  }
+}
+
+:is(.card-group, .columns-2, .columns-4) {
+  @media (min-width: $bp-md) {
+    @include reveal-row(2);
+  }
+}
+
+.columns-4 {
+  @media (min-width: $bp-lg) {
+    @include reveal-row(3);
+
+    &:has(> :last-child:nth-child(4)) {
+      @include reveal-row(4);
+    }
+  }
+}
+
+.columns-split {
+  @media (min-width: $bp-lg) {
+    @include reveal-row(2);
+  }
+}
+
+.card-group-3 {
+  @media (min-width: $bp-xl) {
+    @include reveal-row(3);
+  }
+}
+
+.card-group-4 {
+  @media (min-width: $bp-xxl) {
+    @include reveal-row(4);
+  }
+}
