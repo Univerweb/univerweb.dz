@@ -23,7 +23,7 @@
     border-block-end: 0.0625rem solid var(--border-color);
 
     button {
-      @include typo($weight: inherit);
+      @include typo($weight: inherit, $line-height: var(--line-height-snug));
 
       display: flex;
       justify-content: space-between;
