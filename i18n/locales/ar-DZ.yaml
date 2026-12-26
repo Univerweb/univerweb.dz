@@ -70,7 +70,7 @@ category:
   showcaseWebsite: موقع تعريفي
   corporateWebsite: موقع شركة
   institutionalWebsite: موقع مؤسساتي
-  functionalWebsite: موقع وظيفي
+  functionalWebsite: منصة ويب
   listingsWebsite: موقع إعلانات مبوبة
   newsWebsite: موقع إخباري
   eCatalogue: كتالوج إلكتروني
@@ -83,7 +83,7 @@ services:
     icon:
       - IconIllustrator
   charter:
-    name: الميثاق الجرافيكي
+    name: الميثاق الرسومي
     icon:
       - IconIllustrator
       - IconInDesign
