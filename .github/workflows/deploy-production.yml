@@ -19,8 +19,19 @@ jobs:
     timeout-minutes: 30
 
     steps:
+      - name: 🏷️ Dernière version publiée (régénération annuelle)
+        id: release
+        if: github.event_name == 'schedule'
+        run: |
+          tag=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)
+          echo "ref=refs/tags/$tag" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
       - name: 📦 Récupération du dépôt
         uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.release.outputs.ref }}
 
       - name: 🛠️ Configuration de Node.js v26
         uses: actions/setup-node@v7
