@@ -17,7 +17,7 @@ const { copy, copied } = useClipboard()
 
       <ul>
         <li>
-          <button class="tooltip-clipboard" :aria-label="t('ariaLabels.copy')" @click="copy(path)">
+          <button type="button" class="tooltip-clipboard" :aria-label="t('ariaLabels.copy')" @click="copy(path)">
             <Transition name="tooltip-clipboard-text">
               <span v-if="copied" class="tooltip-clipboard-text">
                 {{ t('actions.copy') }}

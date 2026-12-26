@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { GoogleMap, CustomMarker } from 'vue3-google-map'
 
+const emit = defineEmits<{ fail: [] }>()
+
 const { t } = useI18n()
 const config = useRuntimeConfig()
 const mode = useColorMode({ disableTransition: false })
@@ -15,6 +17,12 @@ function zoom() {
     gmap.map?.setCenter(officePosition)
   }
 }
+
+useEventListener(window, 'error', ({ target }) => {
+  if (!mapRef.value?.ready && target instanceof HTMLScriptElement && target.src.startsWith('https://maps.googleapis.com/')) {
+    emit('fail')
+  }
+}, { capture: true })
 
 onMounted(() => {
   document.getElementById('map')?.focus()
