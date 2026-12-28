@@ -16,7 +16,7 @@ GitHub Actions.
 
 ```bash
 pnpm install       # dépendances
-pnpm dev           # serveur de développement (http://localhost:3000)
+pnpm dev           # serveur de développement (http://localhost:3001)
 pnpm generate      # build statique de production, dans .output/public
 pnpm lint          # ESLint
 pnpm lint:css      # Stylelint (SCSS)

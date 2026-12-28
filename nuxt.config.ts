@@ -56,6 +56,8 @@ export default defineNuxtConfig({
     },
   },
 
+  devServer: { port: 3001 },
+
   features: { inlineStyles: true },
 
   compatibilityDate: '2025-08-08',
