@@ -6,7 +6,7 @@ articles:
   - slug: tout-savoir-sur-le-domaine-dz
     related:
       - messagerie-professionnelle-consulter-vos-e-mails
-      - creer-un-site-web-pour-votre-entreprise-les-etapes-cles
+      - hebergement-web-en-algerie-comment-bien-choisir
   - slug: creer-un-site-web-pour-votre-entreprise-les-etapes-cles
     related:
       - site-web-sur-mesure-ou-template
@@ -31,3 +31,7 @@ articles:
     related:
       - creer-un-site-web-pour-votre-entreprise-les-etapes-cles
       - pourquoi-votre-entreprise-a-besoin-d-un-site-web
+  - slug: hebergement-web-en-algerie-comment-bien-choisir
+    related:
+      - tout-savoir-sur-le-domaine-dz
+      - messagerie-professionnelle-consulter-vos-e-mails
