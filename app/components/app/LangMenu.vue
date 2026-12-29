@@ -50,7 +50,7 @@ watch(() => route.fullPath, close)
     <ul id="lang-menu" class="lang-menu" :class="{ open }">
       <li v-for="{ code, name, dir } in languages" :key="code">
         <NuxtLink
-          :to="switchLocalePath(code) || localePath('/', code)"
+          :to="switchLocalePath(code).split('#')[0] || localePath('/', code)"
           :external="!!error"
           :lang="code"
           :hreflang="code"
