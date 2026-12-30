@@ -1,11 +1,11 @@
 title: Cinquelec
 seoTitle: E-catalogue de Cinquelec
 description:
-  'E-catalogue de Cinquelec conçu par Univerweb : 36 gammes de matériel
-  électrique, 27 documents à télécharger, des filtres par marque et une
+  'E-catalogue de Cinquelec conçu par Univerweb : 39 gammes de matériel
+  électrique, 28 documents à télécharger, des filtres par marque et une
   recherche.'
 createdAt: 2014-12-16
-updatedAt: 2026-12-08
+updatedAt: 2026-12-30
 about:
   Créée en 1994, Cinquelec importe et distribue du matériel électrique pour le
   bâtiment et l’industrie, de Legrand à Schneider Electric.
@@ -14,13 +14,13 @@ challenge:
   marques partenaires ; mettre ses documents à la disposition de ses clients ;
   permettre de trouver facilement un produit ; offrir un site rapide.'
 solution:
-  - 'Le catalogue présente 36 gammes de produits, de Céliane à Altis, et chaque
+  - 'Le catalogue présente 39 gammes de produits, de Céliane à Altis, et chaque
     marque partenaire a sa page.'
-  - 'Brochures, fiches techniques, certificats de conformité : 27 documents se
+  - 'Brochures, fiches techniques, certificats de conformité : 28 documents se
     téléchargent, chacun avec un aperçu de sa première page.'
   - 'Des filtres par marque et par catégorie, de l’éclairage à la protection, et
     un moteur de recherche mènent directement au bon produit.'
 result:
-  'Score de performances Lighthouse sur 100, sur ordinateur, {online} ans après
-  la mise en ligne.'
+  'Score de performances Lighthouse sur 100, sur ordinateur, après la refonte du
+  site en 2026.'
 figure: '98'
