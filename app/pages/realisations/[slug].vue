@@ -41,6 +41,13 @@ const { yearsSince } = useYears()
 const online = useState(`online-${slug}`, () => yearsSince(project.value!.createdAt))
 const result = computed(() => project.value!.result?.replaceAll('{online}', String(online.value)))
 
+const preview = useTemplateRef<HTMLElement>('preview')
+const isPreviewScrollable = ref(true)
+
+useResizeObserver(preview, ([entry]) => {
+  isPreviewScrollable.value = getComputedStyle(entry!.target).overflowY === 'scroll'
+})
+
 const { ogImage } = useSeo({
   page: { name: 'realisations', slug: true },
   title: () => project.value!.seoTitle,
@@ -176,7 +183,13 @@ const { data: surround } = await useAsyncData(
             <RealisationWebsite :website="project.website" :offline="project.offline" :created-at="project.createdAt" />
           </SectionLabeled>
         </div>
-        <div class="preview" tabindex="0" role="region" :aria-label="t('alt.preview', { client: project.title })">
+        <div
+          ref="preview"
+          class="preview"
+          :tabindex="isPreviewScrollable ? 0 : undefined"
+          role="region"
+          :aria-label="t('alt.preview', { client: project.title })"
+        >
           <AppPicture
             :picture="project"
             type="preview"

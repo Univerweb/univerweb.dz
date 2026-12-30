@@ -1,10 +1,10 @@
 title: Cinquelec
 seoTitle: E-catalog Website for Cinquelec
 description:
-  'E-catalog website for Cinquelec by Univerweb: 36 ranges of electrical
-  equipment, 27 downloadable documents, brand and category filters, and search.'
+  'E-catalog website for Cinquelec by Univerweb: 39 ranges of electrical
+  equipment, 28 downloadable documents, brand and category filters, and search.'
 createdAt: 2014-12-16
-updatedAt: 2026-12-08
+updatedAt: 2026-12-30
 about:
   'Founded in 1994, Cinquelec imports and distributes electrical equipment for
   buildings and industry, from Legrand to Schneider Electric.'
@@ -13,13 +13,13 @@ challenge:
   partner brands; make its documents available to customers; make any product
   easy to find; deliver a fast website.'
 solution:
-  - 'The catalog presents 36 product ranges, from Céliane to Altis, and each
+  - 'The catalog presents 39 product ranges, from Céliane to Altis, and each
     partner brand has its own page.'
-  - 'Brochures, data sheets, certificates of conformity: 27 documents can be
+  - 'Brochures, data sheets, certificates of conformity: 28 documents can be
     downloaded, each with a preview of its first page.'
   - 'Filters by brand and by category, from lighting to protection, along with a
     search engine, lead straight to the right product.'
 result:
-  'Lighthouse performance score out of 100, on desktop, {online} years after
-  launch.'
+  'Lighthouse performance score out of 100, on desktop, after the 2026 redesign
+  of the website.'
 figure: '98'
